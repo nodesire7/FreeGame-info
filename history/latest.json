@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T00:43:04.295975+08:00",
+  "fetchedAt": "2026-11-30T03:44:06.572544+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00"
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-      "asOf": "2026-11-30T00:43:04.295975+08:00",
+      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+      "asOf": "2026-11-30T03:44:06.572544+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-          "asOf": "2026-11-30T00:43:04.295975+08:00"
+          "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+          "asOf": "2026-11-30T03:44:06.572544+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-11-30T00:43:04.295975+08:00",
-          "asOf": "2026-11-30T00:43:04.295975+08:00"
+          "checkedAt": "2026-11-30T03:44:06.572544+08:00",
+          "asOf": "2026-11-30T03:44:06.572544+08:00"
         }
       }
     }
@@ -1092,6 +1092,17 @@
     }
   ],
   "gamerpower": [
+    {
+      "id": 3865,
+      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+      "link": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
+      "platforms": "PC, Itch.io, DRM-Free",
+      "endDate": "2026-12-02 23:59:00",
+      "worth": "$3.99",
+      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
+      "cover": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg"
+    },
     {
       "id": 3863,
       "title": "Lonely in the Winter (itch.io) Giveaway",
