@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T03:44:06.572544+08:00",
+  "fetchedAt": "2026-11-30T06:45:39.486071+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00"
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-      "asOf": "2026-11-30T03:44:06.572544+08:00",
+      "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+      "asOf": "2026-11-30T06:45:39.486071+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-          "asOf": "2026-11-30T03:44:06.572544+08:00"
+          "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+          "asOf": "2026-11-30T06:45:39.486071+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-11-30T03:44:06.572544+08:00",
-          "asOf": "2026-11-30T03:44:06.572544+08:00"
+          "checkedAt": "2026-11-30T06:45:39.486071+08:00",
+          "asOf": "2026-11-30T06:45:39.486071+08:00"
         }
       }
     }
@@ -123,19 +123,6 @@
     ]
   },
   "steam": [
-    {
-      "id": 3859,
-      "title": "Vertical Drop Heroes HD Steam Key Giveaway",
-      "link": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
-      "platforms": "PC, Steam",
-      "endDate": "2026-11-28 23:59:00",
-      "worth": "$6.99",
-      "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
-      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "cover": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-      "source": "gamerpower",
-      "offerType": "externalGiveaway"
-    },
     {
       "id": 3716,
       "title": "Dwarven Realms (Steam) Key Giveaway",
