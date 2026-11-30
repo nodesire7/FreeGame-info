@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T00:53:49.106053+08:00",
+  "fetchedAt": "2026-12-01T03:55:06.786526+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00"
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-      "asOf": "2026-12-01T00:53:49.106053+08:00",
+      "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+      "asOf": "2026-12-01T03:55:06.786526+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-          "asOf": "2026-12-01T00:53:49.106053+08:00"
+          "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+          "asOf": "2026-12-01T03:55:06.786526+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-01T00:53:49.106053+08:00",
-          "asOf": "2026-12-01T00:53:49.106053+08:00"
+          "checkedAt": "2026-12-01T03:55:06.786526+08:00",
+          "asOf": "2026-12-01T03:55:06.786526+08:00"
         }
       }
     }
@@ -815,7 +815,7 @@
       "id": "9NQVHHW88XW9",
       "title": "Bluey's Happy Snaps",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9NQVHHW88XW9",
-      "cover": "https://store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
       "publisher": "Gameloft",
       "releaseDate": "",
       "date": "",
@@ -1283,6 +1283,29 @@
       "region": "CN"
     },
     {
+      "title": "Build your own Killer Bundle (BundleFestive 2026)",
+      "store": "Fanatical",
+      "expiry": 1798995600,
+      "gameCount": 30,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-killer-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
+      "title": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus",
+      "store": "Humble Bundle",
+      "expiry": 1796230690,
+      "gameCount": 11,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fyuri-in-luck-waifus-for-laifus-holiday-encore-2026",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/3c7f6f4ea32cb03001e59753171ce21908b87111.png"
+    },
+    {
       "title": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026",
       "store": "Humble Bundle",
       "expiry": 1796144434,
@@ -1293,18 +1316,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/9ff399238ade314d7ff40f9da8119bc8738a21de.png"
-    },
-    {
-      "title": "Holiday Encore 2026: Arc Systems Works: Evo Collection",
-      "store": "Humble Bundle",
-      "expiry": 1796058035,
-      "gameCount": 10,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png"
     },
     {
       "title": "Creator Day & Black Friday 2026",
@@ -1408,7 +1419,7 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/cursed-gate-bundle-fb.jpg?v=20261121"
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/cursed-gate-bundle-fb.jpg?v=20261130.1"
     },
     {
       "title": "Jacksepticeye's Thankmas 2026 Collection",
@@ -1445,18 +1456,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/de507d57919d9e3ec2eea740ffccde297ed4291a.jpg"
-    },
-    {
-      "title": "Movember Charity Bundle (2026)",
-      "store": "Fanatical",
-      "expiry": 1798646400,
-      "gameCount": 12,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fbundle%2Fmovember-charity-bundle-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical",
-      "cover": "https://cdn-ext.fanatical.com/production/product/1280x720/dea286f9-b20e-4872-a9ec-da43fc243dc7.jpeg"
     }
   ]
 }
