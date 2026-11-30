@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T18:51:08.353224+08:00",
+  "fetchedAt": "2026-11-30T21:52:24.920800+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00"
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-      "asOf": "2026-11-30T18:51:08.353224+08:00",
+      "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+      "asOf": "2026-11-30T21:52:24.920800+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-          "asOf": "2026-11-30T18:51:08.353224+08:00"
+          "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+          "asOf": "2026-11-30T21:52:24.920800+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-11-30T18:51:08.353224+08:00",
-          "asOf": "2026-11-30T18:51:08.353224+08:00"
+          "checkedAt": "2026-11-30T21:52:24.920800+08:00",
+          "asOf": "2026-11-30T21:52:24.920800+08:00"
         }
       }
     }
@@ -1232,17 +1232,6 @@
       "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
       "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your free IndieGala account.\r\n3. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n4. Go to \"My Library\" to find your game.",
       "cover": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg"
-    },
-    {
-      "id": 2478,
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
-      "platforms": "PC, Itch.io",
-      "endDate": "2026-11-30 23:59:59",
-      "worth": "$9.99",
-      "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!",
-      "cover": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg"
     },
     {
       "id": 2109,
