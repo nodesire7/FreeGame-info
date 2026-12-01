@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T01:04:07.570974+08:00",
+  "fetchedAt": "2026-12-02T04:05:57.349416+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00"
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-      "asOf": "2026-12-02T01:04:07.570974+08:00",
+      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+      "asOf": "2026-12-02T04:05:57.349416+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-          "asOf": "2026-12-02T01:04:07.570974+08:00"
+          "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+          "asOf": "2026-12-02T04:05:57.349416+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-02T01:04:07.570974+08:00",
-          "asOf": "2026-12-02T01:04:07.570974+08:00"
+          "checkedAt": "2026-12-02T04:05:57.349416+08:00",
+          "asOf": "2026-12-02T04:05:57.349416+08:00"
         }
       }
     }
@@ -1333,6 +1333,63 @@
       "region": "CN"
     },
     {
+      "title": "The Jingle Jam 2026",
+      "store": "Tiltify",
+      "expiry": 1797271200,
+      "gameCount": 19,
+      "offerType": "bundle",
+      "url": "https://jinglejam.tiltify.com/",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "other"
+    },
+    {
+      "title": "Humble Choice (Dec 2026)",
+      "store": "Humble Bundle",
+      "expiry": 1799172000,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fmembership%2Fdecember-2026",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble"
+    },
+    {
+      "title": "Holiday Encore 2026: Love You to Death Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796403641,
+      "gameCount": 8,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flove-you-to-death-bundle-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/6409d5702a503e652094756134aeb33ed65075a5.png"
+    },
+    {
+      "title": "Build Your Own Quest & Conquer Bundle",
+      "store": "Fanatical",
+      "expiry": 1799081226,
+      "gameCount": 17,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-quest-and-conquer-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
+      "title": "Mountains of Mad Deals Bundle",
+      "store": "GreenManGaming",
+      "expiry": 1797962400,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Fmountains-of-mad-deals-bundle%2F",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "other",
+      "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_MMD.original.jpg"
+    },
+    {
       "title": "Astragon: Cyber Monday SimFest Bundle",
       "store": "Humble Bundle",
       "expiry": 1797915642,
@@ -1447,66 +1504,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/a15cad60a576fbed372f691ea9788c65cae925f2.jpg"
-    },
-    {
-      "title": "Better with Friends Co-op Buddy Packs",
-      "store": "Humble Bundle",
-      "expiry": 1796706008,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbetter-with-friends-co-op-buddy-packs",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/bfbc43d900692b38eec1aca229d80a4e42b6ee71.jpg"
-    },
-    {
-      "title": "Cursed Gate Bundle",
-      "store": "IndieGala",
-      "expiry": 1800273634,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://www.indiegala.com/bundle/cursed-gate-bundle?ref=itad",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/cursed-gate-bundle-fb.jpg?v=20261130.1"
-    },
-    {
-      "title": "Jacksepticeye's Thankmas 2026 Collection",
-      "store": "Digiphile",
-      "expiry": 1796536836,
-      "gameCount": 11,
-      "offerType": "bundle",
-      "url": "https://www.digiphile.co/thankmas?linkId=lp_988272&sourceId=itad&tenantId=digiphile",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other",
-      "cover": "https://cdn.digiphilestatic.com/bundles/10792e44-b240-43b3-96ac-084ca479ac49.jpg"
-    },
-    {
-      "title": "Tripwire Interactive: Mayhem & Combat Bundle",
-      "store": "GreenManGaming",
-      "expiry": 1796752800,
-      "gameCount": 12,
-      "offerType": "bundle",
-      "url": "https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Ftripwire-interactive-mayhem-combat-bundle%2F",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other",
-      "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_TripW.original.jpg"
-    },
-    {
-      "title": "Humble 15: Survival of the Fittest Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796706047,
-      "gameCount": 12,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsurvival-fittest",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/de507d57919d9e3ec2eea740ffccde297ed4291a.jpg"
     }
   ]
 }
