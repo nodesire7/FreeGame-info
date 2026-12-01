@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T06:56:32.633293+08:00",
+  "fetchedAt": "2026-12-01T09:57:45.166580+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00"
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-      "asOf": "2026-12-01T06:56:32.633293+08:00",
+      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+      "asOf": "2026-12-01T09:57:45.166580+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-          "asOf": "2026-12-01T06:56:32.633293+08:00"
+          "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+          "asOf": "2026-12-01T09:57:45.166580+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-01T06:56:32.633293+08:00",
-          "asOf": "2026-12-01T06:56:32.633293+08:00"
+          "checkedAt": "2026-12-01T09:57:45.166580+08:00",
+          "asOf": "2026-12-01T09:57:45.166580+08:00"
         }
       }
     }
@@ -209,6 +209,31 @@
   ],
   "gog": [],
   "xbox": [
+    {
+      "id": "9NR13RF1V2WV",
+      "title": "The Outlast Trials",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NR13RF1V2WV",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "publisher": "Red Barrels - Montreal",
+      "releaseDate": "",
+      "date": "",
+      "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Action & adventure",
+        "Other"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "9NFZHXPSB473",
       "title": "Arkheron (Game Preview)",
@@ -1399,17 +1424,6 @@
       "cover": "https://hb-prd.imgix.net/product-media/5f5e243fd26a7fd714bafc13fc7b8ba0e42d5be1.jpg"
     },
     {
-      "title": "Build Your Own Capcom Collection (Black Friday Edition)",
-      "store": "Fanatical",
-      "expiry": 1796083145,
-      "gameCount": 27,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fcapcom-collection-build-your-own-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
       "title": "Covert Operations: Stealth Bundle",
       "store": "Humble Bundle",
       "expiry": 1796878821,
@@ -1456,6 +1470,18 @@
       "isMature": false,
       "storeFamily": "other",
       "cover": "https://cdn.digiphilestatic.com/bundles/10792e44-b240-43b3-96ac-084ca479ac49.jpg"
+    },
+    {
+      "title": "Tripwire Interactive: Mayhem & Combat Bundle",
+      "store": "GreenManGaming",
+      "expiry": 1796752800,
+      "gameCount": 12,
+      "offerType": "bundle",
+      "url": "https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Ftripwire-interactive-mayhem-combat-bundle%2F",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "other",
+      "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_TripW.original.jpg"
     }
   ]
 }
