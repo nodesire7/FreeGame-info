@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T22:02:53.692819+08:00",
+  "fetchedAt": "2026-12-02T01:04:07.570974+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00"
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-      "asOf": "2026-12-01T22:02:53.692819+08:00",
+      "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+      "asOf": "2026-12-02T01:04:07.570974+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-          "asOf": "2026-12-01T22:02:53.692819+08:00"
+          "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+          "asOf": "2026-12-02T01:04:07.570974+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-01T22:02:53.692819+08:00",
-          "asOf": "2026-12-01T22:02:53.692819+08:00"
+          "checkedAt": "2026-12-02T01:04:07.570974+08:00",
+          "asOf": "2026-12-02T01:04:07.570974+08:00"
         }
       }
     }
@@ -1380,18 +1380,6 @@
       "cover": "https://hb-prd.imgix.net/product-media/3c7f6f4ea32cb03001e59753171ce21908b87111.png"
     },
     {
-      "title": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026",
-      "store": "Humble Bundle",
-      "expiry": 1796144434,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdestiny-2-expansions-bundle-2026-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/9ff399238ade314d7ff40f9da8119bc8738a21de.png"
-    },
-    {
       "title": "Creator Day & Black Friday 2026",
       "store": "Itch.io",
       "expiry": 1797008208,
@@ -1507,6 +1495,18 @@
       "isMature": false,
       "storeFamily": "other",
       "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_TripW.original.jpg"
+    },
+    {
+      "title": "Humble 15: Survival of the Fittest Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796706047,
+      "gameCount": 12,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsurvival-fittest",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/de507d57919d9e3ec2eea740ffccde297ed4291a.jpg"
     }
   ]
 }
