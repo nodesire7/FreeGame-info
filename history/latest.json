@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T04:05:57.349416+08:00",
+  "fetchedAt": "2026-12-02T07:07:13.686077+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00"
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-      "asOf": "2026-12-02T04:05:57.349416+08:00",
+      "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+      "asOf": "2026-12-02T07:07:13.686077+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-          "asOf": "2026-12-02T04:05:57.349416+08:00"
+          "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+          "asOf": "2026-12-02T07:07:13.686077+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-02T04:05:57.349416+08:00",
-          "asOf": "2026-12-02T04:05:57.349416+08:00"
+          "checkedAt": "2026-12-02T07:07:13.686077+08:00",
+          "asOf": "2026-12-02T07:07:13.686077+08:00"
         }
       }
     }
@@ -1437,6 +1437,30 @@
       "cover": "https://hb-prd.imgix.net/product-media/3c7f6f4ea32cb03001e59753171ce21908b87111.png"
     },
     {
+      "title": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026",
+      "store": "Humble Bundle",
+      "expiry": 1796230800,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdestiny-2-expansions-bundle-2026-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/9ff399238ade314d7ff40f9da8119bc8738a21de.png"
+    },
+    {
+      "title": "Holiday Encore 2026: Arc Systems Works: Evo Collection",
+      "store": "Humble Bundle",
+      "expiry": 1796403600,
+      "gameCount": 10,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png"
+    },
+    {
       "title": "Creator Day & Black Friday 2026",
       "store": "Itch.io",
       "expiry": 1797008208,
@@ -1480,30 +1504,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "Deck the Halls with Deckbuilders Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797051599,
-      "gameCount": 7,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/5f5e243fd26a7fd714bafc13fc7b8ba0e42d5be1.jpg"
-    },
-    {
-      "title": "Covert Operations: Stealth Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796878821,
-      "gameCount": 14,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcovert-operations-stealth-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a15cad60a576fbed372f691ea9788c65cae925f2.jpg"
     }
   ]
 }
