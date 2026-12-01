@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T09:57:45.166580+08:00",
+  "fetchedAt": "2026-12-01T12:59:01.033588+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00"
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-      "asOf": "2026-12-01T09:57:45.166580+08:00",
+      "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+      "asOf": "2026-12-01T12:59:01.033588+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-          "asOf": "2026-12-01T09:57:45.166580+08:00"
+          "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+          "asOf": "2026-12-01T12:59:01.033588+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-01T09:57:45.166580+08:00",
-          "asOf": "2026-12-01T09:57:45.166580+08:00"
+          "checkedAt": "2026-12-01T12:59:01.033588+08:00",
+          "asOf": "2026-12-01T12:59:01.033588+08:00"
         }
       }
     }
@@ -139,41 +139,64 @@
   ],
   "psn": [
     {
-      "title": "Dead Island 2",
-      "link": "https://www.playstation.com/zh-hans-hk/games/dead-island-2/",
-      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/dead-island-screenshot-04-en-21nov22",
-      "description": "制作创意十足的丧尸屠戮武器，对抗占领洛杉矶的尸潮，您可以独自战斗，也可以与朋友在线联机。",
+      "title": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+      "link": "https://www.playstation.com/zh-hans-hk/games/tony-hawks-pro-skater-3-4/",
+      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/Tony-Hawks-Pro-Skater-3-and-4-screenshot-01-26feb25",
+      "description": "",
       "platform": "PS Plus",
       "region": "HK",
       "offerType": "subscription",
       "price": "PS Plus 会员领取",
       "source": "psn",
       "status": "ACTIVE",
-      "publisher": "Deep Silver",
-      "releaseDate": "2023/4/20",
+      "publisher": "ACTIVISION BLIZZARD",
+      "releaseDate": "2025/7/7",
       "date": "",
       "originalPrice": "",
       "currency": "",
       "features": [],
-      "supportedLanguages": "俄语, 德语, 意大利语, 捷克语, 日语, 法语（法国）, 波兰语, 简体中文, 繁体中文, 英语, 葡萄牙语（巴西）, 西班牙语, 西班牙语（墨西哥）, 韩语",
+      "supportedLanguages": "德语, 意大利语, 日语, 法语（法国）, 英语, 葡萄牙语（巴西）, 西班牙语, 西班牙语（墨西哥）",
       "platforms": [
         "PS4",
         "PS5"
       ]
     },
     {
-      "title": "Tomb Raider IV-VI Remastered",
-      "link": "https://www.playstation.com/zh-hans-hk/games/tomb-raider-iv-vi-remastered/",
-      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/tomb-raider-iv-vi-remastered-screenshot-01-en-141026",
-      "description": "在三款重制版《Tomb Raider》冒险游戏《The Last Revelation》、《Chronicles》和《The Angel of Darkness》中，揭开劳拉·克劳馥特过去的秘密。",
+      "title": "Dragon Ball Xenoverse 2",
+      "link": "https://www.playstation.com/zh-hans-hk/games/dragon-ball-xenoverse-2/",
+      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/dragon-ball-xenoverse-2-screenshot-01-en-181126",
+      "description": "",
       "platform": "PS Plus",
       "region": "HK",
       "offerType": "subscription",
       "price": "PS Plus 会员领取",
       "source": "psn",
       "status": "ACTIVE",
-      "publisher": "U&I Entertainment Japan Ltd.",
-      "releaseDate": "2025/12/10",
+      "publisher": "Bandai Namco Entertainment",
+      "releaseDate": "2024/5/22",
+      "date": "",
+      "originalPrice": "",
+      "currency": "",
+      "features": [],
+      "supportedLanguages": "日语, 简体中文, 繁体中文, 韩语",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ]
+    },
+    {
+      "title": "Hello Neighbor",
+      "link": "https://www.playstation.com/zh-hans-hk/games/hello-neighbor/",
+      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/hello-neighbor-screenshot-01-en-290926",
+      "description": "",
+      "platform": "PS Plus",
+      "region": "HK",
+      "offerType": "subscription",
+      "price": "PS Plus 会员领取",
+      "source": "psn",
+      "status": "ACTIVE",
+      "publisher": "TINYBUILD LLC",
+      "releaseDate": "2026/3/26",
       "date": "",
       "originalPrice": "",
       "currency": "",
@@ -181,28 +204,6 @@
       "supportedLanguages": "",
       "platforms": [
         "PS4",
-        "PS5"
-      ]
-    },
-    {
-      "title": "怪物火车2",
-      "link": "https://www.playstation.com/zh-hans-hk/games/monster-train-2/",
-      "cover": "https://gmedia.playstation.com/is/image/SIEPDC/monster-train-2-screenshot-01-en-261026",
-      "description": "在这款策略卡牌构建游戏中，带领天使与恶魔氏族登上新打造的火车，为拯救世界而战。",
-      "platform": "PS Plus",
-      "region": "HK",
-      "offerType": "subscription",
-      "price": "PS Plus 会员领取",
-      "source": "psn",
-      "status": "ACTIVE",
-      "publisher": "Big Fan",
-      "releaseDate": "2025/5/21",
-      "date": "",
-      "originalPrice": "",
-      "currency": "",
-      "features": [],
-      "supportedLanguages": "俄语, 德语, 日语, 法语（法国）, 简体中文, 繁体中文, 英语, 葡萄牙语（巴西）, 西班牙语, 韩语",
-      "platforms": [
         "PS5"
       ]
     }
