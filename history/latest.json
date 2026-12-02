@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T01:15:55.622652+08:00",
+  "fetchedAt": "2026-12-03T04:17:12.608745+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00"
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-      "asOf": "2026-12-03T01:15:55.622652+08:00",
+      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+      "asOf": "2026-12-03T04:17:12.608745+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-          "asOf": "2026-12-03T01:15:55.622652+08:00"
+          "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+          "asOf": "2026-12-03T04:17:12.608745+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T01:15:55.622652+08:00",
-          "asOf": "2026-12-03T01:15:55.622652+08:00"
+          "checkedAt": "2026-12-03T04:17:12.608745+08:00",
+          "asOf": "2026-12-03T04:17:12.608745+08:00"
         }
       }
     }
@@ -1108,17 +1108,6 @@
   ],
   "gamerpower": [
     {
-      "id": 3865,
-      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2026-12-02 23:59:00",
-      "worth": "$3.99",
-      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg"
-    },
-    {
       "id": 3863,
       "title": "Lonely in the Winter (itch.io) Giveaway",
       "link": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
@@ -1329,6 +1318,30 @@
       "region": "CN"
     },
     {
+      "title": "Avenger Princess Bundle",
+      "store": "IndieGala",
+      "expiry": 1797413421,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://www.indiegala.com/bundle/avenger-princess-bundle?ref=itad",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "indiegala",
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261202.1"
+    },
+    {
+      "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796490021,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ftower-defense-2-2026-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/ddeaede434097126d979c13d43de621b715b91d1.png"
+    },
+    {
       "title": "Build Your Own Mega Bento Bundle",
       "store": "Fanatical",
       "expiry": 1799161200,
@@ -1447,7 +1460,7 @@
     {
       "title": "Creator Day & Black Friday 2026",
       "store": "Itch.io",
-      "expiry": 1797008208,
+      "expiry": 1797012000,
       "gameCount": 3,
       "offerType": "bundle",
       "url": "https://itch.io/s/225969/creator-day-black-friday-2026",
@@ -1458,7 +1471,7 @@
     {
       "title": "Build Your Own Boomer Shooter Bundle",
       "store": "Fanatical",
-      "expiry": 1797174000,
+      "expiry": 1798704000,
       "gameCount": 30,
       "offerType": "bundle",
       "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle",
@@ -1477,29 +1490,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg"
-    },
-    {
-      "title": "Build Your Own Casual Bundle",
-      "store": "Fanatical",
-      "expiry": 1798466400,
-      "gameCount": 17,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-casual-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
-      "title": "Deck the Halls with Deckbuilders Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797051599,
-      "gameCount": 7,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/5f5e243fd26a7fd714bafc13fc7b8ba0e42d5be1.jpg"
     }
   ]
 }
