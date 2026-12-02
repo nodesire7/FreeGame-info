@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T22:14:13.610545+08:00",
+  "fetchedAt": "2026-12-03T01:15:55.622652+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00"
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-      "asOf": "2026-12-02T22:14:13.610545+08:00",
+      "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+      "asOf": "2026-12-03T01:15:55.622652+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-          "asOf": "2026-12-02T22:14:13.610545+08:00"
+          "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+          "asOf": "2026-12-03T01:15:55.622652+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-02T22:14:13.610545+08:00",
-          "asOf": "2026-12-02T22:14:13.610545+08:00"
+          "checkedAt": "2026-12-03T01:15:55.622652+08:00",
+          "asOf": "2026-12-03T01:15:55.622652+08:00"
         }
       }
     }
@@ -186,7 +186,25 @@
       ]
     }
   ],
-  "gog": [],
+  "gog": [
+    {
+      "id": 3866,
+      "title": "Overclocked: A History of Violence (GOG) Giveaway",
+      "link": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
+      "platforms": "PC, GOG, DRM-Free",
+      "endDate": "2026-12-05 23:59:00",
+      "worth": "$14.99",
+      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+      "instructions": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+      "claimChannel": "gogBanner",
+      "freeEndAt": 1796479259000,
+      "storeTitle": "Overclocked: A History of Violence",
+      "poster": "https://images.gog-statics.com/064773592d6f8f7d3fb9052b0660a7d7567b758fac641faee4b4b5f7df7400c4.jpg",
+      "source": "gamerpower",
+      "offerType": "storeGiveaway"
+    }
+  ],
   "xbox": [
     {
       "id": "9NMBDPRKK1XF",
@@ -1311,6 +1329,17 @@
       "region": "CN"
     },
     {
+      "title": "Build Your Own Mega Bento Bundle",
+      "store": "Fanatical",
+      "expiry": 1799161200,
+      "gameCount": 30,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-mega-bento-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "The Jingle Jam 2026",
       "store": "Tiltify",
       "expiry": 1797271200,
@@ -1327,10 +1356,11 @@
       "expiry": 1799172000,
       "gameCount": 9,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fmembership%2Fdecember-2026",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fmembership",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble"
+      "storeFamily": "humble",
+      "cover": "https://cdn.humblebundle.com/static/hashed/8a88fa654693019cbe2ea724259402d591fd26e6.jpg"
     },
     {
       "title": "Holiday Encore 2026: Love You to Death Bundle",
@@ -1403,30 +1433,6 @@
       "storeFamily": "fanatical"
     },
     {
-      "title": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus",
-      "store": "Humble Bundle",
-      "expiry": 1796230690,
-      "gameCount": 11,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fyuri-in-luck-waifus-for-laifus-holiday-encore-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/3c7f6f4ea32cb03001e59753171ce21908b87111.png"
-    },
-    {
-      "title": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026",
-      "store": "Humble Bundle",
-      "expiry": 1796230800,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdestiny-2-expansions-bundle-2026-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/9ff399238ade314d7ff40f9da8119bc8738a21de.png"
-    },
-    {
       "title": "Holiday Encore 2026: Arc Systems Works: Evo Collection",
       "store": "Humble Bundle",
       "expiry": 1796403600,
@@ -1482,6 +1488,18 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
+    },
+    {
+      "title": "Deck the Halls with Deckbuilders Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1797051599,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdeck-the-halls-with-deckbuilders",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/5f5e243fd26a7fd714bafc13fc7b8ba0e42d5be1.jpg"
     }
   ]
 }
