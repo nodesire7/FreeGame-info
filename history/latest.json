@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T04:17:12.608745+08:00",
+  "fetchedAt": "2026-12-03T07:18:27.562073+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00"
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-      "asOf": "2026-12-03T04:17:12.608745+08:00",
+      "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+      "asOf": "2026-12-03T07:18:27.562073+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-          "asOf": "2026-12-03T04:17:12.608745+08:00"
+          "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+          "asOf": "2026-12-03T07:18:27.562073+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T04:17:12.608745+08:00",
-          "asOf": "2026-12-03T04:17:12.608745+08:00"
+          "checkedAt": "2026-12-03T07:18:27.562073+08:00",
+          "asOf": "2026-12-03T07:18:27.562073+08:00"
         }
       }
     }
@@ -1318,6 +1318,18 @@
       "region": "CN"
     },
     {
+      "title": "A Tactical Turn of Events Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1798088405,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fa-tactical-turn-of-events",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/fa4b25eebf4b548b11d6310716f1ea30b1357971.jpg"
+    },
+    {
       "title": "Avenger Princess Bundle",
       "store": "IndieGala",
       "expiry": 1797413421,
@@ -1478,18 +1490,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "Builder's Blueprint Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797483609,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg"
     }
   ]
 }
