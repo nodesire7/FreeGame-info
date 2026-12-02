@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T16:11:32.819464+08:00",
+  "fetchedAt": "2026-12-02T19:12:41.458413+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00"
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-      "asOf": "2026-12-02T16:11:32.819464+08:00",
+      "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+      "asOf": "2026-12-02T19:12:41.458413+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-          "asOf": "2026-12-02T16:11:32.819464+08:00"
+          "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+          "asOf": "2026-12-02T19:12:41.458413+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-02T16:11:32.819464+08:00",
-          "asOf": "2026-12-02T16:11:32.819464+08:00"
+          "checkedAt": "2026-12-02T19:12:41.458413+08:00",
+          "asOf": "2026-12-02T19:12:41.458413+08:00"
         }
       }
     }
@@ -77,28 +77,6 @@
         "cover": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg",
         "originalPriceDesc": "47.00",
         "isFreeNow": true
-      },
-      {
-        "id": "019f62ea-4de4-734f-ac26-d94cb55fef39",
-        "title": "Contractor: The Clean Up Part II",
-        "link": "https://itad.link/019f62ea-4dd6-715c-ba5c-17520a280a59/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/019f62ea-4de4-734f-ac26-d94cb55fef39/banner600.png?t=1784223611",
-        "originalPrice": "19.99 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1796205600000,
-        "expiry": 1796205600,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "19.99 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
       }
     ],
     "upcoming": [
