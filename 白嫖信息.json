@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T22:25:40.072615+08:00",
+  "fetchedAt": "2026-12-04T01:27:56.775363+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00"
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-      "asOf": "2026-12-03T22:25:40.072615+08:00",
+      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+      "asOf": "2026-12-04T01:27:56.775363+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-          "asOf": "2026-12-03T22:25:40.072615+08:00"
+          "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+          "asOf": "2026-12-04T01:27:56.775363+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T22:25:40.072615+08:00",
-          "asOf": "2026-12-03T22:25:40.072615+08:00"
+          "checkedAt": "2026-12-04T01:27:56.775363+08:00",
+          "asOf": "2026-12-04T01:27:56.775363+08:00"
         }
       }
     }
@@ -61,21 +61,21 @@
   "epic": {
     "now": [
       {
-        "title": "Bread and Fred",
+        "title": "Strange Antiquities",
         "status": "ACTIVE",
-        "freeStartAt": 1795708800000,
-        "freeEndAt": 1796313600000,
+        "freeStartAt": 1796313600000,
+        "freeEndAt": 1796918400000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
-        "publisher": "Atari",
-        "creator": "Atari",
-        "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-        "originalPrice": "47.00",
-        "date": "2026/12/04 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362",
-        "cover": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg",
-        "originalPriceDesc": "47.00",
+        "publisher": "Iceberg Interactive",
+        "creator": "Iceberg Interactive",
+        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+        "originalPrice": "56.00",
+        "date": "2026/12/11 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
+        "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
+        "originalPriceDesc": "56.00",
         "isFreeNow": true
       },
       {
@@ -101,26 +101,7 @@
         "creator": ""
       }
     ],
-    "upcoming": [
-      {
-        "title": "Strange Antiquities",
-        "status": "UPCOMING",
-        "freeStartAt": 1796313600000,
-        "freeEndAt": 1796918400000,
-        "offerType": "giveaway",
-        "region": "CN",
-        "source": "epic",
-        "publisher": "Iceberg Interactive",
-        "creator": "Iceberg Interactive",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-        "originalPrice": "56.00",
-        "date": "2026/12/04 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
-        "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
-        "originalPriceDesc": "56.00",
-        "isFreeNow": false
-      }
-    ]
+    "upcoming": []
   },
   "steam": [
     {
@@ -1252,6 +1233,28 @@
   ],
   "gamerpower": [
     {
+      "id": 3870,
+      "title": "Hidden around the World (Mobile) Giveaway",
+      "link": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
+      "platforms": "Android, iOS",
+      "endDate": "2026-12-10 23:59:00",
+      "worth": "$2.99",
+      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg"
+    },
+    {
+      "id": 3869,
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-10 23:59:00",
+      "worth": "$17.99",
+      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
+    },
+    {
       "id": 3825,
       "title": "MAFIA HOTEL (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
@@ -1305,28 +1308,6 @@
       "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
       "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your free IndieGala account.\r\n3. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n4. Go to \"My Library\" to find your game.",
       "cover": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg"
-    },
-    {
-      "id": 3858,
-      "title": "A Tiny Sticker Tale (Mobile) Giveaway",
-      "link": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
-      "platforms": "Android, iOS",
-      "endDate": "2026-12-03 23:59:00",
-      "worth": "$3.99",
-      "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg"
-    },
-    {
-      "id": 3857,
-      "title": "Bread and Fred (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/bread-and-fred-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-03 23:59:00",
-      "worth": "$14.99",
-      "description": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two players must cooperate to climb to the top of a snowy mountain.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg"
     },
     {
       "id": 3346,
@@ -1472,7 +1453,7 @@
       "isPending": false,
       "isMature": true,
       "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261202.1"
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261203"
     },
     {
       "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
@@ -1568,18 +1549,6 @@
       "cover": "https://hb-prd.imgix.net/product-media/5ce579ab0442de86653aa95d9fb814f6282f973b.jpg"
     },
     {
-      "title": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796317250,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fshantae-heroic-heroines-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/7bffa2affc20f3dd31bb8232c01073211835f955.png"
-    },
-    {
       "title": "Build your own Killer Bundle (BundleFestive 2026)",
       "store": "Fanatical",
       "expiry": 1798995600,
@@ -1623,6 +1592,18 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
+    },
+    {
+      "title": "Builder's Blueprint Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1797483609,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg"
     }
   ]
 }
