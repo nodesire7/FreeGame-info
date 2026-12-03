@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T01:27:56.775363+08:00",
+  "fetchedAt": "2026-12-04T04:29:33.055756+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00"
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-      "asOf": "2026-12-04T01:27:56.775363+08:00",
+      "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+      "asOf": "2026-12-04T04:29:33.055756+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-          "asOf": "2026-12-04T01:27:56.775363+08:00"
+          "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+          "asOf": "2026-12-04T04:29:33.055756+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-04T01:27:56.775363+08:00",
-          "asOf": "2026-12-04T01:27:56.775363+08:00"
+          "checkedAt": "2026-12-04T04:29:33.055756+08:00",
+          "asOf": "2026-12-04T04:29:33.055756+08:00"
         }
       }
     }
@@ -105,10 +105,90 @@
   },
   "steam": [
     {
-      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1",
+      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "appId": 844890,
+      "title": "《战舰世界》—入门包：石锤号",
+      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
+      "releaseDate": "2018 年 6 月 21 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥151.25",
+      "finalPrice": "¥0.00",
+      "reviewSummary": "多半好评 此游戏的 662 篇用户评测中有 75% 为好评。",
+      "developers": [
+        "Wargaming Group Limited"
+      ],
+      "publishers": [
+        "Wargaming Group Limited"
+      ],
+      "genres": [
+        "动作",
+        "大型多人在线",
+        "模拟",
+        "免费开玩"
+      ],
+      "shortDescription": "首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。",
+      "detailedDescription": "<p class=\"bb_paragraph\" >首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >此礼包含有：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\" ><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\" ><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\" > 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\" >15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >主要特点：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\" > 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/844890?t=1794565828",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">此礼包含有：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\"><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\"><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\"> 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\">15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">主要特点：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\"> 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\">加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
+      "steamTags": [
+        "免费开玩",
+        "大型多人在线",
+        "模拟",
+        "动作",
+        "海军",
+        "二战",
+        "在线合作",
+        "阖家",
+        "海战",
+        "多人"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 x64 SP1",
+          "处理器: Intel Core 2 Duo 2.66 GHz, Core i3 2.5 GHz, AMD Athlon II X2 2.7 GHz",
+          "内存: 6 GB RAM",
+          "显卡: Nvidia GeForce GT 440/630, AMD Radeon HD 7660",
+          "DIRECTX 版本: 10",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 43 GB 可用空间",
+          "声卡: DirectX 10.1",
+          "附注事项: 1280×720"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 x64 SP1 / 8.1 / 10",
+          "处理器: Intel Core i5 3.4 GHz, AMD FX 6350 3.9 GHz",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GeForce GTX 660, AMD Radeon R9 270x",
+          "DIRECTX 版本: 11",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 45 GB 可用空间",
+          "声卡: DirectX 11",
+          "附注事项: 1920×1080"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
       "appId": 3896600,
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "releaseDate": "2026 年 12 月 3 日",
       "platforms": [
@@ -175,6 +255,29 @@
         ]
       },
       "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "018d937f-65fa-7257-a16c-66ce45b38171",
+      "title": "World of Warships — Starter Pack: Ishizuchi",
+      "link": "https://itad.link/01a23d1e-9d04-70b0-b5d9-2efeb4b4caef/?app=1rl7p4",
+      "cover": "https://assets.isthereanydeal.com/018d937f-65fa-7257-a16c-66ce45b38171/banner600.jpg?t=1796230209",
+      "originalPrice": "151.25 CNY",
+      "price": "免费",
+      "description": "Steam 限时免费",
+      "platforms": [
+        "Windows"
+      ],
+      "freeEndAt": 1798221600000,
+      "expiry": 1798221600,
+      "status": "ACTIVE",
+      "date": "",
+      "source": "itad",
+      "offerType": "giveaway",
+      "region": "CN",
+      "image": "https://assets.isthereanydeal.com/018d937f-65fa-7257-a16c-66ce45b38171/banner600.jpg?t=1796230209",
+      "discountText": "-100%",
+      "finalPrice": "0",
+      "shortDescription": "Steam 限时免费"
     },
     {
       "id": 3716,
@@ -1233,6 +1336,17 @@
   ],
   "gamerpower": [
     {
+      "id": 1294,
+      "title": "Die Young (IndieGala) Giveaway",
+      "link": "https://www.gamerpower.com/die-young",
+      "platforms": "PC, DRM-Free",
+      "endDate": "",
+      "worth": "$19.99",
+      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "instructions": "1. Login into your free IndieGala account.\r\n2. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n3. Go to \"My Library\" to find your game.",
+      "cover": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg"
+    },
+    {
       "id": 3870,
       "title": "Hidden around the World (Mobile) Giveaway",
       "link": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
@@ -1432,6 +1546,41 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Built Differently: Builder Games",
+      "store": "Humble Bundle",
+      "expiry": 1796576457,
+      "gameCount": 10,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilt-differently-builder-games-holiday-encore-2026",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/4f68466e6750d3e5fc56d3d5c6543d264ffee511.png"
+    },
+    {
+      "title": "Blades & Kingdom Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1798174807,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fblades-kingdom-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/31c9471c92771720798bcb3bc32c8f387193c93b.jpg"
+    },
+    {
+      "title": "Build Your Own Platinum Collection (Dec 2026)",
+      "store": "Fanatical",
+      "expiry": 1799247600,
+      "gameCount": 22,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fplatinum-collection-build-your-own-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "A Tactical Turn of Events Bundle",
       "store": "Humble Bundle",
       "expiry": 1798088405,
@@ -1570,40 +1719,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png"
-    },
-    {
-      "title": "Creator Day & Black Friday 2026",
-      "store": "Itch.io",
-      "expiry": 1797012000,
-      "gameCount": 3,
-      "offerType": "bundle",
-      "url": "https://itch.io/s/225969/creator-day-black-friday-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other"
-    },
-    {
-      "title": "Build Your Own Boomer Shooter Bundle",
-      "store": "Fanatical",
-      "expiry": 1798704000,
-      "gameCount": 30,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
-      "title": "Builder's Blueprint Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797483609,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilders-blueprint-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/7e7d4f8a4a7d60b09d9b0e531a17e852ff825952.jpg"
     }
   ]
 }
