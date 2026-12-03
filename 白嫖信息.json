@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T16:22:39.561098+08:00",
+  "fetchedAt": "2026-12-03T19:24:08.397321+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00"
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-      "asOf": "2026-12-03T16:22:39.561098+08:00",
+      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+      "asOf": "2026-12-03T19:24:08.397321+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-          "asOf": "2026-12-03T16:22:39.561098+08:00"
+          "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+          "asOf": "2026-12-03T19:24:08.397321+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T16:22:39.561098+08:00",
-          "asOf": "2026-12-03T16:22:39.561098+08:00"
+          "checkedAt": "2026-12-03T19:24:08.397321+08:00",
+          "asOf": "2026-12-03T19:24:08.397321+08:00"
         }
       }
     }
@@ -124,6 +124,78 @@
   },
   "steam": [
     {
+      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1",
+      "appId": 3896600,
+      "title": "Edge of Memories - Legacy Costume Pack",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
+      "releaseDate": "2026 年 12 月 3 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥15.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Midgar Studio"
+      ],
+      "publishers": [
+        "Nacon"
+      ],
+      "genres": [
+        "角色扮演"
+      ],
+      "shortDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！",
+      "detailedDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br />\n<br />\n包含内容：<br />\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br />\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br />\n<br />\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3896600?t=1796288552",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br>\n<br>\n包含内容：<br>\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br>\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br>\n<br>\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
+      "steamTags": [
+        "角色扮演",
+        "动作",
+        "日系角色扮演",
+        "单人",
+        "动漫",
+        "奇幻",
+        "剧情丰富",
+        "动作角色扮演",
+        "女性主角",
+        "冒险"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 - 11",
+          "处理器: Intel Core i7-8700K or AMD Ryzen 5 1600X",
+          "内存: 12 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB or Intel Arc A580, 8 GB",
+          "DIRECTX 版本: 12",
+          "存储空间: 需要 22 GB 可用空间",
+          "附注事项: Please note that these informations aren't final and may be subject to change until the launch of the game."
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i5-12600K or AMD Ryzen 5 7600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3070, 8 GB or AMD Radeon RX 6750 XT, 12 GB or Intel Arc B580, 12 GB",
+          "DIRECTX 版本: 12",
+          "存储空间: 需要 22 GB 可用空间"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
+    },
+    {
       "id": 3716,
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "link": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
@@ -139,10 +211,10 @@
   ],
   "psn": [
     {
-      "title": "Tony Hawk’s Pro Skater 3+4 - Cross-Gen Edition",
+      "title": "《Tony Hawk's™ Pro Skater™ 3+4》- 跨世代版",
       "link": "https://www.playstation.com/zh-hans-hk/games/tony-hawks-pro-skater-3-4/",
       "cover": "https://gmedia.playstation.com/is/image/SIEPDC/Tony-Hawks-Pro-Skater-3-and-4-screenshot-01-26feb25",
-      "description": "",
+      "description": "结识全新的滑板手，每位都配备了潮流服饰和独特招式，随后进入激动人心的公园，在多种模式中独自或与他人一起滑行。",
       "platform": "PS Plus",
       "region": "HK",
       "offerType": "subscription",
@@ -162,10 +234,10 @@
       ]
     },
     {
-      "title": "Dragon Ball Xenoverse 2",
+      "title": "七龙珠 异战2",
       "link": "https://www.playstation.com/zh-hans-hk/games/dragon-ball-xenoverse-2/",
       "cover": "https://gmedia.playstation.com/is/image/SIEPDC/dragon-ball-xenoverse-2-screenshot-01-en-181126",
-      "description": "",
+      "description": "创建您的专属角色，探索肯特都并与该系列中的经典角色组队，准备好与强敌战斗并拯救历史的进程。",
       "platform": "PS Plus",
       "region": "HK",
       "offerType": "subscription",
@@ -188,7 +260,7 @@
       "title": "Hello Neighbor",
       "link": "https://www.playstation.com/zh-hans-hk/games/hello-neighbor/",
       "cover": "https://gmedia.playstation.com/is/image/SIEPDC/hello-neighbor-screenshot-01-en-290926",
-      "description": "",
+      "description": "在这款紧张刺激的潜行恐怖游戏中，潜入邻居家，揭开他地下室里隐藏的秘密。",
       "platform": "PS Plus",
       "region": "HK",
       "offerType": "subscription",
@@ -228,6 +300,56 @@
     }
   ],
   "xbox": [
+    {
+      "id": "9NDF1F263RZ4",
+      "title": "ARC Raiders",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NDF1F263RZ4",
+      "cover": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "publisher": "Embark Studios",
+      "releaseDate": "",
+      "date": "",
+      "description": "《ARC Raiders》是一款即將推出的多人撤離冒險遊戲，背景設在致命的未來地球，被稱為ARC的神秘機器是這裡的一大威脅，所到之處滿目瘡痍。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
+      "id": "9NL8MF491NRZ",
+      "title": "自由足球2",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NL8MF491NRZ",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+      "publisher": "JOYCITY Corp.",
+      "releaseDate": "",
+      "date": "",
+      "description": "FreeStyle Football 2 是一款線上多人足球遊戲，提供具有獨特角色分工與技能의 5v5 對抗。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Sports",
+        "Action & adventure"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "9NMBDPRKK1XF",
       "title": "Hela: of Mice & Magic",
