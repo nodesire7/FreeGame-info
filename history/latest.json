@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T19:24:08.397321+08:00",
+  "fetchedAt": "2026-12-03T22:25:40.072615+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00"
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-      "asOf": "2026-12-03T19:24:08.397321+08:00",
+      "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+      "asOf": "2026-12-03T22:25:40.072615+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-          "asOf": "2026-12-03T19:24:08.397321+08:00"
+          "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+          "asOf": "2026-12-03T22:25:40.072615+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T19:24:08.397321+08:00",
-          "asOf": "2026-12-03T19:24:08.397321+08:00"
+          "checkedAt": "2026-12-03T22:25:40.072615+08:00",
+          "asOf": "2026-12-03T22:25:40.072615+08:00"
         }
       }
     }
@@ -1251,6 +1251,17 @@
     }
   ],
   "gamerpower": [
+    {
+      "id": 3825,
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-07 23:59:00",
+      "worth": "$1.99",
+      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg"
+    },
     {
       "id": 3863,
       "title": "Lonely in the Winter (itch.io) Giveaway",
