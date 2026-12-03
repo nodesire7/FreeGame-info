@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T13:21:10.393460+08:00",
+  "fetchedAt": "2026-12-03T16:22:39.561098+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00"
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-      "asOf": "2026-12-03T13:21:10.393460+08:00",
+      "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+      "asOf": "2026-12-03T16:22:39.561098+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-          "asOf": "2026-12-03T13:21:10.393460+08:00"
+          "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+          "asOf": "2026-12-03T16:22:39.561098+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-03T13:21:10.393460+08:00",
-          "asOf": "2026-12-03T13:21:10.393460+08:00"
+          "checkedAt": "2026-12-03T16:22:39.561098+08:00",
+          "asOf": "2026-12-03T16:22:39.561098+08:00"
         }
       }
     }
@@ -77,6 +77,28 @@
         "cover": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg",
         "originalPriceDesc": "47.00",
         "isFreeNow": true
+      },
+      {
+        "id": "01a035e5-5d04-73a2-9084-34bc6706c497",
+        "title": "MAFIA HOTEL",
+        "link": "https://itad.link/01a08352-6b36-732e-b22b-5a10be1e1529/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/01a035e5-5d04-73a2-9084-34bc6706c497/banner600.jpg?t=1793300714",
+        "originalPrice": "6 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1796623980000,
+        "expiry": 1796623980,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "6 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
       }
     ],
     "upcoming": [
