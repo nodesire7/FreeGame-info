@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T19:36:05.169011+08:00",
+  "fetchedAt": "2026-12-04T22:37:47.466099+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00"
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-      "asOf": "2026-12-04T19:36:05.169011+08:00",
+      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+      "asOf": "2026-12-04T22:37:47.466099+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-          "asOf": "2026-12-04T19:36:05.169011+08:00"
+          "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+          "asOf": "2026-12-04T22:37:47.466099+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-04T19:36:05.169011+08:00",
-          "asOf": "2026-12-04T19:36:05.169011+08:00"
+          "checkedAt": "2026-12-04T22:37:47.466099+08:00",
+          "asOf": "2026-12-04T22:37:47.466099+08:00"
         }
       }
     }
@@ -384,6 +384,30 @@
     }
   ],
   "xbox": [
+    {
+      "id": "9NB9DVK9HXVF",
+      "title": "掘地求財：土給得",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NB9DVK9HXVF",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30789.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.d1fa9090-2572-4c84-8dd3-67e62e35dcce",
+      "publisher": "rokaplay",
+      "releaseDate": "",
+      "date": "",
+      "description": "原本是在海灘挖洞的極簡遊戲，現在可以和朋友一起挖了。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Simulation"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "9NDF1F263RZ4",
       "title": "ARC Raiders",
@@ -1602,7 +1626,7 @@
       "isPending": false,
       "isMature": true,
       "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261203"
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261204.1"
     },
     {
       "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
