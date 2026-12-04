@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T01:40:09.593968+08:00",
+  "fetchedAt": "2026-12-05T04:41:30.307702+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00"
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-      "asOf": "2026-12-05T01:40:09.593968+08:00",
+      "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+      "asOf": "2026-12-05T04:41:30.307702+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-          "asOf": "2026-12-05T01:40:09.593968+08:00"
+          "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+          "asOf": "2026-12-05T04:41:30.307702+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-05T01:40:09.593968+08:00",
-          "asOf": "2026-12-05T01:40:09.593968+08:00"
+          "checkedAt": "2026-12-05T04:41:30.307702+08:00",
+          "asOf": "2026-12-05T04:41:30.307702+08:00"
         }
       }
     }
@@ -409,6 +409,28 @@
       "source": "xbox"
     },
     {
+      "id": "9N40V65R2R3R",
+      "title": "自由足球2",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9N40V65R2R3R",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63299.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.bdb77c4c-dafe-4dda-85f1-b542a578b9ce",
+      "publisher": "JOYCITY Corp.",
+      "releaseDate": "",
+      "date": "",
+      "description": "一場嶄新的足球革命,即將在人工島嶼「拉納」揭開序幕!\n\n《自由式足球2》是一款節奏明快的5v5線上團隊運動遊戲,5名玩家組成一支隊伍,各自即時操控一名角色。自由式足球誕生於烏托邦島嶼拉納狹窄的街巷之中,打破傳統11人制足球規則,締造出一項快速、火爆的全新運動。\n\n1人1角色操作,稱霸球場\n化身個性十足的角色,體驗融合運動與動作元素的全新玩法。勝負取決於瞬間的傳球判斷、默契的協防與戰術技能連攜。展現行雲流水的盤球技巧,發動角色專屬技能,與隊友攜手完成驚心動魄的逆轉好戲。\n\n展現自我風格,勇闖排行榜巔峰\n透過專屬角色造型、街頭服飾與炫酷動作等豐富的自訂功能,展現獨一無二的個人魅力。在10~20小時的章節式劇情模式中探索拉納的隱藏故事,或在專為電競打造的競技聯賽與俱樂部錦標賽中一試身手。\n\n5v5。自由式足球。你敢應戰嗎?",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
       "id": "9NDF1F263RZ4",
       "title": "ARC Raiders",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9NDF1F263RZ4",
@@ -423,31 +445,6 @@
       "genres": [
         "Action & adventure",
         "Shooter"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9NL8MF491NRZ",
-      "title": "自由足球2",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9NL8MF491NRZ",
-      "cover": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
-      "publisher": "JOYCITY Corp.",
-      "releaseDate": "",
-      "date": "",
-      "description": "FreeStyle Football 2 是一款線上多人足球遊戲，提供具有獨特角色分工與技能의 5v5 對抗。",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Sports",
-        "Action & adventure"
       ],
       "features": [],
       "platforms": [
@@ -1570,6 +1567,29 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796662834,
+      "gameCount": 14,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/cd70f6285ef68c9af890c2fa7cb0893071393639.png"
+    },
+    {
+      "title": "Build Your Own Prestige Collection (XL Edition)",
+      "store": "Fanatical",
+      "expiry": 1801062000,
+      "gameCount": 30,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fprestige-collection-build-your-own-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "Holiday Encore 2026: Built Differently: Builder Games",
       "store": "Humble Bundle",
       "expiry": 1796576457,
@@ -1716,28 +1736,6 @@
       "gameCount": 30,
       "offerType": "bundle",
       "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-killer-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
-      "title": "Creator Day & Black Friday 2026",
-      "store": "Itch.io",
-      "expiry": 1797012000,
-      "gameCount": 3,
-      "offerType": "bundle",
-      "url": "https://itch.io/s/225969/creator-day-black-friday-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other"
-    },
-    {
-      "title": "Build Your Own Boomer Shooter Bundle",
-      "store": "Fanatical",
-      "expiry": 1798704000,
-      "gameCount": 30,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle",
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
