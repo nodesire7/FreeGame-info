@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T22:37:47.466099+08:00",
+  "fetchedAt": "2026-12-05T01:40:09.593968+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00"
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-      "asOf": "2026-12-04T22:37:47.466099+08:00",
+      "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+      "asOf": "2026-12-05T01:40:09.593968+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-          "asOf": "2026-12-04T22:37:47.466099+08:00"
+          "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+          "asOf": "2026-12-05T01:40:09.593968+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-04T22:37:47.466099+08:00",
-          "asOf": "2026-12-04T22:37:47.466099+08:00"
+          "checkedAt": "2026-12-05T01:40:09.593968+08:00",
+          "asOf": "2026-12-05T01:40:09.593968+08:00"
         }
       }
     }
@@ -120,7 +120,7 @@
       "region": "CN",
       "originalPrice": "¥151.25",
       "finalPrice": "¥0.00",
-      "reviewSummary": "多半好评 此游戏的 663 篇用户评测中有 75% 为好评。",
+      "reviewSummary": "多半好评 此游戏的 664 篇用户评测中有 75% 为好评。",
       "developers": [
         "Wargaming Group Limited"
       ],
@@ -1675,18 +1675,6 @@
       "cover": "https://cdn.humblebundle.com/static/hashed/8a88fa654693019cbe2ea724259402d591fd26e6.jpg"
     },
     {
-      "title": "Holiday Encore 2026: Love You to Death Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796403641,
-      "gameCount": 8,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flove-you-to-death-bundle-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/6409d5702a503e652094756134aeb33ed65075a5.png"
-    },
-    {
       "title": "Build Your Own Quest & Conquer Bundle",
       "store": "Fanatical",
       "expiry": 1799081226,
@@ -1733,16 +1721,26 @@
       "storeFamily": "fanatical"
     },
     {
-      "title": "Holiday Encore 2026: Arc Systems Works: Evo Collection",
-      "store": "Humble Bundle",
-      "expiry": 1796403600,
-      "gameCount": 10,
+      "title": "Creator Day & Black Friday 2026",
+      "store": "Itch.io",
+      "expiry": 1797012000,
+      "gameCount": 3,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Farc-system-works-evo-collection-holiday-encore",
+      "url": "https://itch.io/s/225969/creator-day-black-friday-2026",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a7f3fa91dc1cac29c133ce43665dc07f90c8fdf4.png"
+      "storeFamily": "other"
+    },
+    {
+      "title": "Build Your Own Boomer Shooter Bundle",
+      "store": "Fanatical",
+      "expiry": 1798704000,
+      "gameCount": 30,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-boomer-shooter-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
     }
   ]
 }
