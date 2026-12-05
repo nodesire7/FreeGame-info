@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T22:50:18.180079+08:00",
+  "fetchedAt": "2026-12-06T01:51:41.259104+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00"
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-      "asOf": "2026-12-05T22:50:18.180079+08:00",
+      "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+      "asOf": "2026-12-06T01:51:41.259104+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-          "asOf": "2026-12-05T22:50:18.180079+08:00"
+          "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+          "asOf": "2026-12-06T01:51:41.259104+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-05T22:50:18.180079+08:00",
-          "asOf": "2026-12-05T22:50:18.180079+08:00"
+          "checkedAt": "2026-12-06T01:51:41.259104+08:00",
+          "asOf": "2026-12-06T01:51:41.259104+08:00"
         }
       }
     }
@@ -120,7 +120,7 @@
       "region": "CN",
       "originalPrice": "¥151.25",
       "finalPrice": "¥0.00",
-      "reviewSummary": "多半好评 此游戏的 664 篇用户评测中有 75% 为好评。",
+      "reviewSummary": "多半好评 此游戏的 665 篇用户评测中有 75% 为好评。",
       "developers": [
         "Wargaming Group Limited"
       ],
@@ -1276,31 +1276,6 @@
       "source": "xbox"
     },
     {
-      "id": "9N4PT8HGCDHQ",
-      "title": "Gears of War: E-Day",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9N4PT8HGCDHQ",
-      "cover": "https://store-images.s-microsoft.com/image/apps.58579.13978914104035031.46ab30c4-87b3-48d6-9e4a-ed44b301b17a.0c0f53d8-d3af-4c48-a1a6-22b31c4ec463",
-      "publisher": "Xbox Game Studios",
-      "releaseDate": "",
-      "date": "",
-      "description": "體驗「事變日」的恐怖與殘酷。加入馬可斯‧菲尼克斯和多姆‧聖地牙哥的行列，當獸族群從地底爆發湧現時，展開一場為生存而戰的絕望之戰。",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Shooter",
-        "Action & adventure"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
       "id": "9N9K5QP9G3GL",
       "title": "VOID/BREAKER",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N9K5QP9G3GL",
@@ -1563,6 +1538,18 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: MECHA MANIA Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796749219,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fmecha-mania-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/53ef6f97f5e014261a86fbc920e4ae398793645d.png"
+    },
+    {
       "title": "Wholesome Snack 2026: Showcase Bundle",
       "store": "Humble Bundle",
       "expiry": 1798261215,
@@ -1667,18 +1654,6 @@
       "isMature": true,
       "storeFamily": "indiegala",
       "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261205.1"
-    },
-    {
-      "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796490021,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ftower-defense-2-2026-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/ddeaede434097126d979c13d43de621b715b91d1.png"
     },
     {
       "title": "Build Your Own Mega Bento Bundle",
