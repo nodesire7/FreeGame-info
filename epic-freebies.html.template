@@ -698,7 +698,7 @@ footer a {
 </style><noscript><style>.platform-tabs{display:none}.epic-freebies__panel.hidden{display:block!important}</style></noscript></head>
 <body>
 <amp-auto-ads type="adsense" data-ad-client="ca-pub-9956808351564739"></amp-auto-ads>
-<header class="top"><div class="wrap"><a class="brand" href="./"><img src="logo.png" width="28" height="28" alt="">GBTGAME</a>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="GBTGAME-final.svg" alt="GBTGAME" width="176" height="36" style="width:176px;height:36px;object-fit:contain;flex-shrink:0"></a>
 <nav aria-label="站点导航"><a href="./" aria-current="page">活动速报</a><a href="history/">历史归档</a><a href="feed.xml">RSS 订阅</a></nav></div></header>
 <main class="wrap"><header class="mast"><div><h1>白嫖游戏速报</h1><p>追踪限时领取、会员游戏与跨平台礼包。</p></div>
 <div class="mast-tools"><div class="mast-meta"><small>更新于 {{FETCHED_AT}}（北京时间）</small><a class="share-button" data-share-button href="{{SHARE_BUTTON_URL}}" download="{{SHARE_BUTTON_FILENAME}}" {{SHARE_BUTTON_DISABLED}}>{{SHARE_BUTTON_LABEL}}</a></div>{{READER_QR}}</div></header>
