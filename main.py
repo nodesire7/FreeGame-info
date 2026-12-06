@@ -404,6 +404,8 @@ def main() -> Tuple[Optional[str], Optional[str]]:
         pending.write_text(serialized, encoding="utf-8")
         pending.replace(path)
 
+    shutil.copy2("GBTGAME-final.svg", os.path.join(output_dir, "GBTGAME-final.svg"))
+
     # 复制 logo.png 到 site 目录
     if os.path.exists("logo.png"):
         logo_dest = os.path.join(output_dir, "logo.png")
