@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T23:39:15.799397+08:00",
+  "fetchedAt": "2026-12-07T02:40:30.199990+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00"
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-      "asOf": "2026-12-06T23:39:15.799397+08:00",
+      "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+      "asOf": "2026-12-07T02:40:30.199990+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-          "asOf": "2026-12-06T23:39:15.799397+08:00"
+          "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+          "asOf": "2026-12-07T02:40:30.199990+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-06T23:39:15.799397+08:00",
-          "asOf": "2026-12-06T23:39:15.799397+08:00"
+          "checkedAt": "2026-12-07T02:40:30.199990+08:00",
+          "asOf": "2026-12-07T02:40:30.199990+08:00"
         }
       }
     }
@@ -1502,9 +1502,21 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Decked Out Collection:Great on Handheld",
+      "store": "Humble Bundle",
+      "expiry": 1796835600,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdecked-out-collection-great-on-handheld-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/59ae9888e38fc4fe8062565104b0e52f7b1e1b61.png"
+    },
+    {
       "title": "Holiday Encore 2026: MECHA MANIA Bundle",
       "store": "Humble Bundle",
-      "expiry": 1796749219,
+      "expiry": 1796749200,
       "gameCount": 9,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fmecha-mania-holiday-encore",
@@ -1540,7 +1552,7 @@
     {
       "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
       "store": "Humble Bundle",
-      "expiry": 1796662834,
+      "expiry": 1796662800,
       "gameCount": 14,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
@@ -1559,18 +1571,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "Holiday Encore 2026: Built Differently: Builder Games",
-      "store": "Humble Bundle",
-      "expiry": 1796576457,
-      "gameCount": 10,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbuilt-differently-builder-games-holiday-encore-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/4f68466e6750d3e5fc56d3d5c6543d264ffee511.png"
     },
     {
       "title": "Blades & Kingdom Bundle",
@@ -1620,6 +1620,18 @@
       "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261205.1"
     },
     {
+      "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796662800,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ftower-defense-2-2026-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/ddeaede434097126d979c13d43de621b715b91d1.png"
+    },
+    {
       "title": "Build Your Own Mega Bento Bundle",
       "store": "Fanatical",
       "expiry": 1799161200,
@@ -1654,27 +1666,16 @@
       "cover": "https://cdn.humblebundle.com/static/hashed/8a88fa654693019cbe2ea724259402d591fd26e6.jpg"
     },
     {
-      "title": "Build Your Own Quest & Conquer Bundle",
-      "store": "Fanatical",
-      "expiry": 1799081226,
-      "gameCount": 17,
+      "title": "Holiday Encore 2026: Love You to Death Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796749200,
+      "gameCount": 8,
       "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-quest-and-conquer-bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flove-you-to-death-bundle-holiday-encore",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
-      "title": "Mountains of Mad Deals Bundle",
-      "store": "GreenManGaming",
-      "expiry": 1797962400,
-      "gameCount": 6,
-      "offerType": "bundle",
-      "url": "https://greenmangaming.sjv.io/c/2545989/3298418/15105?u=https%3A%2F%2Fwww.greenmangamingbundles.com%2Fbundles%2Fmountains-of-mad-deals-bundle%2F",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other",
-      "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_MMD.original.jpg"
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/6409d5702a503e652094756134aeb33ed65075a5.png"
     }
   ]
 }
