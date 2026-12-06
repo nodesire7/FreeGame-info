@@ -786,7 +786,7 @@ def render_history_page(records: list[dict[str, Any]], *, template_path: str, ba
     return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{escape_html(base_title)}</title><link rel="icon" href="../logo.png"><link rel="alternate" type="application/rss+xml" href="../feed.xml">
     <script data-cfasync="false" async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9956808351564739"></script>{style}</head>
-    <body><header class="top"><div class="wrap"><a class="brand" href="../"><img width="28" height="28" src="../logo.png" alt="">GBTGAME</a>
+    <body><header class="top"><div class="wrap"><a class="brand" href="../"><img src="../GBTGAME-final.svg" alt="GBTGAME" width="176" height="36" style="width:176px;height:36px;object-fit:contain;flex-shrink:0"></a>
     <nav aria-label="站点导航"><a href="../">活动速报</a><a aria-current="page" href="./">历史归档</a><a href="../feed.xml">RSS 订阅</a></nav></div></header>
     <main class="wrap archive"><div class="mast"><div><h1>历史归档</h1><p>展开抓取记录，查看当时收录的活动、价格与领取期限。</p></div>{render_reader_qr()}</div>
     <div class="archive-heading"><h2>按时间浏览</h2><span>共 {total} 期 · 第 {page}/{pages} 页 · 北京时间</span></div>{pager}{detail}{pager}</main>
