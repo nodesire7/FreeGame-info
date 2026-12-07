@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T14:45:48.096783+08:00",
+  "fetchedAt": "2026-12-07T17:47:19.408184+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00"
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-      "asOf": "2026-12-07T14:45:48.096783+08:00",
+      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+      "asOf": "2026-12-07T17:47:19.408184+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-          "asOf": "2026-12-07T14:45:48.096783+08:00"
+          "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+          "asOf": "2026-12-07T17:47:19.408184+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-07T14:45:48.096783+08:00",
-          "asOf": "2026-12-07T14:45:48.096783+08:00"
+          "checkedAt": "2026-12-07T17:47:19.408184+08:00",
+          "asOf": "2026-12-07T17:47:19.408184+08:00"
         }
       }
     }
@@ -1203,32 +1203,6 @@
       "platform": "Xbox Game Pass",
       "genres": [
         "Action & adventure"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9P5QV5XX8S9H",
-      "title": "Neon Abyss 2",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9P5QV5XX8S9H",
-      "cover": "https://store-images.s-microsoft.com/image/apps.11563.14568732908027610.68635d5d-3a83-401c-989b-7640ee69ed9c.34d576fc-b83b-46ab-939e-a06d96e8f02c",
-      "publisher": "Kepler Interactive",
-      "releaseDate": "",
-      "date": "",
-      "description": "快一起踏入《Neon Abyss 2》的賽博奇幻 Roguelike 世界中！搭配種類數不盡的戰鬥風格、以及毫無極限的物品協同效果，每一輪都充滿緊湊刺激的動作場面，帶來絕對難忘的體驗。\n",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Platformer",
-        "Action & adventure",
-        "Shooter"
       ],
       "features": [],
       "platforms": [
