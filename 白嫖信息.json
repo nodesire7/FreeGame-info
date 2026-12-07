@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T17:47:19.408184+08:00",
+  "fetchedAt": "2026-12-07T20:48:56.131850+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00"
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-      "asOf": "2026-12-07T17:47:19.408184+08:00",
+      "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+      "asOf": "2026-12-07T20:48:56.131850+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-          "asOf": "2026-12-07T17:47:19.408184+08:00"
+          "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+          "asOf": "2026-12-07T20:48:56.131850+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-07T17:47:19.408184+08:00",
-          "asOf": "2026-12-07T17:47:19.408184+08:00"
+          "checkedAt": "2026-12-07T20:48:56.131850+08:00",
+          "asOf": "2026-12-07T20:48:56.131850+08:00"
         }
       }
     }
@@ -1569,7 +1569,7 @@
       "isPending": false,
       "isMature": true,
       "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261205.1"
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261207"
     },
     {
       "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
