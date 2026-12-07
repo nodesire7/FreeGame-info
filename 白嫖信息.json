@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T02:53:20.478108+08:00",
+  "fetchedAt": "2026-12-08T05:55:28.907242+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00"
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-      "asOf": "2026-12-08T02:53:20.478108+08:00",
+      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+      "asOf": "2026-12-08T05:55:28.907242+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-          "asOf": "2026-12-08T02:53:20.478108+08:00"
+          "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+          "asOf": "2026-12-08T05:55:28.907242+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-08T02:53:20.478108+08:00",
-          "asOf": "2026-12-08T02:53:20.478108+08:00"
+          "checkedAt": "2026-12-08T05:55:28.907242+08:00",
+          "asOf": "2026-12-08T05:55:28.907242+08:00"
         }
       }
     }
@@ -157,13 +157,54 @@
       ],
       "shortDescription": "首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。",
       "detailedDescription": "<p class=\"bb_paragraph\" >首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >此礼包含有：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\" ><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\" ><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\" > 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\" >15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >主要特点：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\" > 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/844890?t=1794565828",
       "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">此礼包含有：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\"><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\"><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\"> 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\">15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">主要特点：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\"> 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\">加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
+      "steamTags": [
+        "免费开玩",
+        "大型多人在线",
+        "模拟",
+        "动作",
+        "海军",
+        "二战",
+        "在线合作",
+        "阖家",
+        "海战",
+        "多人"
+      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      }
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 x64 SP1",
+          "处理器: Intel Core 2 Duo 2.66 GHz, Core i3 2.5 GHz, AMD Athlon II X2 2.7 GHz",
+          "内存: 6 GB RAM",
+          "显卡: Nvidia GeForce GT 440/630, AMD Radeon HD 7660",
+          "DIRECTX 版本: 10",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 43 GB 可用空间",
+          "声卡: DirectX 10.1",
+          "附注事项: 1280×720"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 x64 SP1 / 8.1 / 10",
+          "处理器: Intel Core i5 3.4 GHz, AMD FX 6350 3.9 GHz",
+          "内存: 8 GB RAM",
+          "显卡: Nvidia GeForce GTX 660, AMD Radeon R9 270x",
+          "DIRECTX 版本: 11",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 45 GB 可用空间",
+          "声卡: DirectX 11",
+          "附注事项: 1920×1080"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
     },
     {
       "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
@@ -1419,6 +1460,18 @@
       "region": "CN"
     },
     {
+      "title": "Outright Games x GameMill BIG Family Fun Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1798520437,
+      "gameCount": 11,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Foutright-games-x-gamemill-big-family-fun-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/2701918bbdcf6baee2fd07a1ecc59fd9dd9f8687.jpg"
+    },
+    {
       "title": "Holiday Encore 2026: Sekai Project 2026 Bundle",
       "store": "Humble Bundle",
       "expiry": 1796922015,
@@ -1580,18 +1633,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://cdn.humblebundle.com/static/hashed/8a88fa654693019cbe2ea724259402d591fd26e6.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Love You to Death Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796749200,
-      "gameCount": 8,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flove-you-to-death-bundle-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/6409d5702a503e652094756134aeb33ed65075a5.png"
     }
   ]
 }
