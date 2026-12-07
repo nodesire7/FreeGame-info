@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T23:50:20.612989+08:00",
+  "fetchedAt": "2026-12-08T02:53:20.478108+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00"
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-      "asOf": "2026-12-07T23:50:20.612989+08:00",
+      "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+      "asOf": "2026-12-08T02:53:20.478108+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-          "asOf": "2026-12-07T23:50:20.612989+08:00"
+          "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+          "asOf": "2026-12-08T02:53:20.478108+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-07T23:50:20.612989+08:00",
-          "asOf": "2026-12-07T23:50:20.612989+08:00"
+          "checkedAt": "2026-12-08T02:53:20.478108+08:00",
+          "asOf": "2026-12-08T02:53:20.478108+08:00"
         }
       }
     }
@@ -77,6 +77,50 @@
         "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
         "originalPriceDesc": "56.00",
         "isFreeNow": true
+      },
+      {
+        "id": "018d937f-1a00-7064-9c99-c6630605e697",
+        "title": "Julai",
+        "link": "https://itad.link/018d996a-d97d-732a-a353-5069127c7a6b/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-1a00-7064-9c99-c6630605e697/banner600.jpg",
+        "originalPrice": "31 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1797274800000,
+        "expiry": 1797274800,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "31 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "018d937e-f52e-721f-a1f7-012add6f7962",
+        "title": "Zi",
+        "link": "https://itad.link/018d959b-b513-703e-886e-58a6bbda785a/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937e-f52e-721f-a1f7-012add6f7962/banner600.jpg",
+        "originalPrice": "31 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1797274800000,
+        "expiry": 1797274800,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "31 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
       }
     ],
     "upcoming": []
@@ -113,54 +157,13 @@
       ],
       "shortDescription": "首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。",
       "detailedDescription": "<p class=\"bb_paragraph\" >首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >此礼包含有：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\" ><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\" ><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\" > 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\" >15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\" >15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >主要特点：</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\" > 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/c6b82804ac904eced60c18bbc650774f0839b6a8/header.jpg?t=1794565828",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/844890?t=1794565828",
       "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">首次踏入《战舰世界》的险恶海域吗？从加值战列舰、能加速进度的经济加成，以及有机会掉落更多珍贵资源的补给箱来强势开局。</p><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">此礼包含有：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号 | </strong>日本IV级加值战列舰；附带一名6技能点指挥官和一个港口船位</p></li><li><p class=\"bb_paragraph\"><strong> 主要武器修改型1：</strong>提升主炮组和鱼雷发射管存活性和维修速度的战舰升级品。</p></li><li><p class=\"bb_paragraph\"><strong>伤害控制系统修改型1：</strong>此升级品可降低进水和起火的风险。</p></li><li><p class=\"bb_paragraph\"> 3x “亚洲灯笼”永久涂装</p></li><li><p class=\"bb_paragraph\">15x “指挥官经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “银币+20%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “战舰经验+100%”消耗型经济加成</p></li><li><p class=\"bb_paragraph\">15x “全局经验+300%”消耗型经济加成</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\"></p><h2 class=\"bb_tag\">主要特点：</h2><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\"><strong>石锤号：</strong>主炮高效且装填快速、航速与机动性良好，但装甲防护较弱。</p></li><li><p class=\"bb_paragraph\"> 经济加成可于每场战斗前安装，以提高资源收益。</p><p class=\"bb_paragraph\"></p></li></ul><p class=\"bb_paragraph\">加值战舰每场战斗能获得更多银币，且战后维护费用更少。指派指挥官至这些战舰时无需重新训练。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">每个账号只能购买此DLC一次。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">游戏中每艘战舰只能拥有一艘。若您已在港口中拥有此战舰，购买此DLC时不会获得任何补偿。</p>",
-      "steamTags": [
-        "免费开玩",
-        "大型多人在线",
-        "模拟",
-        "动作",
-        "海军",
-        "二战",
-        "在线合作",
-        "阖家",
-        "海战",
-        "多人"
-      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统 *: Windows 7 x64 SP1",
-          "处理器: Intel Core 2 Duo 2.66 GHz, Core i3 2.5 GHz, AMD Athlon II X2 2.7 GHz",
-          "内存: 6 GB RAM",
-          "显卡: Nvidia GeForce GT 440/630, AMD Radeon HD 7660",
-          "DIRECTX 版本: 10",
-          "网络: 宽带互联网连接",
-          "存储空间: 需要 43 GB 可用空间",
-          "声卡: DirectX 10.1",
-          "附注事项: 1280×720"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "操作系统 *: Windows 7 x64 SP1 / 8.1 / 10",
-          "处理器: Intel Core i5 3.4 GHz, AMD FX 6350 3.9 GHz",
-          "内存: 8 GB RAM",
-          "显卡: Nvidia GeForce GTX 660, AMD Radeon R9 270x",
-          "DIRECTX 版本: 11",
-          "网络: 宽带互联网连接",
-          "存储空间: 需要 45 GB 可用空间",
-          "声卡: DirectX 11",
-          "附注事项: 1920×1080"
-        ]
-      },
-      "languages": "简体中文 ✔ ✔"
+      }
     },
     {
       "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
@@ -1165,31 +1168,6 @@
       "source": "xbox"
     },
     {
-      "id": "9N72DFC6GL91",
-      "title": "Echo Weaver",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9N72DFC6GL91",
-      "cover": "https://store-images.s-microsoft.com/image/apps.10430.14007070537305664.23c6e561-edd5-44ed-a3ad-86b6c1a5c1c1.e3ee97c9-cd7d-44f4-9171-b07a3c8daaab",
-      "publisher": "Akupara Games",
-      "releaseDate": "",
-      "date": "",
-      "description": "時間是你最寶貴的資源，而秘密是你唯一的升級途徑。在這款以知識驅動的「類銀河戰士惡魔城」(Metroidvania) 遊戲中，玩家將掌握時間迴圈並逐步揭開其中真相。身為碩果僅存的織者，玩家要利用扭曲時間的異常現象，以及你所知的一切來打破循環。探索殘存遺跡、揭開深藏謎團、找出完美迴圈。\n\n",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure",
-        "Platformer"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
       "id": "9N9K5QP9G3GL",
       "title": "VOID/BREAKER",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N9K5QP9G3GL",
@@ -1241,6 +1219,28 @@
     }
   ],
   "gamerpower": [
+    {
+      "id": 3874,
+      "title": "Zi (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/zi-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-14 23:59:00",
+      "worth": "$8.99",
+      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
+    },
+    {
+      "id": 3873,
+      "title": "Julai (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/julai-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-14 23:59:00",
+      "worth": "$8.99",
+      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
+    },
     {
       "id": 1294,
       "title": "Die Young (IndieGala) Giveaway",
@@ -1419,6 +1419,29 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Sekai Project 2026 Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1796922015,
+      "gameCount": 20,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsekai-project-2026-holiday-encore-2026",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/d93cb47a1c70744167f6b2f988507619bf6e55bf.png"
+    },
+    {
+      "title": "Build your own Collect and Organize Bundle",
+      "store": "Fanatical",
+      "expiry": 1799683846,
+      "gameCount": 12,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-collect-and-organize-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "Holiday Encore 2026: Decked Out Collection:Great on Handheld",
       "store": "Humble Bundle",
       "expiry": 1796835600,
@@ -1465,18 +1488,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796662800,
-      "gameCount": 14,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/cd70f6285ef68c9af890c2fa7cb0893071393639.png"
     },
     {
       "title": "Build Your Own Prestige Collection (XL Edition)",
@@ -1535,18 +1546,6 @@
       "isMature": true,
       "storeFamily": "indiegala",
       "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261207"
-    },
-    {
-      "title": "Holiday Encore 2026: Tower Defense 2 Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796662800,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ftower-defense-2-2026-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/ddeaede434097126d979c13d43de621b715b91d1.png"
     },
     {
       "title": "Build Your Own Mega Bento Bundle",
