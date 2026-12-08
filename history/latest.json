@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T21:02:44.302873+08:00",
+  "fetchedAt": "2026-12-09T00:04:44.179305+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00"
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-      "asOf": "2026-12-08T21:02:44.302873+08:00",
+      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+      "asOf": "2026-12-09T00:04:44.179305+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-          "asOf": "2026-12-08T21:02:44.302873+08:00"
+          "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+          "asOf": "2026-12-09T00:04:44.179305+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-08T21:02:44.302873+08:00",
-          "asOf": "2026-12-08T21:02:44.302873+08:00"
+          "checkedAt": "2026-12-09T00:04:44.179305+08:00",
+          "asOf": "2026-12-09T00:04:44.179305+08:00"
         }
       }
     }
@@ -1335,17 +1335,6 @@
       "cover": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
     },
     {
-      "id": 1294,
-      "title": "Die Young (IndieGala) Giveaway",
-      "link": "https://www.gamerpower.com/die-young",
-      "platforms": "PC, DRM-Free",
-      "endDate": "",
-      "worth": "$19.99",
-      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
-      "instructions": "1. Login into your free IndieGala account.\r\n2. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n3. Go to \"My Library\" to find your game.",
-      "cover": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg"
-    },
-    {
       "id": 3870,
       "title": "Hidden around the World (Mobile) Giveaway",
       "link": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
@@ -1512,6 +1501,17 @@
       "region": "CN"
     },
     {
+      "title": "Curious Worlds Bundle",
+      "store": "PlanetPlay",
+      "expiry": null,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/?sponsor=itad",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "other"
+    },
+    {
       "title": "Outright Games x GameMill BIG Family Fun Bundle",
       "store": "Humble Bundle",
       "expiry": 1798520437,
@@ -1673,18 +1673,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "other"
-    },
-    {
-      "title": "Humble Choice (Dec 2026)",
-      "store": "Humble Bundle",
-      "expiry": 1799172000,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fmembership",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://cdn.humblebundle.com/static/hashed/8a88fa654693019cbe2ea724259402d591fd26e6.jpg"
     }
   ]
 }
