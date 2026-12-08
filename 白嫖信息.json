@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T00:04:44.179305+08:00",
+  "fetchedAt": "2026-12-09T03:06:43.409086+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00"
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-      "asOf": "2026-12-09T00:04:44.179305+08:00",
+      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+      "asOf": "2026-12-09T03:06:43.409086+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-          "asOf": "2026-12-09T00:04:44.179305+08:00"
+          "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+          "asOf": "2026-12-09T03:06:43.409086+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-09T00:04:44.179305+08:00",
-          "asOf": "2026-12-09T00:04:44.179305+08:00"
+          "checkedAt": "2026-12-09T03:06:43.409086+08:00",
+          "asOf": "2026-12-09T03:06:43.409086+08:00"
         }
       }
     }
@@ -1501,6 +1501,18 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1797008412,
+      "gameCount": 11,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcrpg-pack-isometric-immersion-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/78614a7f204d50069584a95f204c13433f51133e.png"
+    },
+    {
       "title": "Curious Worlds Bundle",
       "store": "PlanetPlay",
       "expiry": null,
@@ -1559,18 +1571,6 @@
       "cover": "https://hb-prd.imgix.net/product-media/59ae9888e38fc4fe8062565104b0e52f7b1e1b61.png"
     },
     {
-      "title": "Holiday Encore 2026: MECHA MANIA Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796749200,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fmecha-mania-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/53ef6f97f5e014261a86fbc920e4ae398793645d.png"
-    },
-    {
       "title": "Wholesome Snack 2026: Showcase Bundle",
       "store": "Humble Bundle",
       "expiry": 1798261215,
@@ -1586,7 +1586,7 @@
       "title": "Award Nomination Bundle 2026",
       "store": "Humble Bundle",
       "expiry": 1798261250,
-      "gameCount": 7,
+      "gameCount": 8,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Faward-nomination-bundle-2026",
       "isPending": false,
