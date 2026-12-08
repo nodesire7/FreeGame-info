@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T05:55:28.907242+08:00",
+  "fetchedAt": "2026-12-08T08:56:58.997279+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00"
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-      "asOf": "2026-12-08T05:55:28.907242+08:00",
+      "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+      "asOf": "2026-12-08T08:56:58.997279+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-          "asOf": "2026-12-08T05:55:28.907242+08:00"
+          "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+          "asOf": "2026-12-08T08:56:58.997279+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-08T05:55:28.907242+08:00",
-          "asOf": "2026-12-08T05:55:28.907242+08:00"
+          "checkedAt": "2026-12-08T08:56:58.997279+08:00",
+          "asOf": "2026-12-08T08:56:58.997279+08:00"
         }
       }
     }
@@ -388,6 +388,58 @@
   ],
   "gog": [],
   "xbox": [
+    {
+      "id": "9MVJTC8JZ348",
+      "title": "The Precinct",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9MVJTC8JZ348",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345",
+      "publisher": "Kwalee",
+      "releaseDate": "",
+      "date": "",
+      "description": "1983 年，Averno 市。幫派掌控著街頭，而你的父親躺在墓中無法安息。在這個霓虹黑色風的動作沙盒警察遊戲中，整頓這座城市，揭開真相，並展開刺激的飛車追逐，穿梭於可破壞的環境中。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Action & adventure",
+        "Simulation",
+        "Racing & flying",
+        "Other"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
+      "id": "9NH5JM5SM6Z9",
+      "title": "鬼靈精 2：拯救聖誕節",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NH5JM5SM6Z9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22253.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.05cc4db7-12fc-4bf7-989e-af73ad330b91",
+      "publisher": "Outright Games Ltd.",
+      "releaseDate": "",
+      "date": "",
+      "description": "化身為鬼靈精，收集飾品，靈活運用道具，並解決節慶挑戰，為村民布置終極聖誕樹。 ",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Platformer",
+        "Family & kids"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "9NB9DVK9HXVF",
       "title": "掘地求財：土給得",
@@ -1469,7 +1521,7 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/2701918bbdcf6baee2fd07a1ecc59fd9dd9f8687.jpg"
+      "cover": "https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"
     },
     {
       "title": "Holiday Encore 2026: Sekai Project 2026 Bundle",
