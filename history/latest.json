@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T03:06:43.409086+08:00",
+  "fetchedAt": "2026-12-09T06:08:09.813658+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00"
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-      "asOf": "2026-12-09T03:06:43.409086+08:00",
+      "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+      "asOf": "2026-12-09T06:08:09.813658+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-          "asOf": "2026-12-09T03:06:43.409086+08:00"
+          "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+          "asOf": "2026-12-09T06:08:09.813658+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-09T03:06:43.409086+08:00",
-          "asOf": "2026-12-09T03:06:43.409086+08:00"
+          "checkedAt": "2026-12-09T06:08:09.813658+08:00",
+          "asOf": "2026-12-09T06:08:09.813658+08:00"
         }
       }
     }
@@ -1501,6 +1501,18 @@
       "region": "CN"
     },
     {
+      "title": "Indie Metroidvania Mayhem Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1798606855,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Findie-metroidvania-mayhem",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/86164e26af9a629bff17c0150d7a7c09877d98c6.jpg"
+    },
+    {
       "title": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle",
       "store": "Humble Bundle",
       "expiry": 1797008412,
@@ -1662,17 +1674,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "The Jingle Jam 2026",
-      "store": "Tiltify",
-      "expiry": 1797271200,
-      "gameCount": 19,
-      "offerType": "bundle",
-      "url": "https://jinglejam.tiltify.com/",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other"
     }
   ]
 }
