@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T00:16:52.406662+08:00",
+  "fetchedAt": "2026-12-10T03:19:12.512382+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00"
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-      "asOf": "2026-12-10T00:16:52.406662+08:00",
+      "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+      "asOf": "2026-12-10T03:19:12.512382+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-          "asOf": "2026-12-10T00:16:52.406662+08:00"
+          "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+          "asOf": "2026-12-10T03:19:12.512382+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-10T00:16:52.406662+08:00",
-          "asOf": "2026-12-10T00:16:52.406662+08:00"
+          "checkedAt": "2026-12-10T03:19:12.512382+08:00",
+          "asOf": "2026-12-10T03:19:12.512382+08:00"
         }
       }
     }
@@ -127,10 +127,75 @@
   },
   "steam": [
     {
-      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "id": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1",
+      "appId": 204450,
+      "title": "Call of Juarez: Gunslinger",
+      "link": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968",
+      "releaseDate": "2013 年 5 月 22 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥50.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": "特别好评 此游戏的 1,398 篇用户评测中有 94% 为好评。 此产品的总体评价是基于您的偏好用以您语言撰写的评测计算得出的。",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland Publishing"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "shortDescription": "从金矿的尘土到酒馆的泥土，《Call of Juarez® Gunslinger》是对狂野西部轶事致敬的作品。玩家将扮演一名冷酷无情的赏金猎人，踏上充满暴力元素的史诗级旅程，追捕西部最恶名昭彰的法外之徒。",
+      "detailedDescription": "<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.poster.avif?t=1794323968\" width=600 height=200 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.mp4?t=1794323968\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >你能与有史以来最致命的枪手抗衡吗？</h2> <br>从金矿的尘土到酒馆的泥土，《Call of Juarez® Gunslinger》是对狂野西部轶事致敬的作品。玩家将扮演一名冷酷无情的赏金猎人，踏上充满暴力元素的史诗级旅程，追捕西部最恶名昭彰的法外之徒。在这充满难忘邂逅的冒险中，人与神话之间的界线虚实难测，旧西部伟大传奇背后那些不为人知的真相也将逐一揭晓。<br><br><strong>主要特色：</strong><br><br><ul class=\"bb_ul\"><li>遇见传说中的法外之徒<br>Billy the Kid、Pat Garrett、Jesse James……与西部最恶名昭彰的枪手对决，揭晓传奇背后不为人知的故事。<br></li><li>伸张正义<br>把枪套绑在腿上，成为冷酷无情的赏金猎人，踏上充满激烈枪战的旅程。<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.poster.avif?t=1794323968\" width=600 height=200 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.mp4?t=1794323968\" type=\"video/mp4\"></video></span><br></li><li>在致命的枪战中挫败对手<br>掌握爆破枪，步枪和躲避子弹的技巧。发动致命的连续攻击，在瞬间击倒多个敌人。<br></li><li>成为西部最优秀的枪手<br>选择你想发展的特定枪战技巧，并获取新的射击能力，成为西部的枪神。<br></li><li>体验法外之地的生活<br>穿越老西部的荒野，留下自己的足迹，享受壮丽的西部风景，展开史诗般的冒险之旅。</li></ul><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.poster.avif?t=1794323968\" width=600 height=200 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.mp4?t=1794323968\" type=\"video/mp4\"></video></span>",
+      "metacriticScore": 79,
+      "achievementsTotal": 26,
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/204450?t=1794323968",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此游戏</h2>\n\t\t\t\t\t\t\t<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" poster=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.poster.avif?t=1794323968\" width=\"600\" height=\"200\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/c19f0820891d6e91313a88f8faed9529.mp4?t=1794323968\" type=\"video/mp4\"></video><div class=\"bb_img_icons\"><div class=\"bb_img_play_pause playing\" data-panel=\"{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}\" role=\"button\" data-tooltip=\"您的浏览器启用了减少画面动态效果的设置，因此此动画图片默认不显示动态效果。\" data-tooltip-visible=\"false\">\n\t\t\t<img width=\"18\" height=\"18\" draggable=\"false\" src=\"/public/images/ico/media_playback/pause.svg\" alt=\"暂停动画\">\n\t\t</div></div></span><h2 class=\"bb_tag\">你能与有史以来最致命的枪手抗衡吗？</h2> <br>从金矿的尘土到酒馆的泥土，《Call of Juarez® Gunslinger》是对狂野西部轶事致敬的作品。玩家将扮演一名冷酷无情的赏金猎人，踏上充满暴力元素的史诗级旅程，追捕西部最恶名昭彰的法外之徒。在这充满难忘邂逅的冒险中，人与神话之间的界线虚实难测，旧西部伟大传奇背后那些不为人知的真相也将逐一揭晓。<br><br><strong>主要特色：</strong><br><br><ul class=\"bb_ul\"><li>遇见传说中的法外之徒<br>Billy the Kid、Pat Garrett、Jesse James……与西部最恶名昭彰的枪手对决，揭晓传奇背后不为人知的故事。<br></li><li>伸张正义<br>把枪套绑在腿上，成为冷酷无情的赏金猎人，踏上充满激烈枪战的旅程。<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" poster=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.poster.avif?t=1794323968\" width=\"600\" height=\"200\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7fdcbc974fca27a858069fc045660ebe.mp4?t=1794323968\" type=\"video/mp4\"></video><div class=\"bb_img_icons\"><div class=\"bb_img_play_pause playing\" data-panel=\"{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}\" role=\"button\" data-tooltip=\"您的浏览器启用了减少画面动态效果的设置，因此此动画图片默认不显示动态效果。\" data-tooltip-visible=\"false\">\n\t\t\t<img width=\"18\" height=\"18\" draggable=\"false\" src=\"/public/images/ico/media_playback/pause.svg\" alt=\"暂停动画\">\n\t\t</div></div></span><br></li><li>在致命的枪战中挫败对手<br>掌握爆破枪，步枪和躲避子弹的技巧。发动致命的连续攻击，在瞬间击倒多个敌人。<br></li><li>成为西部最优秀的枪手<br>选择你想发展的特定枪战技巧，并获取新的射击能力，成为西部的枪神。<br></li><li>体验法外之地的生活<br>穿越老西部的荒野，留下自己的足迹，享受壮丽的西部风景，展开史诗般的冒险之旅。</li></ul><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" poster=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.poster.avif?t=1794323968\" width=\"600\" height=\"200\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.webm?t=1794323968\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/extras/7e665db5e0507fe7034195136d32901a.mp4?t=1794323968\" type=\"video/mp4\"></video><div class=\"bb_img_icons\"><div class=\"bb_img_play_pause playing\" data-panel=\"{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}\" role=\"button\" data-tooltip=\"您的浏览器启用了减少画面动态效果的设置，因此此动画图片默认不显示动态效果。\" data-tooltip-visible=\"false\">\n\t\t\t<img width=\"18\" height=\"18\" draggable=\"false\" src=\"/public/images/ico/media_playback/pause.svg\" alt=\"暂停动画\">\n\t\t</div></div></span>",
+      "steamTags": [
+        "西部",
+        "第一人称射击",
+        "动作",
+        "单人",
+        "射击",
+        "剧情丰富",
+        "子弹时间",
+        "喜剧",
+        "第一人称",
+        "冒险"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Recommended": [
+          "OS *:Windows® XP (SP3) / Windows Vista® (SP2) / Windows® 7 (SP1) / Windows® 8",
+          "PROCESSOR:2 GHz Intel® Core™2 Duo or 2 GHz AMD Athlon™ 64 X2",
+          "MEMORY:2 GB RAM",
+          "GRAPHICS:512 MB DirectX® 9.0c–compliant",
+          "DIRECTX®:9.0c",
+          "HARD DRIVE:5 GB HD space",
+          "SOUND:DirectX 9.0c–compliant",
+          "ADDITIONAL:Peripherals Supported: Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
       "appId": 844890,
       "title": "《战舰世界》—入门包：石锤号",
-      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
       "releaseDate": "2018 年 6 月 21 日",
       "platforms": [
@@ -207,10 +272,10 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
+      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
       "appId": 3896600,
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "releaseDate": "2026 年 12 月 3 日",
       "platforms": [
@@ -300,6 +365,19 @@
       "discountText": "-100%",
       "finalPrice": "0",
       "shortDescription": "Steam 限时免费"
+    },
+    {
+      "id": 1302,
+      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+      "link": "https://www.gamerpower.com/call-of-juarez-gunslinger",
+      "platforms": "PC, Steam",
+      "endDate": "2026-12-11 23:59:00",
+      "worth": "$14.99",
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via Steam before 11 Dec.\r\n3. Enjoy your new Steam game!",
+      "cover": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+      "source": "gamerpower",
+      "offerType": "externalGiveaway"
     },
     {
       "id": 3716,
@@ -1501,6 +1579,29 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Even Steamier Sakura Special Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1797094855,
+      "gameCount": 29,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Feven-steamier-sakura-special-holiday-encore",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/a13bfbb8744c4985635af457d511bcbad2417c0d.png"
+    },
+    {
+      "title": "Build Your Own Indie Legends Bundle",
+      "store": "Fanatical",
+      "expiry": 1800194404,
+      "gameCount": 17,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-indie-legends-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "Indie Metroidvania Mayhem Bundle",
       "store": "Humble Bundle",
       "expiry": 1798606855,
@@ -1571,18 +1672,6 @@
       "storeFamily": "fanatical"
     },
     {
-      "title": "Holiday Encore 2026: Decked Out Collection:Great on Handheld",
-      "store": "Humble Bundle",
-      "expiry": 1796835600,
-      "gameCount": 7,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdecked-out-collection-great-on-handheld-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/59ae9888e38fc4fe8062565104b0e52f7b1e1b61.png"
-    },
-    {
       "title": "Wholesome Snack 2026: Showcase Bundle",
       "store": "Humble Bundle",
       "expiry": 1798261215,
@@ -1605,6 +1694,18 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"
+    },
+    {
+      "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1797008405,
+      "gameCount": 14,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/cd70f6285ef68c9af890c2fa7cb0893071393639.png"
     },
     {
       "title": "Build Your Own Prestige Collection (XL Edition)",
@@ -1651,29 +1752,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/fa4b25eebf4b548b11d6310716f1ea30b1357971.jpg"
-    },
-    {
-      "title": "Avenger Princess Bundle",
-      "store": "IndieGala",
-      "expiry": 1797413421,
-      "gameCount": 7,
-      "offerType": "bundle",
-      "url": "https://www.indiegala.com/bundle/avenger-princess-bundle?ref=itad",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/avenger-princess-bundle-fb.jpg?v=20261207"
-    },
-    {
-      "title": "Build Your Own Mega Bento Bundle",
-      "store": "Fanatical",
-      "expiry": 1799161200,
-      "gameCount": 30,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-mega-bento-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
     }
   ]
 }
