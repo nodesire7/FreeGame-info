@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T00:33:41.262851+08:00",
+  "fetchedAt": "2026-12-11T03:35:26.359266+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00"
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-      "asOf": "2026-12-11T00:33:41.262851+08:00",
+      "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+      "asOf": "2026-12-11T03:35:26.359266+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-          "asOf": "2026-12-11T00:33:41.262851+08:00"
+          "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+          "asOf": "2026-12-11T03:35:26.359266+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-11T00:33:41.262851+08:00",
-          "asOf": "2026-12-11T00:33:41.262851+08:00"
+          "checkedAt": "2026-12-11T03:35:26.359266+08:00",
+          "asOf": "2026-12-11T03:35:26.359266+08:00"
         }
       }
     }
@@ -187,7 +187,7 @@
       "region": "CN",
       "originalPrice": "¥50.00",
       "finalPrice": "¥0.00",
-      "reviewSummary": "特别好评 此游戏的 1,399 篇用户评测中有 94% 为好评。 此产品的总体评价是基于您的偏好用以您语言撰写的评测计算得出的。",
+      "reviewSummary": "特别好评 此游戏的 1,400 篇用户评测中有 94% 为好评。 此产品的总体评价是基于您的偏好用以您语言撰写的评测计算得出的。",
       "developers": [
         "Techland"
       ],
@@ -511,6 +511,78 @@
   ],
   "gog": [],
   "xbox": [
+    {
+      "id": "BNCBCS5RJWH7",
+      "title": "《生化奇兵：傳承版》",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/BNCBCS5RJWH7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+      "publisher": "2K",
+      "releaseDate": "",
+      "date": "",
+      "description": "在這款充滿創新的第一人稱射擊遊戲中，於海底都市極樂城奮力求生，並面對人類野心所帶來的真正代價。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Shooter"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
+      "id": "BP8T903FZL2X",
+      "title": "《生化奇兵2：傳承版》",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/BP8T903FZL2X",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6142.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.e413d8b5-c95c-4c3a-9272-c59b61e788be",
+      "publisher": "2K",
+      "releaseDate": "",
+      "date": "",
+      "description": "在這款經典第一人稱射擊遊戲的續作中，重返面貌已然改變的極樂城，迎戰更深不可測的恐怖威脅。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Shooter"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
+      "id": "BTC8BR7V276X",
+      "title": "《生化奇兵：無限之城 傳承版》",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/BTC8BR7V276X",
+      "cover": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+      "publisher": "2K",
+      "releaseDate": "",
+      "date": "",
+      "description": "在這款令人屏息的第一人稱射擊遊戲中，親眼見證讓空中城市哥倫比亞得以懸浮於空中的那份美麗與恐怖，並展開一場孤注一擲的救援任務，徹底重塑現實。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Shooter"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "9NJ383M4K6ZL",
       "title": "Schedule I (Game Preview)",
@@ -1461,6 +1533,17 @@
   ],
   "gamerpower": [
     {
+      "id": 3880,
+      "title": "Horn (Mobile) Giveaway",
+      "link": "https://www.gamerpower.com/horn-mobile-giveaway",
+      "platforms": "Android, iOS",
+      "endDate": "2026-12-17 23:59:00",
+      "worth": "",
+      "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg"
+    },
+    {
       "id": 3879,
       "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
@@ -1671,6 +1754,18 @@
       "region": "CN"
     },
     {
+      "title": "Holiday Encore 2026: Humble 15: Ready Player One... and Two",
+      "store": "Humble Bundle",
+      "expiry": 1797181253,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-ready-player-one-and-two-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/439274f8332976cc064c949ddf37be4d4026017d.png"
+    },
+    {
       "title": "The Upload VR Showcase Bundle (Winter 2026)",
       "store": "Humble Bundle",
       "expiry": 1798520441,
@@ -1732,7 +1827,7 @@
     {
       "title": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle",
       "store": "Humble Bundle",
-      "expiry": 1797008412,
+      "expiry": 1797353998,
       "gameCount": 11,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcrpg-pack-isometric-immersion-holiday-encore",
@@ -1763,18 +1858,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Sekai Project 2026 Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1796922015,
-      "gameCount": 20,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsekai-project-2026-holiday-encore-2026",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/d93cb47a1c70744167f6b2f988507619bf6e55bf.png"
     },
     {
       "title": "Build your own Collect and Organize Bundle",
