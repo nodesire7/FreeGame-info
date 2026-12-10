@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T09:22:44.284095+08:00",
+  "fetchedAt": "2026-12-10T12:26:07.670074+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00"
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-      "asOf": "2026-12-10T09:22:44.284095+08:00",
+      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+      "asOf": "2026-12-10T12:26:07.670074+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-          "asOf": "2026-12-10T09:22:44.284095+08:00"
+          "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+          "asOf": "2026-12-10T12:26:07.670074+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-10T09:22:44.284095+08:00",
-          "asOf": "2026-12-10T09:22:44.284095+08:00"
+          "checkedAt": "2026-12-10T12:26:07.670074+08:00",
+          "asOf": "2026-12-10T12:26:07.670074+08:00"
         }
       }
     }
@@ -77,6 +77,50 @@
         "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
         "originalPriceDesc": "56.00",
         "isFreeNow": true
+      },
+      {
+        "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
+        "title": "Pinlody Midnight Gold",
+        "link": "https://itad.link/01a1b895-5ced-729e-b840-36763e0e04b1/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/01a1b895-5cf9-711a-ab39-c1732c383ed3/banner600.jpg?t=1794134773",
+        "originalPrice": "15 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1799458080000,
+        "expiry": 1799458080,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "15 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "01a13e99-2718-717e-8ab5-d734d4516a7f",
+        "title": "Wondering Heart",
+        "link": "https://itad.link/01a13e99-270a-7277-9b7f-da40f4a3025d/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/01a13e99-2718-717e-8ab5-d734d4516a7f/banner600.jpg?t=1792142118",
+        "originalPrice": "15 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1799458020000,
+        "expiry": 1799458020,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "15 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
       },
       {
         "id": "018d937f-1a00-7064-9c99-c6630605e697",
@@ -299,49 +343,13 @@
       ],
       "shortDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！",
       "detailedDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br />\n<br />\n包含内容：<br />\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br />\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br />\n<br />\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3896600?t=1796288552",
       "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br>\n<br>\n包含内容：<br>\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br>\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br>\n<br>\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
-      "steamTags": [
-        "角色扮演",
-        "动作",
-        "日系角色扮演",
-        "单人",
-        "动漫",
-        "奇幻",
-        "剧情丰富",
-        "动作角色扮演",
-        "女性主角",
-        "冒险"
-      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: Windows 10 - 11",
-          "处理器: Intel Core i7-8700K or AMD Ryzen 5 1600X",
-          "内存: 12 GB RAM",
-          "显卡: NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB or Intel Arc A580, 8 GB",
-          "DIRECTX 版本: 12",
-          "存储空间: 需要 22 GB 可用空间",
-          "附注事项: Please note that these informations aren't final and may be subject to change until the launch of the game."
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: Windows 11",
-          "处理器: Intel Core i5-12600K or AMD Ryzen 5 7600",
-          "内存: 16 GB RAM",
-          "显卡: NVIDIA GeForce RTX 3070, 8 GB or AMD Radeon RX 6750 XT, 12 GB or Intel Arc B580, 12 GB",
-          "DIRECTX 版本: 12",
-          "存储空间: 需要 22 GB 可用空间"
-        ]
-      },
-      "languages": "简体中文 ✔ ✔"
+      }
     },
     {
       "id": "018d937f-65fa-7257-a16c-66ce45b38171",
@@ -1416,6 +1424,39 @@
   ],
   "gamerpower": [
     {
+      "id": 3878,
+      "title": "TTPK (Stove) Giveaway",
+      "link": "https://www.gamerpower.com/ttpk-stove-giveaway",
+      "platforms": "PC",
+      "endDate": "2026-12-22 23:59:00",
+      "worth": "$2.99",
+      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your STOVE Store account.\r\n3. Click the button \"Cart\" to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg"
+    },
+    {
+      "id": 3877,
+      "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2027-01-09 23:59:00",
+      "worth": "$4.99",
+      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg"
+    },
+    {
+      "id": 3876,
+      "title": "Wondering Heart (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2027-01-09 23:59:00",
+      "worth": "$4.99",
+      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg"
+    },
+    {
       "id": 3874,
       "title": "Zi (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/zi-epic-games-giveaway",
@@ -1619,7 +1660,7 @@
       "title": "Women-Led Games Grant Bundle",
       "store": "Humble Bundle",
       "expiry": 1798693227,
-      "gameCount": 14,
+      "gameCount": 16,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fwomen-led-games-grant-program-bundle",
       "isPending": false,
