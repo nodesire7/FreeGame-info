@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T12:26:07.670074+08:00",
+  "fetchedAt": "2026-12-10T15:27:52.602645+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00"
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-      "asOf": "2026-12-10T12:26:07.670074+08:00",
+      "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+      "asOf": "2026-12-10T15:27:52.602645+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-          "asOf": "2026-12-10T12:26:07.670074+08:00"
+          "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+          "asOf": "2026-12-10T15:27:52.602645+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-10T12:26:07.670074+08:00",
-          "asOf": "2026-12-10T12:26:07.670074+08:00"
+          "checkedAt": "2026-12-10T15:27:52.602645+08:00",
+          "asOf": "2026-12-10T15:27:52.602645+08:00"
         }
       }
     }
@@ -343,13 +343,49 @@
       ],
       "shortDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！",
       "detailedDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br />\n<br />\n包含内容：<br />\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br />\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br />\n<br />\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3896600?t=1796288552",
       "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br>\n<br>\n包含内容：<br>\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br>\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br>\n<br>\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
+      "steamTags": [
+        "角色扮演",
+        "动作",
+        "日系角色扮演",
+        "单人",
+        "动漫",
+        "奇幻",
+        "剧情丰富",
+        "动作角色扮演",
+        "女性主角",
+        "冒险"
+      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      }
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 - 11",
+          "处理器: Intel Core i7-8700K or AMD Ryzen 5 1600X",
+          "内存: 12 GB RAM",
+          "显卡: NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB or Intel Arc A580, 8 GB",
+          "DIRECTX 版本: 12",
+          "存储空间: 需要 22 GB 可用空间",
+          "附注事项: Please note that these informations aren't final and may be subject to change until the launch of the game."
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 11",
+          "处理器: Intel Core i5-12600K or AMD Ryzen 5 7600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3070, 8 GB or AMD Radeon RX 6750 XT, 12 GB or Intel Arc B580, 12 GB",
+          "DIRECTX 版本: 12",
+          "存储空间: 需要 22 GB 可用空间"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
     },
     {
       "id": "018d937f-65fa-7257-a16c-66ce45b38171",
