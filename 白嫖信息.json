@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T21:32:01.532427+08:00",
+  "fetchedAt": "2026-12-11T00:33:41.262851+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,72 +12,54 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00"
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-      "asOf": "2026-12-10T21:32:01.532427+08:00",
+      "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+      "asOf": "2026-12-11T00:33:41.262851+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-          "asOf": "2026-12-10T21:32:01.532427+08:00"
+          "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+          "asOf": "2026-12-11T00:33:41.262851+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-10T21:32:01.532427+08:00",
-          "asOf": "2026-12-10T21:32:01.532427+08:00"
+          "checkedAt": "2026-12-11T00:33:41.262851+08:00",
+          "asOf": "2026-12-11T00:33:41.262851+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
-      {
-        "title": "Strange Antiquities",
-        "status": "ACTIVE",
-        "freeStartAt": 1796313600000,
-        "freeEndAt": 1796918400000,
-        "offerType": "giveaway",
-        "region": "CN",
-        "source": "epic",
-        "publisher": "Iceberg Interactive",
-        "creator": "Iceberg Interactive",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-        "originalPrice": "56.00",
-        "date": "2026/12/11 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
-        "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
-        "originalPriceDesc": "56.00",
-        "isFreeNow": true
-      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "Pinlody Midnight Gold",
@@ -167,7 +149,26 @@
         "creator": ""
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "title": "Mystery Game 2 - Holiday Sale 2026",
+        "status": "UPCOMING",
+        "freeStartAt": 1797523200000,
+        "freeEndAt": 1797609600000,
+        "offerType": "giveaway",
+        "region": "CN",
+        "source": "epic",
+        "publisher": "Epic Dev Test Account",
+        "creator": "Epic Dev Test Account",
+        "description": "Mystery Game 2 - Holiday Sale 2026",
+        "originalPrice": "0",
+        "date": "2026/12/18 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/[]",
+        "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
+        "originalPriceDesc": "0",
+        "isFreeNow": false
+      }
+    ]
   },
   "steam": [
     {
@@ -1460,6 +1461,17 @@
   ],
   "gamerpower": [
     {
+      "id": 3879,
+      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-17 23:59:00",
+      "worth": "$39.99",
+      "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
+    },
+    {
       "id": 3878,
       "title": "TTPK (Stove) Giveaway",
       "link": "https://www.gamerpower.com/ttpk-stove-giveaway",
@@ -1513,28 +1525,6 @@
       "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
       "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
       "cover": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
-    },
-    {
-      "id": 3870,
-      "title": "Hidden around the World (Mobile) Giveaway",
-      "link": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
-      "platforms": "Android, iOS",
-      "endDate": "2026-12-10 23:59:00",
-      "worth": "$2.99",
-      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg"
-    },
-    {
-      "id": 3869,
-      "title": "Strange Antiquities (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-10 23:59:00",
-      "worth": "$17.99",
-      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg"
     },
     {
       "id": 3861,
