@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T03:56:47.927692+08:00",
+  "fetchedAt": "2026-12-12T06:59:20.450564+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00"
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-      "asOf": "2026-12-12T03:56:47.927692+08:00",
+      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+      "asOf": "2026-12-12T06:59:20.450564+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-          "asOf": "2026-12-12T03:56:47.927692+08:00"
+          "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+          "asOf": "2026-12-12T06:59:20.450564+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-12T03:56:47.927692+08:00",
-          "asOf": "2026-12-12T03:56:47.927692+08:00"
+          "checkedAt": "2026-12-12T06:59:20.450564+08:00",
+          "asOf": "2026-12-12T06:59:20.450564+08:00"
         }
       }
     }
@@ -62,7 +62,7 @@
     "now": [
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
-        "title": "Pinlody Midnight Gold",
+        "title": "PInlody Midnight Gold",
         "link": "https://itad.link/01a1b895-5ced-729e-b840-36763e0e04b1/?app=1rl7p4",
         "cover": "https://assets.isthereanydeal.com/01a1b895-5cf9-711a-ab39-c1732c383ed3/banner600.jpg?t=1794134773",
         "originalPrice": "15 CNY",
@@ -299,7 +299,7 @@
       "region": "CN",
       "originalPrice": "¥151.25",
       "finalPrice": "¥0.00",
-      "reviewSummary": "多半好评 此游戏的 665 篇用户评测中有 75% 为好评。",
+      "reviewSummary": "多半好评 此游戏的 666 篇用户评测中有 75% 为好评。",
       "developers": [
         "Wargaming Group Limited"
       ],
@@ -519,19 +519,6 @@
       "discountText": "-100%",
       "finalPrice": "0",
       "shortDescription": "Steam 限时免费"
-    },
-    {
-      "id": 1302,
-      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-      "link": "https://www.gamerpower.com/call-of-juarez-gunslinger",
-      "platforms": "PC, Steam",
-      "endDate": "2026-12-11 23:59:00",
-      "worth": "$14.99",
-      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via Steam before 11 Dec.\r\n3. Enjoy your new Steam game!",
-      "cover": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-      "source": "gamerpower",
-      "offerType": "externalGiveaway"
     },
     {
       "id": 3716,
@@ -1874,6 +1861,18 @@
       "region": "CN"
     },
     {
+      "title": "Indie Icons Showcase (Holiday Encore 2026)",
+      "store": "Humble Bundle",
+      "expiry": 1797267599,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-indie-icons-showcase-holiday-encore",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/dbf0d8304e4b239e74c0a6ca9778205e21863b12.png"
+    },
+    {
       "title": "Holiday Encore 2026: Humble 15: Ready Player One... and Two",
       "store": "Humble Bundle",
       "expiry": 1797181253,
@@ -2036,18 +2035,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "Blades & Kingdom Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798174807,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fblades-kingdom-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/31c9471c92771720798bcb3bc32c8f387193c93b.jpg"
     }
   ]
 }
