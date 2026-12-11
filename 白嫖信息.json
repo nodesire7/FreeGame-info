@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T18:45:57.696371+08:00",
+  "fetchedAt": "2026-12-11T21:49:56.872266+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00"
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-      "asOf": "2026-12-11T18:45:57.696371+08:00",
+      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+      "asOf": "2026-12-11T21:49:56.872266+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-          "asOf": "2026-12-11T18:45:57.696371+08:00"
+          "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+          "asOf": "2026-12-11T21:49:56.872266+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-11T18:45:57.696371+08:00",
-          "asOf": "2026-12-11T18:45:57.696371+08:00"
+          "checkedAt": "2026-12-11T21:49:56.872266+08:00",
+          "asOf": "2026-12-11T21:49:56.872266+08:00"
         }
       }
     }
@@ -281,10 +281,78 @@
       "languages": "简体中文 不支持"
     },
     {
-      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
+      "id": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_2",
+      "appId": 4355450,
+      "title": "《消逝的光芒：困兽》“动作巨星”必备包",
+      "link": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/caf424c2ecdf07e62cc3e536dc14464c4ee28b6f/capsule_231x87_schinese.jpg?t=1795568763",
+      "releaseDate": "2026 年 3 月 26 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥40.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": "褒贬不一 此游戏的 17 篇用户评测中有 58% 为好评。",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "shortDescription": "打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。",
+      "detailedDescription": "<p class=\"bb_paragraph\" >打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/267731a45ef70f3b3b5662d8c6b4bcb20b8546bb/header_schinese.jpg?t=1795568763",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4355450?t=1795568763",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
+      "steamTags": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "鲜血",
+        "暴力"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: Intel i5-9600K / AMD Ryzen 5 3600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce 1060 / AMD Radeon 5500 XT / Intel ARC A750",
+          "存储空间: 需要 70 GB 可用空间",
+          "附注事项: SSD Required"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: Intel i5-13400F / AMD Ryzen 7 7700",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3070 TI / AMD Radeon 6750 XT / Intel ARC B580",
+          "存储空间: 需要 70 GB 可用空间",
+          "附注事项: SSD Required"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_3",
       "appId": 844890,
       "title": "《战舰世界》—入门包：石锤号",
-      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
+      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_3",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
       "releaseDate": "2018 年 6 月 21 日",
       "platforms": [
@@ -361,10 +429,72 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
+      "id": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_4",
+      "appId": 1300710,
+      "title": "Dying Light - Hellraid",
+      "link": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/5a7135a44abcd5b56524fc58fd2f7c7206172d8f/capsule_231x87.jpg?t=1795568851",
+      "releaseDate": "2020 年 8 月 13 日",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥36.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": "多半差评 此游戏的 574 篇用户评测中有 22% 为好评。 此产品的总体评价是基于您的偏好用以您语言撰写的评测计算得出的。",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "shortDescription": "地狱突袭的最终更新即将推出，并为你的地下城体验带来一系列微调与改良。",
+      "detailedDescription": "<h1>刚刚更新</h1><p>我们为地下城新增了一把武器！完成亡灵满载悬赏，获得<strong>独一无二枪械的死亡使者</strong>，在地狱突袭的神庙中大杀四方吧！<br><br><strong>军械库已得到重制</strong>，并将储存你所有的地狱突袭武器与物品，玩个痛快吧！<br><br>在突袭模式中探索发现<strong>全新的水晶消耗品</strong>！每种水晶能提供一种<strong>独特的强力增益，</strong>但要记住……强大的力量都是有代价的。你愿意做这笔交易吗？<br><br>在地狱突袭商店中购买<strong>魔杖和<strong>冲击承受者</strong>，并将其<strong>带回哈兰！</strong>是时候将魔法带到地表世界了，你能驾驭得了吗？<br><br>完成悬赏以获得全部<strong>十三款全新的地狱突袭武器图纸！</strong>你可以用在地狱突袭宝箱中找到的武器碎片来制作这些武器。<br><br>体验<strong>平衡性更佳</strong>且<strong>运行更流畅</strong>的地狱突袭模式吧！现在，地下城里的遭遇战将变得更加畅快淋漓！</p><br><h1>关于游戏</h1>无人知晓游戏街机的来历。某天，在一次诡异的电力故障之后，塔楼的居民在地下室中发现了游戏街机。他们把它搬到了楼上，毫不知晓自己发现的东西是通往另一个领域的大门。基于Techland暂时搁置的第一人称魔幻动作游戏《地狱突袭》的全新游戏模式，将玩家在《消逝的光芒》中的游戏体验提升到前所未有的高度。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.poster.avif?t=1795568851\" width=616 height=254 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.webm?t=1795568851\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.mp4?t=1795568851\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >]突袭地狱恶魔</h2>踏入传送门，离开哈兰熟悉的街道，出现在一座被地狱仆从占领的异界要塞之中。在石头走廊和昏暗房间中冒险，用中世纪的剑、斧头和战锤杀死全新的恶魔敌人。<h2 class=\"bb_tag\" >掌握全新游戏模式</h2>在恶魔盘踞的地宫里，在激烈刺激、奖励丰厚的突袭中证明你的技能。在你重访要塞的时候获取额外的奖励。提升你的地狱突袭等级来获取新的武器，你也可以在地狱之外使用它们。<h2 class=\"bb_tag\" >单人或合作突袭</h2>孤身出发碰运气，或者召集一支最多4人的队伍，地狱的爪牙时刻准备面对你。准备好面对与你的人数和力量旗鼓相当的邪恶力量，迎接艰巨的挑战。</strong>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1300710?t=1795568851",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t无人知晓游戏街机的来历。某天，在一次诡异的电力故障之后，塔楼的居民在地下室中发现了游戏街机。他们把它搬到了楼上，毫不知晓自己发现的东西是通往另一个领域的大门。基于Techland暂时搁置的第一人称魔幻动作游戏《地狱突袭》的全新游戏模式，将玩家在《消逝的光芒》中的游戏体验提升到前所未有的高度。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" poster=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.poster.avif?t=1795568851\" width=\"616\" height=\"254\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.webm?t=1795568851\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.mp4?t=1795568851\" type=\"video/mp4\"></video><div class=\"bb_img_icons\"><div class=\"bb_img_play_pause playing\" data-panel=\"{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}\" role=\"button\" data-tooltip=\"您的浏览器启用了减少画面动态效果的设置，因此此动画图片默认不显示动态效果。\" data-tooltip-visible=\"false\">\n\t\t\t<img width=\"18\" height=\"18\" draggable=\"false\" src=\"/public/images/ico/media_playback/pause.svg\" alt=\"暂停动画\">\n\t\t</div></div></span><h2 class=\"bb_tag\">]突袭地狱恶魔</h2>踏入传送门，离开哈兰熟悉的街道，出现在一座被地狱仆从占领的异界要塞之中。在石头走廊和昏暗房间中冒险，用中世纪的剑、斧头和战锤杀死全新的恶魔敌人。<h2 class=\"bb_tag\">掌握全新游戏模式</h2>在恶魔盘踞的地宫里，在激烈刺激、奖励丰厚的突袭中证明你的技能。在你重访要塞的时候获取额外的奖励。提升你的地狱突袭等级来获取新的武器，你也可以在地狱之外使用它们。<h2 class=\"bb_tag\">单人或合作突袭</h2>孤身出发碰运气，或者召集一支最多4人的队伍，地狱的爪牙时刻准备面对你。准备好面对与你的人数和力量旗鼓相当的邪恶力量，迎接艰巨的挑战。",
+      "steamTags": [
+        "动作",
+        "角色扮演",
+        "暴力",
+        "鲜血",
+        "第一人称",
+        "合作"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Recommended": [
+          "OS *: Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+          "PROCESSOR: Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
+          "MEMORY: 4 GB RAM DDR3",
+          "HARD DRIVE: 40 GB free space",
+          "GRAPHICS: NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM)",
+          "DIRECTX®: Version 11",
+          "SOUND: DirectX® compatible",
+          "ADDITIONAL NOTES: Laptop versions of graphics cards may work but are NOT officially supported.\n\nWindows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_5",
       "appId": 3896600,
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_5",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "releaseDate": "2026 年 12 月 3 日",
       "platforms": [
@@ -1900,8 +2030,7 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Foutright-games-x-gamemill-big-family-fun-bundle",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"
+      "storeFamily": "humble"
     },
     {
       "title": "Build your own Collect and Organize Bundle",
