@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T21:49:56.872266+08:00",
+  "fetchedAt": "2026-12-12T00:53:04.695620+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00"
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-      "asOf": "2026-12-11T21:49:56.872266+08:00",
+      "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+      "asOf": "2026-12-12T00:53:04.695620+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-          "asOf": "2026-12-11T21:49:56.872266+08:00"
+          "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+          "asOf": "2026-12-12T00:53:04.695620+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-11T21:49:56.872266+08:00",
-          "asOf": "2026-12-11T21:49:56.872266+08:00"
+          "checkedAt": "2026-12-12T00:53:04.695620+08:00",
+          "asOf": "2026-12-12T00:53:04.695620+08:00"
         }
       }
     }
@@ -1707,6 +1707,17 @@
   ],
   "gamerpower": [
     {
+      "id": 1482,
+      "title": "Will Glow the Wisp (itchio) Giveaway",
+      "link": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "platforms": "PC, Itch.io, DRM-Free",
+      "endDate": "2027-01-05 23:59:59",
+      "worth": "$2.99",
+      "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+      "instructions": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game.",
+      "cover": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg"
+    },
+    {
       "id": 3880,
       "title": "Horn (Mobile) Giveaway",
       "link": "https://www.gamerpower.com/horn-mobile-giveaway",
@@ -2030,7 +2041,8 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Foutright-games-x-gamemill-big-family-fun-bundle",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble"
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"
     },
     {
       "title": "Build your own Collect and Organize Bundle",
