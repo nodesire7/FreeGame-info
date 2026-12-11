@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T06:38:33.488165+08:00",
+  "fetchedAt": "2026-12-11T09:40:27.374886+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00"
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-      "asOf": "2026-12-11T06:38:33.488165+08:00",
+      "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+      "asOf": "2026-12-11T09:40:27.374886+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-          "asOf": "2026-12-11T06:38:33.488165+08:00"
+          "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+          "asOf": "2026-12-11T09:40:27.374886+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-11T06:38:33.488165+08:00",
-          "asOf": "2026-12-11T06:38:33.488165+08:00"
+          "checkedAt": "2026-12-11T09:40:27.374886+08:00",
+          "asOf": "2026-12-11T09:40:27.374886+08:00"
         }
       }
     }
@@ -105,6 +105,28 @@
         "creator": ""
       },
       {
+        "id": "019d2b40-a9e8-738e-a47f-ca96d02d060e",
+        "title": "Dying Light: The Beast - Action Hero Essentials",
+        "link": "https://itad.link/019d2b4f-a8b3-7346-bc8f-bb5d9bb6d8ac/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/019d2b40-a9e8-738e-a47f-ca96d02d060e/banner600.jpg?t=1795574422",
+        "originalPrice": "40 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1797116400000,
+        "expiry": 1797116400,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "40 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
         "id": "018d937f-1a00-7064-9c99-c6630605e697",
         "title": "Julai",
         "link": "https://itad.link/018d996a-d97d-732a-a353-5069127c7a6b/?app=1rl7p4",
@@ -121,6 +143,28 @@
         "offerType": "giveaway",
         "region": "CN",
         "originalPriceDesc": "31 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "018d937f-4222-7283-8995-a6f2e175b61b",
+        "title": "Dying Light - Hellraid",
+        "link": "https://itad.link/018d959d-fadf-7065-8725-838c4c214d9b/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-4222-7283-8995-a6f2e175b61b/banner600.jpg?t=1795570235",
+        "originalPrice": "36 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1797116400000,
+        "expiry": 1797116400,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "36 CNY",
         "isFreeNow": true,
         "freeStartAt": null,
         "publisher": "",
@@ -1792,7 +1836,7 @@
     {
       "title": "Holiday Encore 2026: Even Steamier Sakura Special Bundle",
       "store": "Humble Bundle",
-      "expiry": 1797094855,
+      "expiry": 1797440400,
       "gameCount": 29,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Feven-steamier-sakura-special-holiday-encore",
@@ -1897,7 +1941,7 @@
     {
       "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
       "store": "Humble Bundle",
-      "expiry": 1797008405,
+      "expiry": 1797094800,
       "gameCount": 14,
       "offerType": "bundle",
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
