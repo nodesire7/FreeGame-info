@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T19:08:39.359876+08:00",
+  "fetchedAt": "2026-12-12T22:10:47.919782+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00"
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-      "asOf": "2026-12-12T19:08:39.359876+08:00",
+      "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+      "asOf": "2026-12-12T22:10:47.919782+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-          "asOf": "2026-12-12T19:08:39.359876+08:00"
+          "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+          "asOf": "2026-12-12T22:10:47.919782+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-12T19:08:39.359876+08:00",
-          "asOf": "2026-12-12T19:08:39.359876+08:00"
+          "checkedAt": "2026-12-12T22:10:47.919782+08:00",
+          "asOf": "2026-12-12T22:10:47.919782+08:00"
         }
       }
     }
@@ -216,78 +216,10 @@
   },
   "steam": [
     {
-      "id": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_1",
-      "appId": 4355450,
-      "title": "《消逝的光芒：困兽》“动作巨星”必备包",
-      "link": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_1",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/caf424c2ecdf07e62cc3e536dc14464c4ee28b6f/capsule_231x87_schinese.jpg?t=1795568763",
-      "releaseDate": "2026 年 3 月 26 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥40.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": "褒贬不一 此游戏的 17 篇用户评测中有 58% 为好评。",
-      "developers": [
-        "Techland"
-      ],
-      "publishers": [
-        "Techland"
-      ],
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "shortDescription": "打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。",
-      "detailedDescription": "<p class=\"bb_paragraph\" >打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/267731a45ef70f3b3b5662d8c6b4bcb20b8546bb/header_schinese.jpg?t=1795568763",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4355450?t=1795568763",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
-      "steamTags": [
-        "动作",
-        "冒险",
-        "角色扮演",
-        "鲜血",
-        "暴力"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: Windows 10 or newer",
-          "处理器: Intel i5-9600K / AMD Ryzen 5 3600",
-          "内存: 16 GB RAM",
-          "显卡: NVIDIA GeForce 1060 / AMD Radeon 5500 XT / Intel ARC A750",
-          "存储空间: 需要 70 GB 可用空间",
-          "附注事项: SSD Required"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: Windows 10 or newer",
-          "处理器: Intel i5-13400F / AMD Ryzen 7 7700",
-          "内存: 16 GB RAM",
-          "显卡: NVIDIA GeForce RTX 3070 TI / AMD Radeon 6750 XT / Intel ARC B580",
-          "存储空间: 需要 70 GB 可用空间",
-          "附注事项: SSD Required"
-        ]
-      },
-      "languages": "简体中文 ✔ ✔ ✔"
-    },
-    {
-      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
+      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
       "appId": 844890,
       "title": "《战舰世界》—入门包：石锤号",
-      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
+      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
       "releaseDate": "2018 年 6 月 21 日",
       "platforms": [
@@ -362,6 +294,74 @@
         ]
       },
       "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_2",
+      "appId": 4355450,
+      "title": "《消逝的光芒：困兽》“动作巨星”必备包",
+      "link": "https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/?snr=1_7_7_2300_150_2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/caf424c2ecdf07e62cc3e536dc14464c4ee28b6f/capsule_231x87_schinese.jpg?t=1795568763",
+      "releaseDate": "2026 年 3 月 26 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥40.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": "褒贬不一 此游戏的 17 篇用户评测中有 58% 为好评。",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "shortDescription": "打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。",
+      "detailedDescription": "<p class=\"bb_paragraph\" >打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/267731a45ef70f3b3b5662d8c6b4bcb20b8546bb/header_schinese.jpg?t=1795568763",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4355450?t=1795568763",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">打扮成好莱坞的一线明星，装备强大的步枪“捕猎者”，一小批土制铁管炸弹和燃烧瓶，一套像模像样的标志性“硬汉”戏服，还有临时经验强化剂和战后余生47武器挂饰。<br><br>“动作巨星”必备包内含：<br>-“捕猎者”步枪<br>- 硬汉装备部件<br>- 战后余生47武器挂件<br>- 3x管状炸弹<br>- 5x燃烧瓶<br>- 3x临时经验强化剂</p>",
+      "steamTags": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "鲜血",
+        "暴力"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: Intel i5-9600K / AMD Ryzen 5 3600",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce 1060 / AMD Radeon 5500 XT / Intel ARC A750",
+          "存储空间: 需要 70 GB 可用空间",
+          "附注事项: SSD Required"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "操作系统: Windows 10 or newer",
+          "处理器: Intel i5-13400F / AMD Ryzen 7 7700",
+          "内存: 16 GB RAM",
+          "显卡: NVIDIA GeForce RTX 3070 TI / AMD Radeon 6750 XT / Intel ARC B580",
+          "存储空间: 需要 70 GB 可用空间",
+          "附注事项: SSD Required"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔ ✔"
     },
     {
       "id": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3",
@@ -1552,31 +1552,6 @@
       "source": "xbox"
     },
     {
-      "id": "9PPF72ZH6RP8",
-      "title": "Deep Dish Dungeon",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9PPF72ZH6RP8",
-      "cover": "https://store-images.s-microsoft.com/image/apps.42452.14326063685133853.939b1741-3671-493b-b12d-2c262722c883.895b973c-6205-405e-be6d-00ace2e16503",
-      "publisher": "Raw Fury AB",
-      "releaseDate": "",
-      "date": "",
-      "description": "在這款生存探索遊戲中，你將深入處處皆謎題的精巧地城中冒險，體驗結合了類銀河戰士惡魔城與製作系統的玩法。可單人挑戰，也能透過線上合作模式與夥伴一同揭開地城的種種謎團。 ",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Strategy",
-        "Action & adventure"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
       "id": "9N9K5QP9G3GL",
       "title": "VOID/BREAKER",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N9K5QP9G3GL",
@@ -1893,8 +1868,7 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-indie-icons-showcase-holiday-encore",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/dbf0d8304e4b239e74c0a6ca9778205e21863b12.png"
+      "storeFamily": "humble"
     },
     {
       "title": "Holiday Encore 2026: Humble 15: Ready Player One... and Two",
