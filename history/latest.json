@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T01:13:52.355826+08:00",
+  "fetchedAt": "2026-12-13T04:16:03.484220+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00"
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-      "asOf": "2026-12-13T01:13:52.355826+08:00",
+      "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+      "asOf": "2026-12-13T04:16:03.484220+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-          "asOf": "2026-12-13T01:13:52.355826+08:00"
+          "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+          "asOf": "2026-12-13T04:16:03.484220+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-13T01:13:52.355826+08:00",
-          "asOf": "2026-12-13T01:13:52.355826+08:00"
+          "checkedAt": "2026-12-13T04:16:03.484220+08:00",
+          "asOf": "2026-12-13T04:16:03.484220+08:00"
         }
       }
     }
@@ -393,14 +393,37 @@
         "角色扮演"
       ],
       "shortDescription": "地狱突袭的最终更新即将推出，并为你的地下城体验带来一系列微调与改良。",
-      "detailedDescription": "<h1>刚刚更新</h1><p>我们为地下城新增了一把武器！完成亡灵满载悬赏，获得<strong>独一无二枪械的死亡使者</strong>，在地狱突袭的神庙中大杀四方吧！<br><br><strong>军械库已得到重制</strong>，并将储存你所有的地狱突袭武器与物品，玩个痛快吧！<br><br>在突袭模式中探索发现<strong>全新的水晶消耗品</strong>！每种水晶能提供一种<strong>独特的强力增益，</strong>但要记住……强大的力量都是有代价的。你愿意做这笔交易吗？<br><br>在地狱突袭商店中购买<strong>魔杖和<strong>冲击承受者</strong>，并将其<strong>带回哈兰！</strong>是时候将魔法带到地表世界了，你能驾驭得了吗？<br><br>完成悬赏以获得全部<strong>十三款全新的地狱突袭武器图纸！</strong>你可以用在地狱突袭宝箱中找到的武器碎片来制作这些武器。<br><br>体验<strong>平衡性更佳</strong>且<strong>运行更流畅</strong>的地狱突袭模式吧！现在，地下城里的遭遇战将变得更加畅快淋漓！</p><br><h1>关于游戏</h1>无人知晓游戏街机的来历。某天，在一次诡异的电力故障之后，塔楼的居民在地下室中发现了游戏街机。他们把它搬到了楼上，毫不知晓自己发现的东西是通往另一个领域的大门。基于Techland暂时搁置的第一人称魔幻动作游戏《地狱突袭》的全新游戏模式，将玩家在《消逝的光芒》中的游戏体验提升到前所未有的高度。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.poster.avif?t=1795568851\" width=616 height=254 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.mp4?t=1795568851\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >]突袭地狱恶魔</h2>踏入传送门，离开哈兰熟悉的街道，出现在一座被地狱仆从占领的异界要塞之中。在石头走廊和昏暗房间中冒险，用中世纪的剑、斧头和战锤杀死全新的恶魔敌人。<h2 class=\"bb_tag\" >掌握全新游戏模式</h2>在恶魔盘踞的地宫里，在激烈刺激、奖励丰厚的突袭中证明你的技能。在你重访要塞的时候获取额外的奖励。提升你的地狱突袭等级来获取新的武器，你也可以在地狱之外使用它们。<h2 class=\"bb_tag\" >单人或合作突袭</h2>孤身出发碰运气，或者召集一支最多4人的队伍，地狱的爪牙时刻准备面对你。准备好面对与你的人数和力量旗鼓相当的邪恶力量，迎接艰巨的挑战。</strong>",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
+      "detailedDescription": "<h1>刚刚更新</h1><p>我们为地下城新增了一把武器！完成亡灵满载悬赏，获得<strong>独一无二枪械的死亡使者</strong>，在地狱突袭的神庙中大杀四方吧！<br><br><strong>军械库已得到重制</strong>，并将储存你所有的地狱突袭武器与物品，玩个痛快吧！<br><br>在突袭模式中探索发现<strong>全新的水晶消耗品</strong>！每种水晶能提供一种<strong>独特的强力增益，</strong>但要记住……强大的力量都是有代价的。你愿意做这笔交易吗？<br><br>在地狱突袭商店中购买<strong>魔杖和<strong>冲击承受者</strong>，并将其<strong>带回哈兰！</strong>是时候将魔法带到地表世界了，你能驾驭得了吗？<br><br>完成悬赏以获得全部<strong>十三款全新的地狱突袭武器图纸！</strong>你可以用在地狱突袭宝箱中找到的武器碎片来制作这些武器。<br><br>体验<strong>平衡性更佳</strong>且<strong>运行更流畅</strong>的地狱突袭模式吧！现在，地下城里的遭遇战将变得更加畅快淋漓！</p><br><h1>关于游戏</h1>无人知晓游戏街机的来历。某天，在一次诡异的电力故障之后，塔楼的居民在地下室中发现了游戏街机。他们把它搬到了楼上，毫不知晓自己发现的东西是通往另一个领域的大门。基于Techland暂时搁置的第一人称魔幻动作游戏《地狱突袭》的全新游戏模式，将玩家在《消逝的光芒》中的游戏体验提升到前所未有的高度。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.poster.avif?t=1795568851\" width=616 height=254 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.webm?t=1795568851\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.mp4?t=1795568851\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >]突袭地狱恶魔</h2>踏入传送门，离开哈兰熟悉的街道，出现在一座被地狱仆从占领的异界要塞之中。在石头走廊和昏暗房间中冒险，用中世纪的剑、斧头和战锤杀死全新的恶魔敌人。<h2 class=\"bb_tag\" >掌握全新游戏模式</h2>在恶魔盘踞的地宫里，在激烈刺激、奖励丰厚的突袭中证明你的技能。在你重访要塞的时候获取额外的奖励。提升你的地狱突袭等级来获取新的武器，你也可以在地狱之外使用它们。<h2 class=\"bb_tag\" >单人或合作突袭</h2>孤身出发碰运气，或者召集一支最多4人的队伍，地狱的爪牙时刻准备面对你。准备好面对与你的人数和力量旗鼓相当的邪恶力量，迎接艰巨的挑战。</strong>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1300710?t=1795568851",
       "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t无人知晓游戏街机的来历。某天，在一次诡异的电力故障之后，塔楼的居民在地下室中发现了游戏街机。他们把它搬到了楼上，毫不知晓自己发现的东西是通往另一个领域的大门。基于Techland暂时搁置的第一人称魔幻动作游戏《地狱突袭》的全新游戏模式，将玩家在《消逝的光芒》中的游戏体验提升到前所未有的高度。<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" poster=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.poster.avif?t=1795568851\" width=\"616\" height=\"254\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.webm?t=1795568851\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/extras/6ce942698eb289b653128df49123d605.mp4?t=1795568851\" type=\"video/mp4\"></video><div class=\"bb_img_icons\"><div class=\"bb_img_play_pause playing\" data-panel=\"{&quot;focusable&quot;:true,&quot;clickOnActivate&quot;:true}\" role=\"button\" data-tooltip=\"您的浏览器启用了减少画面动态效果的设置，因此此动画图片默认不显示动态效果。\" data-tooltip-visible=\"false\">\n\t\t\t<img width=\"18\" height=\"18\" draggable=\"false\" src=\"/public/images/ico/media_playback/pause.svg\" alt=\"暂停动画\">\n\t\t</div></div></span><h2 class=\"bb_tag\">]突袭地狱恶魔</h2>踏入传送门，离开哈兰熟悉的街道，出现在一座被地狱仆从占领的异界要塞之中。在石头走廊和昏暗房间中冒险，用中世纪的剑、斧头和战锤杀死全新的恶魔敌人。<h2 class=\"bb_tag\">掌握全新游戏模式</h2>在恶魔盘踞的地宫里，在激烈刺激、奖励丰厚的突袭中证明你的技能。在你重访要塞的时候获取额外的奖励。提升你的地狱突袭等级来获取新的武器，你也可以在地狱之外使用它们。<h2 class=\"bb_tag\">单人或合作突袭</h2>孤身出发碰运气，或者召集一支最多4人的队伍，地狱的爪牙时刻准备面对你。准备好面对与你的人数和力量旗鼓相当的邪恶力量，迎接艰巨的挑战。",
+      "steamTags": [
+        "动作",
+        "角色扮演",
+        "暴力",
+        "鲜血",
+        "第一人称",
+        "合作"
+      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      }
+      },
+      "sysReq": {
+        "Recommended": [
+          "OS *: Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+          "PROCESSOR: Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
+          "MEMORY: 4 GB RAM DDR3",
+          "HARD DRIVE: 40 GB free space",
+          "GRAPHICS: NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM)",
+          "DIRECTX®: Version 11",
+          "SOUND: DirectX® compatible",
+          "ADDITIONAL NOTES: Laptop versions of graphics cards may work but are NOT officially supported.\n\nWindows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)"
+        ]
+      },
+      "languages": "简体中文 ✔ ✔"
     },
     {
       "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4",
