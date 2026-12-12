@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T10:02:03.416758+08:00",
+  "fetchedAt": "2026-12-12T13:04:13.668694+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00"
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-      "asOf": "2026-12-12T10:02:03.416758+08:00",
+      "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+      "asOf": "2026-12-12T13:04:13.668694+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-          "asOf": "2026-12-12T10:02:03.416758+08:00"
+          "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+          "asOf": "2026-12-12T13:04:13.668694+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-12T10:02:03.416758+08:00",
-          "asOf": "2026-12-12T10:02:03.416758+08:00"
+          "checkedAt": "2026-12-12T13:04:13.668694+08:00",
+          "asOf": "2026-12-12T13:04:13.668694+08:00"
         }
       }
     }
@@ -1861,6 +1861,30 @@
       "region": "CN"
     },
     {
+      "title": "Late-Night Visual Novels: Lo-Fi & Heart Beats",
+      "store": "Humble Bundle",
+      "expiry": 1798865993,
+      "gameCount": 9,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flate-night-visual-novels-lo-fi-and-heart-beats",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/a436ec290cca351a670a198ba49ddc4f63695117.jpg"
+    },
+    {
+      "title": "Full Throttle Racing Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1798866000,
+      "gameCount": 11,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ffullthrottleracingbundle-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/75dc482936692687be20c6afec7b7af4020a6bff.jpg"
+    },
+    {
       "title": "Indie Icons Showcase (Holiday Encore 2026)",
       "store": "Humble Bundle",
       "expiry": 1797267599,
@@ -1881,7 +1905,8 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-ready-player-one-and-two-holiday-encore",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble"
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/439274f8332976cc064c949ddf37be4d4026017d.png"
     },
     {
       "title": "The Upload VR Showcase Bundle (Winter 2026)",
@@ -2011,29 +2036,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Handsome Husbandos Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797094800,
-      "gameCount": 14,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandsome-husbandos-holiday-encore",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/cd70f6285ef68c9af890c2fa7cb0893071393639.png"
-    },
-    {
-      "title": "Build Your Own Prestige Collection (XL Edition)",
-      "store": "Fanatical",
-      "expiry": 1801062000,
-      "gameCount": 30,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fprestige-collection-build-your-own-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
     }
   ]
 }
