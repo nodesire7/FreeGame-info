@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T06:59:20.450564+08:00",
+  "fetchedAt": "2026-12-12T10:02:03.416758+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00"
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-      "asOf": "2026-12-12T06:59:20.450564+08:00",
+      "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+      "asOf": "2026-12-12T10:02:03.416758+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-          "asOf": "2026-12-12T06:59:20.450564+08:00"
+          "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+          "asOf": "2026-12-12T10:02:03.416758+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-12T06:59:20.450564+08:00",
-          "asOf": "2026-12-12T06:59:20.450564+08:00"
+          "checkedAt": "2026-12-12T10:02:03.416758+08:00",
+          "asOf": "2026-12-12T10:02:03.416758+08:00"
         }
       }
     }
@@ -1881,8 +1881,7 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-ready-player-one-and-two-holiday-encore",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/439274f8332976cc064c949ddf37be4d4026017d.png"
+      "storeFamily": "humble"
     },
     {
       "title": "The Upload VR Showcase Bundle (Winter 2026)",
