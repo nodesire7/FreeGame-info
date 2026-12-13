@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T22:29:51.270851+08:00",
+  "fetchedAt": "2026-12-14T01:31:59.991674+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00"
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-      "asOf": "2026-12-13T22:29:51.270851+08:00",
+      "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+      "asOf": "2026-12-14T01:31:59.991674+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-          "asOf": "2026-12-13T22:29:51.270851+08:00"
+          "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+          "asOf": "2026-12-14T01:31:59.991674+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-13T22:29:51.270851+08:00",
-          "asOf": "2026-12-13T22:29:51.270851+08:00"
+          "checkedAt": "2026-12-14T01:31:59.991674+08:00",
+          "asOf": "2026-12-14T01:31:59.991674+08:00"
         }
       }
     }
@@ -1650,18 +1650,6 @@
       "cover": "https://hb-prd.imgix.net/product-media/dbf0d8304e4b239e74c0a6ca9778205e21863b12.png"
     },
     {
-      "title": "Holiday Encore 2026: Humble 15: Ready Player One... and Two",
-      "store": "Humble Bundle",
-      "expiry": 1797181253,
-      "gameCount": 6,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-ready-player-one-and-two-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/439274f8332976cc064c949ddf37be4d4026017d.png"
-    },
-    {
       "title": "The Upload VR Showcase Bundle (Winter 2026)",
       "store": "Humble Bundle",
       "expiry": 1798520441,
@@ -1789,6 +1777,18 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/f737d89c252738bbd3b4d3454451a9a43aca2db1.jpg"
+    },
+    {
+      "title": "Award Nomination Bundle 2026",
+      "store": "Humble Bundle",
+      "expiry": 1798261250,
+      "gameCount": 8,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Faward-nomination-bundle-2026",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"
     }
   ]
 }
