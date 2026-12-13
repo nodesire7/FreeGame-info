@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T19:27:42.246533+08:00",
+  "fetchedAt": "2026-12-13T22:29:51.270851+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00"
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-      "asOf": "2026-12-13T19:27:42.246533+08:00",
+      "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+      "asOf": "2026-12-13T22:29:51.270851+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-          "asOf": "2026-12-13T19:27:42.246533+08:00"
+          "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+          "asOf": "2026-12-13T22:29:51.270851+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-13T19:27:42.246533+08:00",
-          "asOf": "2026-12-13T19:27:42.246533+08:00"
+          "checkedAt": "2026-12-13T22:29:51.270851+08:00",
+          "asOf": "2026-12-13T22:29:51.270851+08:00"
         }
       }
     }
@@ -252,10 +252,10 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4",
+      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
       "appId": 3896600,
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "releaseDate": "2026 年 12 月 3 日",
       "platforms": [
@@ -1658,7 +1658,8 @@
       "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-ready-player-one-and-two-holiday-encore",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble"
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/439274f8332976cc064c949ddf37be4d4026017d.png"
     },
     {
       "title": "The Upload VR Showcase Bundle (Winter 2026)",
