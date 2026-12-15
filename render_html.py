@@ -8,6 +8,7 @@ import os
 import re
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from epic_fetch import epic_product_link
 from gamerpower_fetch import giveaway_stores, gog_store_giveaway
 from typing import Any, Dict, List, Optional
 
@@ -399,8 +400,14 @@ def render_offer(game, group, *, archived=False, for_share=False):
         more.insert(0, f'<div><dt>完整简介</dt><dd>{escape_html(description)}</dd></div>')
         description = re.sub(r"(?<=\s)[a-zA-Z]+$", "", description[:135]).rstrip() + "…"
     detail = (f'<details class="more"><summary>{"领取步骤与资料" if external and game.get("instructions") else "更多游戏资料"}</summary><dl class="facts">{"".join(more)}</dl></details>' if more else "")
-    url = source_url(game.get("link") or game.get("url"))
+    link = game.get("link") or game.get("url")
+    epic_direct = platform == "epic" and not is_itad
+    url = source_url(epic_product_link(link) if epic_direct else link)
+    if group == "epic_upcoming" and not url:
+        label = "待揭晓"
     action = {"itad_bundles": "查看礼包", "steam_external": "查看领取条件", "gamerpower": "查看领取条件"}.get(group, "查看商店")
+    if group == "epic_now" and epic_direct:
+        action = "去 Epic 领取"
     if group == "gog_external":
         action = "查看领取条件"
     if group == "gog" and game.get("offerType") == "storeGiveaway":
@@ -414,7 +421,7 @@ def render_offer(game, group, *, archived=False, for_share=False):
     if for_share:
         return {"title": html.unescape(title), "platform": imprint, "primary": label + " · " + ("IsThereAnyDeal" if is_itad else source),
                 "secondary": window, "description": description, "coverUrl": html.unescape(img_url)}
-    tone = "upcoming" if label == "活动预告" else "member" if label == "会员游戏" else "bundle" if group == "itad_bundles" else "available"
+    tone = "upcoming" if label in ("活动预告", "待揭晓") else "member" if label == "会员游戏" else "bundle" if group == "itad_bundles" else "available"
     heading = f'<a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a>' if url else title
     return f"""<article class="offer">
         <div class="art" aria-hidden="true" data-platform="{platform}"><span>{imprint}</span>{art}</div>

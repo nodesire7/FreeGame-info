@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 # 导入各个独立的 fetcher
-from epic_fetch import fetch_epic
+from epic_fetch import epic_product_link, fetch_epic
 from psn_fetch import fetch_psn
 from steam_fetch import fetch_steam
 from itad_fetch import fetch_itad, redistribute_itad_deals
@@ -48,9 +48,19 @@ def _rows(data):
 
 
 def _epic_groups(data):
-    if isinstance(data, list):
-        return convert_epic_new_format(_rows(data))
-    return {key: _rows(data[key]) for key in ("now", "upcoming")}
+    groups = (convert_epic_new_format(_rows(data)) if isinstance(data, list)
+              else {key: _rows(data[key]) for key in ("now", "upcoming")})
+    # Cached API snapshots can contain a malformed Epic product URL.
+    for key, rows in groups.items():
+        groups[key] = [
+            {k: v for k, v in row.items() if k not in ("link", "url")} | {"link": ""}
+            if (row.get("source") == "epic"
+                or str(row.get("link") or row.get("url") or "").startswith("https://store.epicgames.com/zh-CN/"))
+            and not epic_product_link(row.get("link") or row.get("url"))
+            else row
+            for row in rows
+        ]
+    return groups
 
 
 def _itad_parts(data):

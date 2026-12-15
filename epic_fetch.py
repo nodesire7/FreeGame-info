@@ -55,31 +55,31 @@ def _parse_iso_to_beijing(iso_date: Optional[str]) -> str:
         return ""
 
 
+EPIC_PRODUCT_BASE = "https://store.epicgames.com/zh-CN/p/"
+_EPIC_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*", re.IGNORECASE | re.ASCII)
+
+
 def _build_link(game: Dict[str, Any]) -> str:
-    """
-    构建 Epic 游戏详情页链接
-    优先使用 productSlug，其次使用 catalogNs.mappings.pageSlug，最后用 urlSlug
-    """
-    # 优先使用 productSlug
-    slug = game.get("productSlug")
-    if slug:
-        return f"https://store.epicgames.com/zh-CN/p/{slug}"
-    
-    # 尝试从 catalogNs.mappings 获取
-    catalog_ns = game.get("catalogNs")
-    if isinstance(catalog_ns, dict):
-        mappings = catalog_ns.get("mappings")
-        if isinstance(mappings, list) and mappings:
-            page_slug = mappings[0].get("pageSlug")
-            if page_slug:
-                return f"https://store.epicgames.com/zh-CN/p/{page_slug}"
-    
-    # 尝试使用 urlSlug
-    slug = game.get("urlSlug")
-    if slug:
-        return f"https://store.epicgames.com/zh-CN/p/{slug}"
-    
-    return "https://store.epicgames.com/zh-CN/free-games"
+    """Return a China storefront product URL, not a mystery-offer placeholder."""
+    catalog = game.get("catalogNs")
+    mappings = catalog.get("mappings") if isinstance(catalog, dict) else None
+    candidates = [game.get("productSlug"), *(
+        item.get("pageSlug") for item in (mappings if isinstance(mappings, list) else [])
+        if isinstance(item, dict)
+    ), game.get("urlSlug")]
+    for slug in candidates:
+        if isinstance(slug, str) and _EPIC_SLUG.fullmatch(slug):
+            return EPIC_PRODUCT_BASE + slug
+    return ""
+
+
+def epic_product_link(value: Any) -> str:
+    """Apply the same validation to links in older snapshots."""
+    if isinstance(value, str) and value.startswith(EPIC_PRODUCT_BASE):
+        slug = value.removeprefix(EPIC_PRODUCT_BASE)
+        if _EPIC_SLUG.fullmatch(slug):
+            return value
+    return ""
 
 
 def _pick_cover(game: Dict[str, Any]) -> str:
@@ -241,8 +241,8 @@ async def fetch_epic() -> List[Dict[str, Any]]:
         }
 
         # 检查必填字段，并去重
-        if game_info["title"] and game_info["link"]:
-            # 使用 (title + link) 作为去重键
+        if game_info["title"]:
+            # Keep dated teasers even when Epic has not published a product page.
             dedup_key = f"{game_info['title']}|{game_info['status']}"
             if dedup_key not in seen:
                 seen.add(dedup_key)
