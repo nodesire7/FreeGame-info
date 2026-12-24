@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:52:59.295443+08:00",
+  "fetchedAt": "2026-12-25T03:54:47.256220+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,54 +12,76 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00"
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-      "asOf": "2026-12-25T00:52:59.295443+08:00",
+      "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+      "asOf": "2026-12-25T03:54:47.256220+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-          "asOf": "2026-12-25T00:52:59.295443+08:00"
+          "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+          "asOf": "2026-12-25T03:54:47.256220+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-25T00:52:59.295443+08:00",
-          "asOf": "2026-12-25T00:52:59.295443+08:00"
+          "checkedAt": "2026-12-25T03:54:47.256220+08:00",
+          "asOf": "2026-12-25T03:54:47.256220+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
+      {
+        "id": "018d937f-3fe7-7289-9ef9-8e54432b8fab",
+        "title": "Sea of Stars",
+        "link": "https://itad.link/01a2a904-17fa-73e3-99e0-f2181f13b228/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-3fe7-7289-9ef9-8e54432b8fab/banner600.jpg?t=1796956243",
+        "originalPrice": "108 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798214400000,
+        "expiry": 1798214400,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "108 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "PInlody Midnight Gold",
@@ -252,124 +274,12 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
-      "appId": 222621,
-      "title": "The Holiday Express",
-      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
-      "releaseDate": "2013 年 12 月 4 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥28.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": null,
-      "developers": [
-        "Dovetail Games"
-      ],
-      "publishers": [
-        "Dovetail Games - Trains"
-      ],
-      "genres": [
-        "模拟"
-      ],
-      "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
-      "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
-      "steamTags": [
-        "模拟",
-        "火车"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "操作系统 *: Windows® Vista / 7 / 8",
-          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
-          "内存: 2 GB RAM",
-          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
-          "DIRECTX 版本: 9.0c",
-          "网络: 宽带互联网连接",
-          "存储空间: 需要 6 GB 可用空间",
-          "声卡: Direct X 9.0c compatible",
-          "附注事项: Quicktime Player is required for playing the videos"
-        ]
-      },
-      "languages": "简体中文 不支持"
-    },
-    {
-      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
-      "appId": 5557680,
-      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
-      "releaseDate": "2026 年 12 月 21 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥27.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": null,
-      "developers": [
-        "Gameplay Group International"
-      ],
-      "publishers": [
-        "Paramount Games"
-      ],
-      "genres": [
-        "动作"
-      ],
-      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
-      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
-      "steamTags": [
-        "动作"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统 *: Windows 7 (64bit)",
-          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
-          "显卡: GTX 970 | RX 570",
-          "DIRECTX 版本: 11",
-          "存储空间: 需要 3600 MB 可用空间"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "存储空间: 需要 3600 MB 可用空间"
-        ]
-      },
-      "languages": "简体中文 不支持"
-    },
-    {
-      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_5",
+      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
       "appId": 4680240,
       "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
-      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_5",
+      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87.jpg?t=1797532564",
-      "releaseDate": "2026 年 8 月 26 日",
+      "releaseDate": "2026 年 8 月 25 日",
       "platforms": [
         "Windows"
       ],
@@ -438,6 +348,118 @@
         ]
       },
       "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "appId": 5557680,
+      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
+      "releaseDate": "2026 年 12 月 21 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥27.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Gameplay Group International"
+      ],
+      "publishers": [
+        "Paramount Games"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
+      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
+      "steamTags": [
+        "动作"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 (64bit)",
+          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
+          "显卡: GTX 970 | RX 570",
+          "DIRECTX 版本: 11",
+          "存储空间: 需要 3600 MB 可用空间"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "存储空间: 需要 3600 MB 可用空间"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5",
+      "appId": 222621,
+      "title": "The Holiday Express",
+      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
+      "releaseDate": "2013 年 12 月 4 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥28.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Dovetail Games"
+      ],
+      "publishers": [
+        "Dovetail Games - Trains"
+      ],
+      "genres": [
+        "模拟"
+      ],
+      "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
+      "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "steamTags": [
+        "模拟",
+        "火车"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "操作系统 *: Windows® Vista / 7 / 8",
+          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
+          "内存: 2 GB RAM",
+          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
+          "DIRECTX 版本: 9.0c",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 6 GB 可用空间",
+          "声卡: Direct X 9.0c compatible",
+          "附注事项: Quicktime Player is required for playing the videos"
+        ]
+      },
+      "languages": "简体中文 不支持"
     },
     {
       "id": "018d937f-0850-70ce-917e-0f94ee884db4",
