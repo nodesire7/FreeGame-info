@@ -1,9 +1,24 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd /state
+cd "${FREEGAME_STATE_DIR:-/state}"
+state_dir=$(pwd -P)
+state_tool=source/deploy/publication_state.py
+head=$(git -C source rev-parse HEAD)
+
+# Older running images still schedule from last-success (public confirmation).
+# The durable Git push timestamp is the authoritative build gate here, so no
+# rebuild or repeated push occurs just because a Pages deployment stays stale.
+if [[ ! -d pending ]]; then
+  due=$(python "$state_tool" due "$head" "${FETCH_INTERVAL:-10800}")
+  if [[ "$due" == no ]]; then
+    python "$state_tool" verify
+    exit 0
+  fi
+fi
+
 if [[ ! -d pending ]]; then
   git -C history-repo pull --ff-only origin history
-  stage=$(mktemp -d /state/build.XXXXXXXX)
+  stage=$(mktemp -d "$state_dir/build.XXXXXXXX")
   trap 'if [[ -d "$stage" ]]; then rm -rf -- "$stage"; fi' EXIT
   head=$(git -C source rev-parse HEAD)
   release="docker-$(date -u +%Y%m%dT%H%M%SZ)-${head:0:8}"
@@ -12,7 +27,7 @@ if [[ ! -d pending ]]; then
     export ITAD_API_KEY
   fi
   echo "[build] $release"
-  (cd source && python main.py "$stage/site" --history-dir /state/history-repo/history)
+  (cd source && python main.py "$stage/site" --history-dir "$state_dir/history-repo/history")
   cp source/ads.txt "$stage/site/ads.txt"
   touch "$stage/site/.nojekyll"
   echo 'gameinfo.gbtgame.me' > "$stage/site/CNAME"
@@ -56,48 +71,15 @@ git -C account pull --ff-only --no-rebase origin main
 bash source/deploy/sync-account-pages.sh pending/site account
 push_changes account main
 
-# Pages and CDN propagation is asynchronous. Leave pending intact on timeout.
-python - "$release" <<'PYVERIFY'
-import hashlib
-import sys
-import time
-from pathlib import Path
-from urllib.parse import quote
-from urllib.request import Request, urlopen
-from concurrent.futures import ThreadPoolExecutor
+# Both Git pushes have succeeded. Persist the expected public checks before
+# advancing the build clock or removing the staged release. A crashed process
+# can safely re-record the same release without losing its confirmation state.
+python "$state_tool" record pending
+retired=$(mktemp -d "$state_dir/pushed.XXXXXXXX")
+mv pending "$retired/pending"
+rm -rf -- "$retired"
+echo "[pushed] $release"
 
-root = Path("pending/site")
-marker = f'<meta name="freegame-build" content="{sys.argv[1]}">'.encode()
-snapshot = "白嫖信息.json"
-digest = hashlib.sha256((root / snapshot).read_bytes()).digest()
-
-def current(base):
-    try:
-        for path in ("", "history/", quote(snapshot)):
-            request = Request(base + path, headers={"User-Agent": "FreeGame-Publisher/1.0"})
-            with urlopen(request, timeout=12) as response:
-                data = response.read()
-            if path == quote(snapshot):
-                if hashlib.sha256(data).digest() != digest:
-                    return False
-            elif marker not in data:
-                return False
-        return True
-    except OSError:
-        return False
-
-hosts = ("https://gameinfo.gbtgame.me/", "https://nodesire7.github.io/")
-with ThreadPoolExecutor(max_workers=2) as pool:
-    for attempt in range(30):
-        if all(list(pool.map(current, hosts))):
-            print("Both public sites verified:", sys.argv[1])
-            break
-        time.sleep(10)
-    else:
-        sys.exit("Waiting for Pages to serve the pushed snapshot")
-PYVERIFY
-
-printf '%s %s\n' "$(cat pending/source-sha)" "$(date +%s)" > last-success.tmp
-mv last-success.tmp last-success
-rm -rf -- pending
-echo "[published] $release"
+# Do one bounded confirmation round. A lagging host is recorded separately and
+# retried on subsequent polls, but it cannot delay the next scheduled build.
+python "$state_tool" verify

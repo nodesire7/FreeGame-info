@@ -111,11 +111,11 @@ python generate_image.py site/index.html site/history/records/时间戳白嫖信
 
 ## 服务器自动发布
 
-服务器上常驻的 `freegame-publisher` 容器每 60 秒检查源码分支 `main`。源码变化时立即开始生成，平时每次发布成功后每隔 3 小时刷新数据。容器使用持久卷保留历史、版本和待推送的同一批文件，失败后自动重试。配置见 [服务器 Compose](deploy/compose.publisher.yml)。
+服务器上常驻的 `freegame-publisher` 容器每 60 秒检查源码分支 `main`。源码变化时立即开始生成，平时每次 Git 推送成功后每隔 3 小时刷新数据。容器使用持久卷保留历史、版本和待推送的同一批文件，Git 推送失败自动重试。两站公网验收独立记录，单站 Pages/CDN 延迟不会阻断下一轮采集。配置见 [服务器 Compose](deploy/compose.publisher.yml)。
 
 项目站从 `FreeGame-info/gh-pages` 提供服务，账号根站从 `nodesire7.github.io/main` 提供服务。`FreeGame-info/history` 保存 SQLite、快照和海报。三个分支的提交都由服务器推送。两站使用 GitHub Pages 的分支发布功能。
 
-运维目录为 `/opt/freegame-publisher`。`state/` 保存发布进度；`keys/project` 和 `keys/account` 分别对应两个仓库的可写部署密钥；`keys/known_hosts` 用于验证 GitHub 的 SSH 主机；`itad_api_key` 只供容器读取。用 `docker logs --tail 50 freegame-publisher` 查看发布记录。更新 Python 或浏览器依赖时，需同步重建发布容器的运行环境。
+运维目录为 `/opt/freegame-publisher`。`state/` 保存发布进度；`keys/project` 和 `keys/account` 分别对应两个仓库的可写部署密钥；`keys/known_hosts` 用于验证 GitHub 的 SSH 主机；`itad_api_key` 只供容器读取。用 `docker logs --tail 50 freegame-publisher` 查看发布记录。`state/publication.json` 保存最新推送批次、两站逐一确认状态和上次验证时间；`state/last-success` 仅在两站均验证通过后更新，使用该批次的推送时间作为周期基准。推送失败时继续保留 `pending/`；推送成功后才转入独立验收，新批次取代旧批次尚未完成的验收目标。更新 Python 或浏览器依赖时，需同步重建发布容器的运行环境。
 
 ## Docker 本地运行
 
