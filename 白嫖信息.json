@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:51:24.844619+08:00",
+  "fetchedAt": "2026-12-25T00:52:59.295443+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00"
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-      "asOf": "2026-12-24T21:51:24.844619+08:00",
+      "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+      "asOf": "2026-12-25T00:52:59.295443+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-          "asOf": "2026-12-24T21:51:24.844619+08:00"
+          "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+          "asOf": "2026-12-25T00:52:59.295443+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-24T21:51:24.844619+08:00",
-          "asOf": "2026-12-24T21:51:24.844619+08:00"
+          "checkedAt": "2026-12-25T00:52:59.295443+08:00",
+          "asOf": "2026-12-25T00:52:59.295443+08:00"
         }
       }
     }
@@ -147,45 +147,23 @@
         "freeStartAt": null,
         "publisher": "",
         "creator": ""
-      },
-      {
-        "id": "0198a7cf-3f7e-7154-8eca-4c58bb4e2dbe",
-        "title": "Fortune Seller",
-        "link": "https://itad.link/019d1afa-d56f-70f0-87cb-9a94d52cbacd/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/0198a7cf-3f7e-7154-8eca-4c58bb4e2dbe/banner600.jpg?t=1797939986",
-        "originalPrice": "22 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798128000000,
-        "expiry": 1798128000,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "22 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
       }
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 9 - Holiday Sale 2026",
+        "title": "Mystery Game 10 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1798128000000,
-        "freeEndAt": 1798214400000,
+        "freeStartAt": 1798214400000,
+        "freeEndAt": 1798300800000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "Epic Dev Test Account",
         "creator": "Epic Dev Test Account",
-        "description": "Mystery Game 9 - Holiday Sale 2026",
+        "description": "Mystery Game 10 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/25 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame9-2026",
+        "date": "2026/12/26 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame10-2026",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false
@@ -301,13 +279,33 @@
       ],
       "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
       "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
       "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "steamTags": [
+        "模拟",
+        "火车"
+      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      }
+      },
+      "sysReq": {
+        "Minimum": [
+          "操作系统 *: Windows® Vista / 7 / 8",
+          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
+          "内存: 2 GB RAM",
+          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
+          "DIRECTX 版本: 9.0c",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 6 GB 可用空间",
+          "声卡: Direct X 9.0c compatible",
+          "附注事项: Quicktime Player is required for playing the videos"
+        ]
+      },
+      "languages": "简体中文 不支持"
     },
     {
       "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
@@ -1515,26 +1513,26 @@
   ],
   "gamerpower": [
     {
-      "id": 3907,
-      "title": "Fortune Seller (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-24 23:59:00",
-      "worth": "$6.99",
-      "description": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
-      "instructions": "1. Open the Fortune Seller page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 24, 2026!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg"
+      "id": 3909,
+      "title": "Calico (Mobile) Giveaway",
+      "link": "https://www.gamerpower.com/calico-mobile-giveaway",
+      "platforms": "Epic Games Store, Android, iOS",
+      "endDate": "2026-12-31 23:59:00",
+      "worth": "$11.99",
+      "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
+      "instructions": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg"
     },
     {
-      "id": 3889,
-      "title": "The Dark Meadow (Mobile) Giveaway",
-      "link": "https://www.gamerpower.com/the-dark-meadow-mobile-giveaway",
-      "platforms": "Epic Games Store, Android, iOS",
-      "endDate": "2026-12-24 23:59:00",
-      "worth": "$5.99",
-      "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
-      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg"
+      "id": 3908,
+      "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-25 23:59:00",
+      "worth": "$34.99",
+      "description": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's creations.",
+      "instructions": "1. Open the Sea of Stars: Sunset Edition page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 25, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg"
     },
     {
       "id": 3887,
