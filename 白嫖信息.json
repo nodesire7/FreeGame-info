@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T04:34:06.959830+08:00",
+  "fetchedAt": "2026-12-24T09:36:04.495976+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00"
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-      "asOf": "2026-12-14T04:34:06.959830+08:00",
+      "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+      "asOf": "2026-12-24T09:36:04.495976+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-          "asOf": "2026-12-14T04:34:06.959830+08:00"
+          "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+          "asOf": "2026-12-24T09:36:04.495976+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-14T04:34:06.959830+08:00",
-          "asOf": "2026-12-14T04:34:06.959830+08:00"
+          "checkedAt": "2026-12-24T09:36:04.495976+08:00",
+          "asOf": "2026-12-24T09:36:04.495976+08:00"
         }
       }
     }
@@ -105,44 +105,66 @@
         "creator": ""
       },
       {
-        "id": "018d937f-1a00-7064-9c99-c6630605e697",
-        "title": "Julai",
-        "link": "https://itad.link/018d996a-d97d-732a-a353-5069127c7a6b/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937f-1a00-7064-9c99-c6630605e697/banner600.jpg",
-        "originalPrice": "31 CNY",
+        "id": "019fa481-e3d9-71c2-bffe-dfa9b1221e96",
+        "title": "Bunnyhop",
+        "link": "https://itad.link/019fa481-e3cf-7311-8501-1bf6da714a15/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/019fa481-e3d9-71c2-bffe-dfa9b1221e96/banner600.jpg?t=1797752427",
+        "originalPrice": "15 CNY",
         "price": "免费",
         "description": "Epic Game Store 限时免费",
         "platforms": [],
-        "freeEndAt": 1797274800000,
-        "expiry": 1797274800,
+        "freeEndAt": 1798754400000,
+        "expiry": 1798754400,
         "status": "ACTIVE",
         "date": "",
         "source": "itad",
         "offerType": "giveaway",
         "region": "CN",
-        "originalPriceDesc": "31 CNY",
+        "originalPriceDesc": "15 CNY",
         "isFreeNow": true,
         "freeStartAt": null,
         "publisher": "",
         "creator": ""
       },
       {
-        "id": "018d937e-f52e-721f-a1f7-012add6f7962",
-        "title": "Zi",
-        "link": "https://itad.link/018d959b-b513-703e-886e-58a6bbda785a/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937e-f52e-721f-a1f7-012add6f7962/banner600.jpg",
-        "originalPrice": "31 CNY",
+        "id": "019e50cb-3a4f-7226-bc10-3271a9e56577",
+        "title": "Courier of the Dead",
+        "link": "https://itad.link/019e50cb-3a3e-73b5-8a13-f772919ac796/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/019e50cb-3a4f-7226-bc10-3271a9e56577/banner600.png?t=1782490223",
+        "originalPrice": "22 CNY",
         "price": "免费",
         "description": "Epic Game Store 限时免费",
         "platforms": [],
-        "freeEndAt": 1797274800000,
-        "expiry": 1797274800,
+        "freeEndAt": 1799017200000,
+        "expiry": 1799017200,
         "status": "ACTIVE",
         "date": "",
         "source": "itad",
         "offerType": "giveaway",
         "region": "CN",
-        "originalPriceDesc": "31 CNY",
+        "originalPriceDesc": "22 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "0198a7cf-3f7e-7154-8eca-4c58bb4e2dbe",
+        "title": "Fortune Seller",
+        "link": "https://itad.link/019d1afa-d56f-70f0-87cb-9a94d52cbacd/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/0198a7cf-3f7e-7154-8eca-4c58bb4e2dbe/banner600.jpg?t=1797939986",
+        "originalPrice": "22 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798128000000,
+        "expiry": 1798128000,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "22 CNY",
         "isFreeNow": true,
         "freeStartAt": null,
         "publisher": "",
@@ -151,19 +173,19 @@
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 2 - Holiday Sale 2026",
+        "title": "Mystery Game 9 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1797523200000,
-        "freeEndAt": 1797609600000,
+        "freeStartAt": 1798128000000,
+        "freeEndAt": 1798214400000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "Epic Dev Test Account",
         "creator": "Epic Dev Test Account",
-        "description": "Mystery Game 2 - Holiday Sale 2026",
+        "description": "Mystery Game 9 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/18 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/[]",
+        "date": "2026/12/25 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame9-2026",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false
@@ -172,10 +194,10 @@
   },
   "steam": [
     {
-      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "id": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
       "appId": 844890,
       "title": "《战舰世界》—入门包：石锤号",
-      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_1",
+      "link": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/?snr=1_7_7_2300_150_2",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
       "releaseDate": "2018 年 6 月 21 日",
       "platforms": [
@@ -252,12 +274,12 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
-      "appId": 3896600,
-      "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
-      "releaseDate": "2026 年 12 月 3 日",
+      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "appId": 4680240,
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87.jpg?t=1797532564",
+      "releaseDate": "2026 年 8 月 25 日",
       "platforms": [
         "Windows"
       ],
@@ -265,36 +287,36 @@
       "offerType": "giveaway",
       "source": "steam",
       "region": "CN",
-      "originalPrice": "¥15.00",
+      "originalPrice": "¥26.00",
       "finalPrice": "¥0.00",
       "reviewSummary": null,
       "developers": [
-        "Midgar Studio"
+        "Dovetail Games"
       ],
       "publishers": [
-        "Nacon"
+        "Dovetail Games - TSW"
       ],
       "genres": [
-        "角色扮演"
+        "模拟"
       ],
-      "shortDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！",
-      "detailedDescription": "是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br />\n<br />\n包含内容：<br />\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br />\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br />\n<br />\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/c642f064adfd68ef6fdd21b176738aed9329a4df/header.jpg?t=1796288552",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3896600?t=1796288552",
+      "shortDescription": "在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。",
+      "detailedDescription": "<p class=\"bb_paragraph\" ><strong>为前作《模拟火车世界®》发布的《模拟火车世界》兼容版内容—功能大体与原始版本一致，但可能不会包括所有更新的核心功能。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车及其罗特姆客车厢，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >F125 型机车和罗特姆控制车组成的推拉编组是南加州都会铁路车队的固定组成部分，其中，在列车回程时，罗特姆控制车将位于编组的前端。虽然通常而言，冬季的假日班次通常由更老旧的编组运营，但在本游戏包中，我们展现了使用现代内燃机车编组担任假日班车时，这些车辆盛装打扮，尽显节日之乐的场景。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在洛杉矶联合车站到圣贝纳迪诺站之间 57 英里长的线路上，享受节日灯光的盛宴吧。除了圣贝纳迪诺线时刻表上新增的额外班次以外，还增加了 3 个迷人的全新场景，在这些场景中，各种节日花环和圣诞树装饰让圣贝纳迪诺线的节日氛围更加浓厚！此外，你还可以在自由驾驶模式下，在你收藏的其他加利福尼亚州铁路线上驾驶假日列车。 <br><br><br><strong> 需要先购买</strong>《模拟火车世界®：圣贝纳迪诺线：洛杉矶—圣贝纳迪诺》（Train Sim World®: San Bernardino Line: Los Angeles - San Bernardino）<strong>，才能使用本内容。 </strong> </p><h2 class=\"bb_tag\" >主要特点</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >南加州都会铁路 F125 型内燃机车（带节日列车外部灯饰）</p></li><li><p class=\"bb_paragraph\" >罗特姆控制车（带节日列车外部灯饰与内部装饰）</p></li><li><p class=\"bb_paragraph\" >细节详尽的驾驶室</p></li><li><p class=\"bb_paragraph\" >与真实火车一致的性能表现、减震设计和操控系统</p></li><li><p class=\"bb_paragraph\" >时刻表模式下的额外假日列车班次</p></li><li><p class=\"bb_paragraph\" >3 个带节日装饰的全新场景</p></li><li><p class=\"bb_paragraph\" >兼容涂装编辑器、编组编辑器和场景编辑器。在创作者俱乐部分享你的作品</p></li><li><p class=\"bb_paragraph\" >由多乐堂游戏专属的 SimuGraph® 车辆动力学引擎和虚幻引擎 4 ® 技术提供支持</p></li><li><p class=\"bb_paragraph\" >文件大小：113.1 mb</p></li></ul><p class=\"bb_paragraph\" ></p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4680240?t=1797532564",
       "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t是否怀念当年在 Astryan 大陆上的冒险时光？让 Ysoris 与忠诚的 Nekaroo，换回 Edge of Eternity 中的经典造型，再度启程！<br>\n<br>\n包含内容：<br>\n• Ysoris Legacy 套装 - 一个年纪稍轻、脾气暴躁的伊索里斯，刚在垃圾压缩机里补完美容觉醒来。<br>\n• Nekaroo Legacy 套装 - Zolary 一族认为 Nekaroo 是众神的使者。或许这一只正携带着来自遥远过去的讯息。<br>\n<br>\n注：以上服装仅为装饰性内容，不提供任何游戏内属性加成。",
+      "price_steam": "¥ 39.70",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\"><strong>为前作《模拟火车世界®》发布的《模拟火车世界》兼容版内容—功能大体与原始版本一致，但可能不会包括所有更新的核心功能。</strong></p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车及其罗特姆客车厢，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">F125 型机车和罗特姆控制车组成的推拉编组是南加州都会铁路车队的固定组成部分，其中，在列车回程时，罗特姆控制车将位于编组的前端。虽然通常而言，冬季的假日班次通常由更老旧的编组运营，但在本游戏包中，我们展现了使用现代内燃机车编组担任假日班车时，这些车辆盛装打扮，尽显节日之乐的场景。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">在洛杉矶联合车站到圣贝纳迪诺站之间 57 英里长的线路上，享受节日灯光的盛宴吧。除了圣贝纳迪诺线时刻表上新增的额外班次以外，还增加了 3 个迷人的全新场景，在这些场景中，各种节日花环和圣诞树装饰让圣贝纳迪诺线的节日氛围更加浓厚！此外，你还可以在自由驾驶模式下，在你收藏的其他加利福尼亚州铁路线上驾驶假日列车。 <br><br><br><strong> 需要先购买</strong>《模拟火车世界®：圣贝纳迪诺线：洛杉矶—圣贝纳迪诺》（Train Sim World®: San Bernardino Line: Los Angeles - San Bernardino）<strong>，才能使用本内容。 </strong> </p><h2 class=\"bb_tag\">主要特点</h2><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\">南加州都会铁路 F125 型内燃机车（带节日列车外部灯饰）</p></li><li><p class=\"bb_paragraph\">罗特姆控制车（带节日列车外部灯饰与内部装饰）</p></li><li><p class=\"bb_paragraph\">细节详尽的驾驶室</p></li><li><p class=\"bb_paragraph\">与真实火车一致的性能表现、减震设计和操控系统</p></li><li><p class=\"bb_paragraph\">时刻表模式下的额外假日列车班次</p></li><li><p class=\"bb_paragraph\">3 个带节日装饰的全新场景</p></li><li><p class=\"bb_paragraph\">兼容涂装编辑器、编组编辑器和场景编辑器。在创作者俱乐部分享你的作品</p></li><li><p class=\"bb_paragraph\">由多乐堂游戏专属的 SimuGraph® 车辆动力学引擎和虚幻引擎 4 ® 技术提供支持</p></li><li><p class=\"bb_paragraph\">文件大小：113.1 mb</p></li></ul><p class=\"bb_paragraph\"></p>",
       "steamTags": [
-        "角色扮演",
-        "动作",
-        "日系角色扮演",
-        "单人",
-        "动漫",
-        "奇幻",
-        "剧情丰富",
-        "动作角色扮演",
-        "女性主角",
-        "冒险"
+        "模拟",
+        "火车",
+        "交通运输",
+        "汽车模拟",
+        "沙盒",
+        "探索",
+        "沉浸式模拟",
+        "3D",
+        "第一人称",
+        "拟真"
       ],
       "reviews": {
         "all": "无",
@@ -303,25 +325,164 @@
       "sysReq": {
         "Minimum": [
           "需要 64 位处理器和操作系统",
-          "操作系统: Windows 10 - 11",
-          "处理器: Intel Core i7-8700K or AMD Ryzen 5 1600X",
-          "内存: 12 GB RAM",
-          "显卡: NVIDIA GeForce GTX 1060, 6 GB or AMD Radeon RX 590, 8 GB or Intel Arc A580, 8 GB",
-          "DIRECTX 版本: 12",
-          "存储空间: 需要 22 GB 可用空间",
-          "附注事项: Please note that these informations aren't final and may be subject to change until the launch of the game."
+          "操作系统: 64-bit Windows 10 or Windows 11",
+          "处理器: Intel Core i5-4690 @ 3.5 GHz or AMD Ryzen 5 1500X @ 3.7 GHz",
+          "内存: 8 GB RAM",
+          "显卡: NVIDIA GeForce GTX 750 Ti or AMD Radeon RX 460 with 2 GB VRAM or more",
+          "DIRECTX 版本: 10",
+          "存储空间: 需要 35 GB 可用空间",
+          "声卡: DirectX Compatible",
+          "附注事项: Requires mouse and keyboard or Xbox Controller + DLSS/FSR is only available on supported hardware"
         ],
         "Recommended": [
           "需要 64 位处理器和操作系统",
-          "操作系统: Windows 11",
-          "处理器: Intel Core i5-12600K or AMD Ryzen 5 7600",
+          "操作系统: 64-bit Windows 10 or Windows 11",
+          "处理器: Intel Core i5-9600K @ 3.7 GHz or AMD Ryzen 5 3600 @ 3.6 GHz",
           "内存: 16 GB RAM",
-          "显卡: NVIDIA GeForce RTX 3070, 8 GB or AMD Radeon RX 6750 XT, 12 GB or Intel Arc B580, 12 GB",
-          "DIRECTX 版本: 12",
-          "存储空间: 需要 22 GB 可用空间"
+          "显卡: NVIDIA GeForce RTX 2060 6 GB or AMD Radeon RX 5700 with 8 GB VRAM or more",
+          "DIRECTX 版本: 10",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 35 GB 可用空间",
+          "声卡: DirectX Compatible",
+          "附注事项: Requires mouse and keyboard or Xbox Controller + DLSS/FSR is only available on supported hardware"
         ]
       },
       "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "appId": 5557680,
+      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
+      "releaseDate": "2026 年 12 月 21 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥27.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Gameplay Group International"
+      ],
+      "publishers": [
+        "Paramount Games"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
+      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
+      "steamTags": [
+        "动作"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 (64bit)",
+          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
+          "显卡: GTX 970 | RX 570",
+          "DIRECTX 版本: 11",
+          "存储空间: 需要 3600 MB 可用空间"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "存储空间: 需要 3600 MB 可用空间"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5",
+      "appId": 222621,
+      "title": "The Holiday Express",
+      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
+      "releaseDate": "2013 年 12 月 4 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥28.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Dovetail Games"
+      ],
+      "publishers": [
+        "Dovetail Games - Trains"
+      ],
+      "genres": [
+        "模拟"
+      ],
+      "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
+      "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "steamTags": [
+        "模拟",
+        "火车"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "操作系统 *: Windows® Vista / 7 / 8",
+          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
+          "内存: 2 GB RAM",
+          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
+          "DIRECTX 版本: 9.0c",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 6 GB 可用空间",
+          "声卡: Direct X 9.0c compatible",
+          "附注事项: Quicktime Player is required for playing the videos"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "018d937f-0850-70ce-917e-0f94ee884db4",
+      "title": "Train Simulator: The Holiday Express",
+      "link": "https://itad.link/01a28595-6400-702f-9285-a9bdd69b97e1/?app=1rl7p4",
+      "cover": "https://assets.isthereanydeal.com/018d937f-0850-70ce-917e-0f94ee884db4/banner600.jpg?t=1796594414",
+      "originalPrice": "28 CNY",
+      "price": "免费",
+      "description": "Steam 限时免费",
+      "platforms": [
+        "Windows"
+      ],
+      "freeEndAt": 1799085600000,
+      "expiry": 1799085600,
+      "status": "ACTIVE",
+      "date": "",
+      "source": "itad",
+      "offerType": "giveaway",
+      "region": "CN",
+      "image": "https://assets.isthereanydeal.com/018d937f-0850-70ce-917e-0f94ee884db4/banner600.jpg?t=1796594414",
+      "discountText": "-100%",
+      "finalPrice": "0",
+      "shortDescription": "Steam 限时免费"
     },
     {
       "id": "018d937f-65fa-7257-a16c-66ce45b38171",
@@ -433,6 +594,31 @@
   ],
   "gog": [],
   "xbox": [
+    {
+      "id": "9MWQ4NQ5WX37",
+      "title": "Doki Doki Literature Club Plus!",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9MWQ4NQ5WX37",
+      "cover": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+      "publisher": "Serenity Forge",
+      "releaseDate": "",
+      "date": "",
+      "description": "歡迎加入文學社！在這個廣受好評的心理恐怖故事之中，為暗戀對象寫詩，盡情體驗校園浪漫的恐怖之處吧。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [
+        "Other",
+        "Word"
+      ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
     {
       "id": "BNCBCS5RJWH7",
       "title": "《生化奇兵：傳承版》",
@@ -610,7 +796,7 @@
       "id": "9N40V65R2R3R",
       "title": "自由足球2",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N40V65R2R3R",
-      "cover": "https://store-images.s-microsoft.com/image/apps.63299.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.bdb77c4c-dafe-4dda-85f1-b542a578b9ce",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52579.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.3a7d2f5c-0951-47d0-aada-be6f941c0688",
       "publisher": "JOYCITY Corp.",
       "releaseDate": "",
       "date": "",
@@ -678,6 +864,28 @@
       "source": "xbox"
     },
     {
+      "id": "9NJL0P4CT2NZ",
+      "title": "《DOOM Eternal: The Ancient Gods》第二部分",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9NJL0P4CT2NZ",
+      "cover": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "publisher": "Bethesda Softworks",
+      "releaseDate": "",
+      "date": "",
+      "description": "毀滅戰士的傳奇冒險將在〈The Ancient Gods：第二部分〉迎來磅礡的最終之戰，這同時也是備受讚譽的《DOOM Eternal》的第二個劇情戰役資料片。  ",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
       "id": "9NR13RF1V2WV",
       "title": "The Outlast Trials",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9NR13RF1V2WV",
@@ -693,6 +901,28 @@
         "Action & adventure",
         "Other"
       ],
+      "features": [],
+      "platforms": [
+        "Xbox"
+      ],
+      "offerType": "subscription",
+      "region": "HK",
+      "status": "ACTIVE",
+      "source": "xbox"
+    },
+    {
+      "id": "9P66MC9GR6F0",
+      "title": "DOOM Eternal: The Ancient Gods - 第一部分",
+      "link": "https://www.xbox.com/zh-HK/games/store/-/9P66MC9GR6F0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.42017.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.a086d809-b8fc-4f0a-8bdd-34611737f283",
+      "publisher": "Bethesda Softworks",
+      "releaseDate": "",
+      "date": "",
+      "description": "〈The Ancient Gods〉第一部分是廣受好評的《DOOM Eternal》首款戰役資料片。\r\n\r\n你的戰爭尚未結束……殺死魅客天使長後，宇宙的力量失去平衡，萬物皆受到威脅。地獄軍團已經毀天滅地，威脅要將其控制勢力擴大到橫跨次元。在老盟友的協助下，一路奮戰返回厄達克，決定宇宙的命運。你必須面對你的使命。",
+      "price": "Game Pass Ultimate 会员可玩",
+      "originalPrice": "",
+      "platform": "Xbox Game Pass",
+      "genres": [],
       "features": [],
       "platforms": [
         "Xbox"
@@ -1253,83 +1483,6 @@
       "source": "xbox"
     },
     {
-      "id": "9P7S9F02293J",
-      "title": "Dodo Duckie",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9P7S9F02293J",
-      "cover": "https://store-images.s-microsoft.com/image/apps.25990.14101741972261561.9e10f950-0892-454b-9313-97bca79aa676.8670253d-aac4-4976-8dbb-f4dddb211c62",
-      "publisher": "BornMonkie",
-      "releaseDate": "",
-      "date": "",
-      "description": "You’re a DUCK! with one special cap that gives you the power to switch between 2D and 3D. Use it to explore, switch perspectives, solve puzzles and save your chicken friends.",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure",
-        "Platformer",
-        "Family & kids",
-        "Puzzle & trivia"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9PKZRN4RJRC9",
-      "title": "Chained Beasts",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9PKZRN4RJRC9",
-      "cover": "https://store-images.s-microsoft.com/image/apps.60883.14257629622536824.7ae5f381-bcdf-4fa8-b97f-cc953530aeb5.cd3cfc9c-7767-44a0-a2a5-4d89e5f1b4bc",
-      "publisher": "FEATHERWEIGHT GAMES PTY LIMITED",
-      "releaseDate": "",
-      "date": "",
-      "description": "《Chained Beasts》是一款支援1至4名玩家合作的角鬥Roguelike遊戲。與你的夥伴以鎖鏈相連，在混亂的戰場上並肩奮戰。善用鎖鏈與競技場環境，以各種創意方式擊倒敵人，贏得嗜血觀眾的喝采。承受身心的創傷，挑戰強大的首領，努力活過每一個血與汗交織的戰鬥之日。",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure",
-        "Fighting"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9NQVHHW88XW9",
-      "title": "Bluey's Happy Snaps",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9NQVHHW88XW9",
-      "cover": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
-      "publisher": "Gameloft",
-      "releaseDate": "",
-      "date": "",
-      "description": "Explore Bluey's world like never before! ",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure",
-        "Family & kids"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
       "id": "9N9K5QP9G3GL",
       "title": "VOID/BREAKER",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N9K5QP9G3GL",
@@ -1382,6 +1535,50 @@
   ],
   "gamerpower": [
     {
+      "id": 3907,
+      "title": "Fortune Seller (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-24 23:59:00",
+      "worth": "$6.99",
+      "description": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
+      "instructions": "1. Open the Fortune Seller page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 24, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg"
+    },
+    {
+      "id": 3889,
+      "title": "The Dark Meadow (Mobile) Giveaway",
+      "link": "https://www.gamerpower.com/the-dark-meadow-mobile-giveaway",
+      "platforms": "Epic Games Store, Android, iOS",
+      "endDate": "2026-12-24 23:59:00",
+      "worth": "$5.99",
+      "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
+      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg"
+    },
+    {
+      "id": 3887,
+      "title": "Courier of the Dead (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2027-01-03 23:59:00",
+      "worth": "$6.99",
+      "description": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+      "instructions": "1. Open the Courier of the Dead page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 3, 2027!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg"
+    },
+    {
+      "id": 3886,
+      "title": "Bunnyhop (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-31 23:59:00",
+      "worth": "$4.99",
+      "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
+      "instructions": "1. Click the button to visit the giveaway page.\n2. Login into your Epic Games Store account.\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg"
+    },
+    {
       "id": 1482,
       "title": "Will Glow the Wisp (itchio) Giveaway",
       "link": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
@@ -1391,39 +1588,6 @@
       "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
       "instructions": "1. Click the button \"Download or Claim\" before the offer expires.\r\n2. Login into your itch.io account to access the game.",
       "cover": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg"
-    },
-    {
-      "id": 3880,
-      "title": "Horn (Mobile) Giveaway",
-      "link": "https://www.gamerpower.com/horn-mobile-giveaway",
-      "platforms": "Android, iOS",
-      "endDate": "2026-12-17 23:59:00",
-      "worth": "",
-      "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "instructions": "1. Click the button using your phone to visit the Epic Games Store mobile page.\r\n2. Install the Epic Games Store App on your Android or iOS device.\r\n3. Open the App, scroll down to the \"Free Games\" section and click on the giveaway banner.\r\n4. Install the game and have fun!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg"
-    },
-    {
-      "id": 3879,
-      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-17 23:59:00",
-      "worth": "$39.99",
-      "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
-    },
-    {
-      "id": 3878,
-      "title": "TTPK (Stove) Giveaway",
-      "link": "https://www.gamerpower.com/ttpk-stove-giveaway",
-      "platforms": "PC",
-      "endDate": "2026-12-22 23:59:00",
-      "worth": "$2.99",
-      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your STOVE Store account.\r\n3. Click the button \"Cart\" to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg"
     },
     {
       "id": 3877,
@@ -1446,28 +1610,6 @@
       "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
       "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
       "cover": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg"
-    },
-    {
-      "id": 3874,
-      "title": "Zi (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/zi-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-14 23:59:00",
-      "worth": "$8.99",
-      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
-    },
-    {
-      "id": 3873,
-      "title": "Julai (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/julai-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-14 23:59:00",
-      "worth": "$8.99",
-      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
     },
     {
       "id": 3861,
@@ -1614,181 +1756,180 @@
       "region": "CN"
     },
     {
-      "title": "Late-Night Visual Novels: Lo-Fi & Heart Beats",
+      "title": "Tidy Up Clean Up for Camp Kesem Bundle",
       "store": "Humble Bundle",
-      "expiry": 1798865993,
-      "gameCount": 9,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Flate-night-visual-novels-lo-fi-and-heart-beats",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a436ec290cca351a670a198ba49ddc4f63695117.jpg"
-    },
-    {
-      "title": "Full Throttle Racing Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798866000,
-      "gameCount": 11,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ffullthrottleracingbundle-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/75dc482936692687be20c6afec7b7af4020a6bff.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Humble 15: Indie Icons Showcase Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797267599,
-      "gameCount": 6,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhumble-15th-anniversary-indie-icons-showcase-holiday-encore",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/dbf0d8304e4b239e74c0a6ca9778205e21863b12.png"
-    },
-    {
-      "title": "The Upload VR Showcase Bundle (Winter 2026)",
-      "store": "Humble Bundle",
-      "expiry": 1798520441,
-      "gameCount": 11,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fupload-vr-winter-2026",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/f5a1d62cdc44c2538960a339108930be4fb9b7e6.jpg"
-    },
-    {
-      "title": "Women-Led Games Grant Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798693227,
-      "gameCount": 16,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fwomen-led-games-grant-program-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/d810a5f58aee815f8b3dada48eb2601756aa356f.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Even Steamier Sakura Special Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797440400,
-      "gameCount": 29,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Feven-steamier-sakura-special-holiday-encore",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a13bfbb8744c4985635af457d511bcbad2417c0d.png"
-    },
-    {
-      "title": "Build Your Own Indie Legends Bundle",
-      "store": "Fanatical",
-      "expiry": 1800194404,
-      "gameCount": 17,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-indie-legends-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
-    },
-    {
-      "title": "Indie Metroidvania Mayhem Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798606855,
+      "expiry": 1799902830,
       "gameCount": 7,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Findie-metroidvania-mayhem",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Ftidy-up-clean-up-for-camp-kesem",
       "isPending": false,
       "isMature": false,
       "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/86164e26af9a629bff17c0150d7a7c09877d98c6.jpg"
+      "cover": "https://hb-prd.imgix.net/product-media/acf28e1f9b176d06a886b75e16e6a22d78494fc4.jpg"
     },
     {
-      "title": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle",
+      "title": "Pixel Traditions Bundle 6",
+      "store": "IndieGala",
+      "expiry": 1800608439,
+      "gameCount": 8,
+      "offerType": "bundle",
+      "url": "https://www.indiegala.com/bundle/pixel-traditions6-bundle?ref=itad",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "indiegala",
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/pixel-traditions6-bundle-fb.jpg?v=20261222"
+    },
+    {
+      "title": "Party Games for the Holidays",
       "store": "Humble Bundle",
-      "expiry": 1797353998,
-      "gameCount": 11,
+      "expiry": 1799816340,
+      "gameCount": 8,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fcrpg-pack-isometric-immersion-holiday-encore",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fparty-games-for-the-holidays",
       "isPending": false,
       "isMature": false,
       "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/78614a7f204d50069584a95f204c13433f51133e.png"
+      "cover": "https://hb-prd.imgix.net/product-media/da5c17c8bbe6dc86473c5914fd2fdb21e30d3b5a.jpg"
     },
     {
-      "title": "Curious Worlds Bundle",
-      "store": "PlanetPlay",
-      "expiry": null,
-      "gameCount": 6,
-      "offerType": "bundle",
-      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/?sponsor=itad",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "other"
-    },
-    {
-      "title": "Outright Games x GameMill BIG Family Fun Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798520437,
-      "gameCount": 11,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Foutright-games-x-gamemill-big-family-fun-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/776088e47315ae59ebf82c364e3ea7bfcd9c5a1b.jpg"
-    },
-    {
-      "title": "Holiday Encore 2026: Sekai Project 2026 Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1797267646,
-      "gameCount": 20,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fsekai-project-2026-holiday-encore-2026",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/d93cb47a1c70744167f6b2f988507619bf6e55bf.png"
-    },
-    {
-      "title": "Build your own Collect and Organize Bundle",
+      "title": "Build Your Own Special Editions Bundle (Winter Edition)",
       "store": "Fanatical",
-      "expiry": 1799683846,
-      "gameCount": 12,
+      "expiry": 1801321200,
+      "gameCount": 21,
       "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-collect-and-organize-bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-special-editions-bundle",
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
     },
     {
-      "title": "Wholesome Snack 2026: Showcase Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1798261215,
+      "title": "Tons of Guns Bundle",
+      "store": "GreenManGaming",
+      "expiry": 1799776800,
       "gameCount": 8,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fwholesome-snack-2026-showcase-bundle",
+      "url": "https://greenmangaming.sjv.io/c/2545989/1281797/15105?u=https%3A%2F%2Fbundles.greenmangaming.com%2Fbundles%2Ftons-of-guns-bundle%2F",
       "isPending": false,
       "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/f737d89c252738bbd3b4d3454451a9a43aca2db1.jpg"
+      "storeFamily": "other",
+      "cover": "https://media.greenmangamingbundles.com/media/images/HomepageBanner_ToG.original.jpg"
     },
     {
-      "title": "Award Nomination Bundle 2026",
-      "store": "Humble Bundle",
-      "expiry": 1798261250,
-      "gameCount": 8,
+      "title": "Build Your Own VR Unleashed Bundle",
+      "store": "Fanatical",
+      "expiry": 1800802800,
+      "gameCount": 18,
       "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Faward-nomination-bundle-2026",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-vr-unleashed-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
+      "title": "Shoot for Team Rubicon Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799470836,
+      "gameCount": 11,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fshoot-for-team-rubicon",
       "isPending": false,
       "isMature": false,
       "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/6c57bf6da98cde8c4c98d1b05e08b97e883660a5.jpg"
+      "cover": "https://hb-prd.imgix.net/product-media/69cef5a2ed599e9126f704200085a05ab5ff091b.jpg"
+    },
+    {
+      "title": "Handheld Verified Collection Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799470826,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fhandheld-verified-collection",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/7003ca16b82b8147b0b8dd0e11d0da2a31c7ffe9.jpg"
+    },
+    {
+      "title": "Build Your Own Zenith Bundle (Winter Edition)",
+      "store": "Fanatical",
+      "expiry": 1800543600,
+      "gameCount": 23,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-zenith-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
+      "title": "Beatdown Brigade Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799384432,
+      "gameCount": 13,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbeatdown-brigade-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/f4318ec7701f2f584f365372043d91973bd3cc40.jpg"
+    },
+    {
+      "title": "Dig, Drive, and Discover: Indie Adventures Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799384417,
+      "gameCount": 8,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdigdrivediscover-indieadventures-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/68735b50a579df2bf72c0fd16c8a2ad9593c3233.jpg"
+    },
+    {
+      "title": "Build Your Own Fanatical Favorites (Winter Special 2026)",
+      "store": "Fanatical",
+      "expiry": 1801321200,
+      "gameCount": 27,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Ffanatical-favorites-build-your-own-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
+      "title": "Chocotopus' Platform Peril Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799298005,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fchoctopus-platform-peril",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/61d41a1fce206e9055a1a64883fc5d0132c39b28.jpg"
+    },
+    {
+      "title": "Automated Triumph: Auto Battlers Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1799298049,
+      "gameCount": 7,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fautomated-triumph-auto-battlers-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/a392e4d8d37aedd6f0a559145efe07fc40e0296d.jpg"
+    },
+    {
+      "title": "Noble Desires Bundle",
+      "store": "IndieGala",
+      "expiry": 1798635611,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle?ref=itad",
+      "isPending": false,
+      "isMature": true,
+      "storeFamily": "indiegala",
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/noble-desires-bundle-fb.jpg?v=20261222"
     }
   ]
 }
