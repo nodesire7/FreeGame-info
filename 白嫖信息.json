@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T04:08:22.706315+08:00",
+  "fetchedAt": "2026-12-26T07:10:05.176629+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00"
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-      "asOf": "2026-12-26T04:08:22.706315+08:00",
+      "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+      "asOf": "2026-12-26T07:10:05.176629+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-          "asOf": "2026-12-26T04:08:22.706315+08:00"
+          "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+          "asOf": "2026-12-26T07:10:05.176629+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-26T04:08:22.706315+08:00",
-          "asOf": "2026-12-26T04:08:22.706315+08:00"
+          "checkedAt": "2026-12-26T07:10:05.176629+08:00",
+          "asOf": "2026-12-26T07:10:05.176629+08:00"
         }
       }
     }
@@ -143,6 +143,28 @@
         "offerType": "giveaway",
         "region": "CN",
         "originalPriceDesc": "22 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "019669de-c648-73b0-81f4-4d956a77bcd6",
+        "title": "The Seven Enchantments",
+        "link": "https://itad.link/019681fc-0b1e-704b-93d7-c83a8081057d/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/019669de-c648-73b0-81f4-4d956a77bcd6/banner600.jpg?t=1787598666",
+        "originalPrice": "31 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798574520000,
+        "expiry": 1798574520,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "31 CNY",
         "isFreeNow": true,
         "freeStartAt": null,
         "publisher": "",
@@ -250,10 +272,66 @@
       "languages": "简体中文 不支持"
     },
     {
-      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_3",
+      "appId": 5557680,
+      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
+      "releaseDate": "2026 年 12 月 21 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥27.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Gameplay Group International"
+      ],
+      "publishers": [
+        "Paramount Games"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
+      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
+      "steamTags": [
+        "动作"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 (64bit)",
+          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
+          "显卡: GTX 970 | RX 570",
+          "DIRECTX 版本: 11",
+          "存储空间: 需要 3600 MB 可用空间"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "存储空间: 需要 3600 MB 可用空间"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4",
       "appId": 4680240,
       "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
-      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87.jpg?t=1797532564",
       "releaseDate": "2026 年 8 月 25 日",
       "platforms": [
@@ -324,62 +402,6 @@
         ]
       },
       "languages": "简体中文 ✔ ✔"
-    },
-    {
-      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
-      "appId": 5557680,
-      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
-      "releaseDate": "2026 年 12 月 21 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥27.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": null,
-      "developers": [
-        "Gameplay Group International"
-      ],
-      "publishers": [
-        "Paramount Games"
-      ],
-      "genres": [
-        "动作"
-      ],
-      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
-      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
-      "steamTags": [
-        "动作"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统 *: Windows 7 (64bit)",
-          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
-          "显卡: GTX 970 | RX 570",
-          "DIRECTX 版本: 11",
-          "存储空间: 需要 3600 MB 可用空间"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "存储空间: 需要 3600 MB 可用空间"
-        ]
-      },
-      "languages": "简体中文 不支持"
     },
     {
       "id": "018d937f-0850-70ce-917e-0f94ee884db4",
@@ -1423,6 +1445,17 @@
   ],
   "gamerpower": [
     {
+      "id": 3915,
+      "title": "The Seven Enchantments (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-29 23:59:00",
+      "worth": "$9.99",
+      "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
+      "instructions": "1. Open the special Epic Games Store checkout link.\r\n2. Sign in to your Epic account.\r\n3. Then place the free order to add the game to your library.\r\n4. Make sure to claim it before December 29, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg"
+    },
+    {
       "id": 3183,
       "title": "DEATHLOOP (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
@@ -1809,6 +1842,18 @@
       "region": "CN"
     },
     {
+      "title": "Winter Indie Horrors Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1800075613,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fwinter-indie-horrors",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/77112f7a6bfc0bfcd9eba456cba62aeb766ee246.jpg"
+    },
+    {
       "title": "Tidy Up Clean Up for Camp Kesem Bundle",
       "store": "Humble Bundle",
       "expiry": 1799902830,
@@ -1971,18 +2016,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/a392e4d8d37aedd6f0a559145efe07fc40e0296d.jpg"
-    },
-    {
-      "title": "Noble Desires Bundle",
-      "store": "IndieGala",
-      "expiry": 1798635611,
-      "gameCount": 6,
-      "offerType": "bundle",
-      "url": "https://www.indiegala.com/bundle/noble-desires-bundle?ref=itad",
-      "isPending": false,
-      "isMature": true,
-      "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/noble-desires-bundle-fb.jpg?v=20261222"
     }
   ]
 }
