@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T01:19:24.750298+08:00",
+  "fetchedAt": "2026-12-27T04:21:56.356640+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00"
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-      "asOf": "2026-12-27T01:19:24.750298+08:00",
+      "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+      "asOf": "2026-12-27T04:21:56.356640+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-          "asOf": "2026-12-27T01:19:24.750298+08:00"
+          "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+          "asOf": "2026-12-27T04:21:56.356640+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-27T01:19:24.750298+08:00",
-          "asOf": "2026-12-27T01:19:24.750298+08:00"
+          "checkedAt": "2026-12-27T04:21:56.356640+08:00",
+          "asOf": "2026-12-27T04:21:56.356640+08:00"
         }
       }
     }
@@ -265,53 +265,13 @@
       ],
       "shortDescription": "在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。",
       "detailedDescription": "<p class=\"bb_paragraph\" ><strong>为前作《模拟火车世界®》发布的《模拟火车世界》兼容版内容—功能大体与原始版本一致，但可能不会包括所有更新的核心功能。</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车及其罗特姆客车厢，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >F125 型机车和罗特姆控制车组成的推拉编组是南加州都会铁路车队的固定组成部分，其中，在列车回程时，罗特姆控制车将位于编组的前端。虽然通常而言，冬季的假日班次通常由更老旧的编组运营，但在本游戏包中，我们展现了使用现代内燃机车编组担任假日班车时，这些车辆盛装打扮，尽显节日之乐的场景。</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >在洛杉矶联合车站到圣贝纳迪诺站之间 57 英里长的线路上，享受节日灯光的盛宴吧。除了圣贝纳迪诺线时刻表上新增的额外班次以外，还增加了 3 个迷人的全新场景，在这些场景中，各种节日花环和圣诞树装饰让圣贝纳迪诺线的节日氛围更加浓厚！此外，你还可以在自由驾驶模式下，在你收藏的其他加利福尼亚州铁路线上驾驶假日列车。 <br><br><br><strong> 需要先购买</strong>《模拟火车世界®：圣贝纳迪诺线：洛杉矶—圣贝纳迪诺》（Train Sim World®: San Bernardino Line: Los Angeles - San Bernardino）<strong>，才能使用本内容。 </strong> </p><h2 class=\"bb_tag\" >主要特点</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >南加州都会铁路 F125 型内燃机车（带节日列车外部灯饰）</p></li><li><p class=\"bb_paragraph\" >罗特姆控制车（带节日列车外部灯饰与内部装饰）</p></li><li><p class=\"bb_paragraph\" >细节详尽的驾驶室</p></li><li><p class=\"bb_paragraph\" >与真实火车一致的性能表现、减震设计和操控系统</p></li><li><p class=\"bb_paragraph\" >时刻表模式下的额外假日列车班次</p></li><li><p class=\"bb_paragraph\" >3 个带节日装饰的全新场景</p></li><li><p class=\"bb_paragraph\" >兼容涂装编辑器、编组编辑器和场景编辑器。在创作者俱乐部分享你的作品</p></li><li><p class=\"bb_paragraph\" >由多乐堂游戏专属的 SimuGraph® 车辆动力学引擎和虚幻引擎 4 ® 技术提供支持</p></li><li><p class=\"bb_paragraph\" >文件大小：113.1 mb</p></li></ul><p class=\"bb_paragraph\" ></p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
       "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4680240?t=1797532564",
       "isFree": true,
-      "price_steam": "¥ 39.70",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\"><strong>为前作《模拟火车世界®》发布的《模拟火车世界》兼容版内容—功能大体与原始版本一致，但可能不会包括所有更新的核心功能。</strong></p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">在《模拟火车世界®》中，沿着圣贝纳迪诺线驾驶额外班次，完成额外场景，在节日期间点亮洛杉矶，让乘客们尽享欢乐。登上南加州都会铁路的 F125 型机车及其罗特姆客车厢，给列车挂满节日氛围十足的彩灯，将节日的氛围带到加州。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">F125 型机车和罗特姆控制车组成的推拉编组是南加州都会铁路车队的固定组成部分，其中，在列车回程时，罗特姆控制车将位于编组的前端。虽然通常而言，冬季的假日班次通常由更老旧的编组运营，但在本游戏包中，我们展现了使用现代内燃机车编组担任假日班车时，这些车辆盛装打扮，尽显节日之乐的场景。</p><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\">在洛杉矶联合车站到圣贝纳迪诺站之间 57 英里长的线路上，享受节日灯光的盛宴吧。除了圣贝纳迪诺线时刻表上新增的额外班次以外，还增加了 3 个迷人的全新场景，在这些场景中，各种节日花环和圣诞树装饰让圣贝纳迪诺线的节日氛围更加浓厚！此外，你还可以在自由驾驶模式下，在你收藏的其他加利福尼亚州铁路线上驾驶假日列车。 <br><br><br><strong> 需要先购买</strong>《模拟火车世界®：圣贝纳迪诺线：洛杉矶—圣贝纳迪诺》（Train Sim World®: San Bernardino Line: Los Angeles - San Bernardino）<strong>，才能使用本内容。 </strong> </p><h2 class=\"bb_tag\">主要特点</h2><p class=\"bb_paragraph\"></p><p class=\"bb_paragraph\"></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\">南加州都会铁路 F125 型内燃机车（带节日列车外部灯饰）</p></li><li><p class=\"bb_paragraph\">罗特姆控制车（带节日列车外部灯饰与内部装饰）</p></li><li><p class=\"bb_paragraph\">细节详尽的驾驶室</p></li><li><p class=\"bb_paragraph\">与真实火车一致的性能表现、减震设计和操控系统</p></li><li><p class=\"bb_paragraph\">时刻表模式下的额外假日列车班次</p></li><li><p class=\"bb_paragraph\">3 个带节日装饰的全新场景</p></li><li><p class=\"bb_paragraph\">兼容涂装编辑器、编组编辑器和场景编辑器。在创作者俱乐部分享你的作品</p></li><li><p class=\"bb_paragraph\">由多乐堂游戏专属的 SimuGraph® 车辆动力学引擎和虚幻引擎 4 ® 技术提供支持</p></li><li><p class=\"bb_paragraph\">文件大小：113.1 mb</p></li></ul><p class=\"bb_paragraph\"></p>",
-      "steamTags": [
-        "模拟",
-        "火车",
-        "交通运输",
-        "汽车模拟",
-        "沙盒",
-        "探索",
-        "沉浸式模拟",
-        "3D",
-        "第一人称",
-        "拟真"
-      ],
       "reviews": {
         "all": "无",
         "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: 64-bit Windows 10 or Windows 11",
-          "处理器: Intel Core i5-4690 @ 3.5 GHz or AMD Ryzen 5 1500X @ 3.7 GHz",
-          "内存: 8 GB RAM",
-          "显卡: NVIDIA GeForce GTX 750 Ti or AMD Radeon RX 460 with 2 GB VRAM or more",
-          "DIRECTX 版本: 10",
-          "存储空间: 需要 35 GB 可用空间",
-          "声卡: DirectX Compatible",
-          "附注事项: Requires mouse and keyboard or Xbox Controller + DLSS/FSR is only available on supported hardware"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "操作系统: 64-bit Windows 10 or Windows 11",
-          "处理器: Intel Core i5-9600K @ 3.7 GHz or AMD Ryzen 5 3600 @ 3.6 GHz",
-          "内存: 16 GB RAM",
-          "显卡: NVIDIA GeForce RTX 2060 6 GB or AMD Radeon RX 5700 with 8 GB VRAM or more",
-          "DIRECTX 版本: 10",
-          "网络: 宽带互联网连接",
-          "存储空间: 需要 35 GB 可用空间",
-          "声卡: DirectX Compatible",
-          "附注事项: Requires mouse and keyboard or Xbox Controller + DLSS/FSR is only available on supported hardware"
-        ]
-      },
-      "languages": "简体中文 ✔ ✔"
+      }
     },
     {
       "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
