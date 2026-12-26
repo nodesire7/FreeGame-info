@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T13:13:40.364374+08:00",
+  "fetchedAt": "2026-12-26T16:15:28.700912+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00"
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-      "asOf": "2026-12-26T13:13:40.364374+08:00",
+      "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+      "asOf": "2026-12-26T16:15:28.700912+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-          "asOf": "2026-12-26T13:13:40.364374+08:00"
+          "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+          "asOf": "2026-12-26T16:15:28.700912+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-26T13:13:40.364374+08:00",
-          "asOf": "2026-12-26T13:13:40.364374+08:00"
+          "checkedAt": "2026-12-26T16:15:28.700912+08:00",
+          "asOf": "2026-12-26T16:15:28.700912+08:00"
         }
       }
     }
@@ -314,66 +314,10 @@
       "languages": "简体中文 ✔ ✔"
     },
     {
-      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_3",
-      "appId": 5557680,
-      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_3",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
-      "releaseDate": "2026 年 12 月 21 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥27.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": null,
-      "developers": [
-        "Gameplay Group International"
-      ],
-      "publishers": [
-        "Paramount Games"
-      ],
-      "genres": [
-        "动作"
-      ],
-      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
-      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
-      "steamTags": [
-        "动作"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "需要 64 位处理器和操作系统",
-          "操作系统 *: Windows 7 (64bit)",
-          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
-          "显卡: GTX 970 | RX 570",
-          "DIRECTX 版本: 11",
-          "存储空间: 需要 3600 MB 可用空间"
-        ],
-        "Recommended": [
-          "需要 64 位处理器和操作系统",
-          "存储空间: 需要 3600 MB 可用空间"
-        ]
-      },
-      "languages": "简体中文 不支持"
-    },
-    {
-      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4",
+      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
       "appId": 222621,
       "title": "The Holiday Express",
-      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4",
+      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
       "releaseDate": "2013 年 12 月 4 日",
       "platforms": [
@@ -421,6 +365,62 @@
           "存储空间: 需要 6 GB 可用空间",
           "声卡: Direct X 9.0c compatible",
           "附注事项: Quicktime Player is required for playing the videos"
+        ]
+      },
+      "languages": "简体中文 不支持"
+    },
+    {
+      "id": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "appId": 5557680,
+      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+      "link": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/422674d4485556a3efa6c8f704bfeb4f2a72ae43/capsule_231x87.jpg?t=1797908661",
+      "releaseDate": "2026 年 12 月 21 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥27.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Gameplay Group International"
+      ],
+      "publishers": [
+        "Paramount Games"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "shortDescription": "A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.",
+      "detailedDescription": "<p class=\"bb_paragraph\" >A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\" >Includes:</p><p class=\"bb_paragraph\" >Tagah as a playable character</p><p class=\"bb_paragraph\" >Color variants for Tagah</p><p class=\"bb_paragraph\" >A unique HUD</p>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5557680?t=1797908661",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\t<p class=\"bb_paragraph\">A disciple of Avatar Sonam, Tagah evokes a bygone era with his airbending. Using powerful, long-forgotten techniques, Tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style.  </p><p class=\"bb_paragraph\">Includes:</p><p class=\"bb_paragraph\">Tagah as a playable character</p><p class=\"bb_paragraph\">Color variants for Tagah</p><p class=\"bb_paragraph\">A unique HUD</p>",
+      "steamTags": [
+        "动作"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "需要 64 位处理器和操作系统",
+          "操作系统 *: Windows 7 (64bit)",
+          "处理器: Intel Core i5-7500 | AMD Ryzen 2600",
+          "显卡: GTX 970 | RX 570",
+          "DIRECTX 版本: 11",
+          "存储空间: 需要 3600 MB 可用空间"
+        ],
+        "Recommended": [
+          "需要 64 位处理器和操作系统",
+          "存储空间: 需要 3600 MB 可用空间"
         ]
       },
       "languages": "简体中文 不支持"
