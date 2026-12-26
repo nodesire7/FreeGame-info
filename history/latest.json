@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T10:11:54.139082+08:00",
+  "fetchedAt": "2026-12-26T13:13:40.364374+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00"
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-      "asOf": "2026-12-26T10:11:54.139082+08:00",
+      "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+      "asOf": "2026-12-26T13:13:40.364374+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-          "asOf": "2026-12-26T10:11:54.139082+08:00"
+          "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+          "asOf": "2026-12-26T13:13:40.364374+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-26T10:11:54.139082+08:00",
-          "asOf": "2026-12-26T10:11:54.139082+08:00"
+          "checkedAt": "2026-12-26T13:13:40.364374+08:00",
+          "asOf": "2026-12-26T13:13:40.364374+08:00"
         }
       }
     }
@@ -143,6 +143,28 @@
         "offerType": "giveaway",
         "region": "CN",
         "originalPriceDesc": "22 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
+        "id": "018d937f-7af1-705f-8372-8fa63b4d57a8",
+        "title": "Together After Dark",
+        "link": "https://itad.link/0196faff-71bc-713e-a038-4d8c2e31cd09/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-7af1-705f-8372-8fa63b4d57a8/banner600.jpg?t=1787938215",
+        "originalPrice": "9 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798858980000,
+        "expiry": 1798858980,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "9 CNY",
         "isFreeNow": true,
         "freeStartAt": null,
         "publisher": "",
@@ -1419,6 +1441,17 @@
     }
   ],
   "gamerpower": [
+    {
+      "id": 3555,
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2027-01-02 23:59:00",
+      "worth": "$2.99",
+      "description": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Log in to your Epic Games Store account.\r\n3. Click the button to add the game to your library",
+      "cover": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
+    },
     {
       "id": 3915,
       "title": "The Seven Enchantments (Epic Games) Giveaway",
