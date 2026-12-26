@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T22:17:51.005432+08:00",
+  "fetchedAt": "2026-12-27T01:19:24.750298+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,54 +12,76 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00"
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-      "asOf": "2026-12-26T22:17:51.005432+08:00",
+      "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+      "asOf": "2026-12-27T01:19:24.750298+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-          "asOf": "2026-12-26T22:17:51.005432+08:00"
+          "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+          "asOf": "2026-12-27T01:19:24.750298+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-26T22:17:51.005432+08:00",
-          "asOf": "2026-12-26T22:17:51.005432+08:00"
+          "checkedAt": "2026-12-27T01:19:24.750298+08:00",
+          "asOf": "2026-12-27T01:19:24.750298+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
+      {
+        "id": "018d937f-51ca-733c-ac40-c8eac22f5e90",
+        "title": "UNBEATABLE",
+        "link": "https://itad.link/01a2b315-a46c-72b4-b031-c703ceb91a02/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-51ca-733c-ac40-c8eac22f5e90/banner600.jpg?t=1795801821",
+        "originalPrice": "98 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798387200000,
+        "expiry": 1798387200,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "98 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "PInlody Midnight Gold",
@@ -191,45 +213,23 @@
         "freeStartAt": null,
         "publisher": "",
         "creator": ""
-      },
-      {
-        "id": "018d937f-49a8-73fa-9b51-350d881e3fe8",
-        "title": "DEATHLOOP",
-        "link": "https://itad.link/018d959d-faa6-7260-9940-36c1749cecd6/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937f-49a8-73fa-9b51-350d881e3fe8/banner600.jpg?t=1786691419",
-        "originalPrice": "249 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798300800000,
-        "expiry": 1798300800,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "249 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
       }
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 11 - Holiday Sale 2026",
+        "title": "Mystery Game 12 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1798300800000,
-        "freeEndAt": 1798387200000,
+        "freeStartAt": 1798387200000,
+        "freeEndAt": 1798473600000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "Epic Dev Test Account",
         "creator": "Epic Dev Test Account",
-        "description": "Mystery Game 11 - Holiday Sale 2026",
+        "description": "Mystery Game 12 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/27 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame11-2026",
+        "date": "2026/12/28 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame12-2026",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false
@@ -1390,31 +1390,6 @@
       "source": "xbox"
     },
     {
-      "id": "9PNRLJNDPP4G",
-      "title": "The Séance of Blake Manor",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9PNRLJNDPP4G",
-      "cover": "https://store-images.s-microsoft.com/image/apps.16621.14338899831126037.225accb3-8e9c-4c00-a01b-619f2e44276d.56c0b677-c7a4-41bb-ba89-862d2a38f74d",
-      "publisher": "Raw Fury",
-      "releaseDate": "",
-      "date": "",
-      "description": "《布雷克莊園的降靈會》是一款超自然偵探推理遊戲，背景設定在1897年的愛爾蘭。你將深入一間隱身鄉間、暗藏祕密與靈異現象的旅館，調查伊芙琳·狄安的失蹤事件。",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure",
-        "Puzzle & trivia"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
       "id": "9N9K5QP9G3GL",
       "title": "VOID/BREAKER",
       "link": "https://www.xbox.com/zh-HK/games/store/-/9N9K5QP9G3GL",
@@ -1442,6 +1417,17 @@
   ],
   "gamerpower": [
     {
+      "id": 3917,
+      "title": "UNBEATABLE (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "endDate": "2026-12-27 23:59:00",
+      "worth": "$27.99",
+      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
+      "instructions": "1. Open the UNBEATABLE page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 27, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg"
+    },
+    {
       "id": 3555,
       "title": "Together After Dark (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
@@ -1464,17 +1450,6 @@
       "cover": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg"
     },
     {
-      "id": 3183,
-      "title": "DEATHLOOP (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-26 23:59:00",
-      "worth": "$59.99",
-      "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Login into your Epic Games Store account.\r\n3. Click the button to add the game to your library",
-      "cover": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg"
-    },
-    {
       "id": 3913,
       "title": "Hotdog Killer (Itch.io) Giveaway",
       "link": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
@@ -1495,17 +1470,6 @@
       "description": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
       "instructions": "1. Open the Labyrinthine Dreams page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 5, 2027!",
       "cover": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg"
-    },
-    {
-      "id": 3432,
-      "title": "Saga of the Moon Priestess (Itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2026-12-25 23:59:00",
-      "worth": "$5.99",
-      "description": "Download Saga of the Moon Priestess for free via Itch.io! Saga of the Moon Priestess is a 2d retro top-down adventure game inspired by 16-bit classics.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg"
     },
     {
       "id": 3912,
