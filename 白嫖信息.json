@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T22:32:03.005996+08:00",
+  "fetchedAt": "2026-12-28T01:33:39.633381+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,76 +12,54 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00"
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-      "asOf": "2026-12-27T22:32:03.005996+08:00",
+      "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+      "asOf": "2026-12-28T01:33:39.633381+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-          "asOf": "2026-12-27T22:32:03.005996+08:00"
+          "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+          "asOf": "2026-12-28T01:33:39.633381+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-27T22:32:03.005996+08:00",
-          "asOf": "2026-12-27T22:32:03.005996+08:00"
+          "checkedAt": "2026-12-28T01:33:39.633381+08:00",
+          "asOf": "2026-12-28T01:33:39.633381+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
-      {
-        "id": "018d937f-51ca-733c-ac40-c8eac22f5e90",
-        "title": "UNBEATABLE",
-        "link": "https://itad.link/01a2b315-a46c-72b4-b031-c703ceb91a02/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937f-51ca-733c-ac40-c8eac22f5e90/banner600.jpg?t=1795801821",
-        "originalPrice": "98 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798387200000,
-        "expiry": 1798387200,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "98 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
-      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "PInlody Midnight Gold",
@@ -171,6 +149,28 @@
         "creator": ""
       },
       {
+        "id": "0195d82e-84c2-7334-9b03-f3e96b1c99b5",
+        "title": "Monument Valley 3",
+        "link": "https://itad.link/019e26b3-b2e5-72b5-8c6e-769631f34129/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/0195d82e-84c2-7334-9b03-f3e96b1c99b5/banner600.jpg?t=1787517006",
+        "originalPrice": "47 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798473600000,
+        "expiry": 1798473600,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "47 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
+      {
         "id": "018d937f-7af1-705f-8372-8fa63b4d57a8",
         "title": "Together After Dark",
         "link": "https://itad.link/0196faff-71bc-713e-a038-4d8c2e31cd09/?app=1rl7p4",
@@ -217,19 +217,19 @@
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 12 - Holiday Sale 2026",
+        "title": "Mystery Game 13 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1798387200000,
-        "freeEndAt": 1798473600000,
+        "freeStartAt": 1798473600000,
+        "freeEndAt": 1798560000000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "Epic Dev Test Account",
         "creator": "Epic Dev Test Account",
-        "description": "Mystery Game 12 - Holiday Sale 2026",
+        "description": "Mystery Game 13 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/28 00:00:00",
-        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame12-2026",
+        "date": "2026/12/29 00:00:00",
+        "link": "https://store.epicgames.com/zh-CN/p/holidaysale-mysterygame13-2026",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false
@@ -1417,15 +1417,15 @@
   ],
   "gamerpower": [
     {
-      "id": 3917,
-      "title": "UNBEATABLE (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
+      "id": 3918,
+      "title": "Monument Valley 3 (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-27 23:59:00",
-      "worth": "$27.99",
-      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
-      "instructions": "1. Open the UNBEATABLE page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 27, 2026!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg"
+      "endDate": "2026-12-28 23:59:00",
+      "worth": "$14.99",
+      "description": "Monument Valley 3 is the next chapter of the beautiful puzzle series, and it's free on the Epic Games Store for 24 hours. Guide Noor through impossible architecture and optical-illusion puzzles. Claim it before December 28 and it's yours to keep.",
+      "instructions": "1. Open the Monument Valley 3 page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click Get and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 28, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg"
     },
     {
       "id": 3555,
