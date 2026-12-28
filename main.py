@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 # 导入各个独立的 fetcher
-from epic_fetch import epic_product_link, fetch_epic
+from epic_fetch import epic_product_link, fetch_epic, normalize_epic_teaser
 from psn_fetch import fetch_psn
 from steam_fetch import fetch_steam
 from itad_fetch import fetch_itad, redistribute_itad_deals
@@ -52,6 +52,7 @@ def _epic_groups(data):
               else {key: _rows(data[key]) for key in ("now", "upcoming")})
     # Cached API snapshots can contain a malformed Epic product URL.
     for key, rows in groups.items():
+        rows = [normalize_epic_teaser(row) if row.get("source") != "itad" else row for row in rows]
         groups[key] = [
             {k: v for k, v in row.items() if k not in ("link", "url")} | {"link": ""}
             if (row.get("source") == "epic"
@@ -334,9 +335,7 @@ def generate_feed(snapshot: Dict[str, Any], output_dir: str) -> None:
     ET.SubElement(channel, "lastBuildDate").text = format_rss_date(datetime.fromisoformat(fetched_at.replace("Z", "+00:00")))
     ET.SubElement(channel, "atom:link", {"href": site_url + "/feed.xml", "rel": "self", "type": "application/rss+xml"})
 
-    epic = snapshot.get("epic") or {}
-    if isinstance(epic, list):
-        epic = _epic_groups(epic)
+    epic = _epic_groups(snapshot.get("epic") or [])
     sources = [("epic", "Epic 限免", epic.get("now", [])), ("epic", "Epic 即将限免", epic.get("upcoming", []))]
     for key, label in (("steam", "Steam"), ("psn", "PlayStation"), ("gog", "GOG"), ("xbox", "Xbox"), ("gamerpower", "GamerPower")):
         sources.append((key, label, snapshot.get(key) or []))

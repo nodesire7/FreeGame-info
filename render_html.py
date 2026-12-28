@@ -8,7 +8,7 @@ import os
 import re
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from epic_fetch import epic_product_link
+from epic_fetch import epic_product_link, normalize_epic_teaser
 from gamerpower_fetch import giveaway_stores, gog_store_giveaway
 from typing import Any, Dict, List, Optional
 
@@ -331,6 +331,8 @@ def render_offer(game, group, *, archived=False, for_share=False):
     platform = group.split("_")[0]
     label = OFFER_GROUPS[group][2]
     is_itad = platform == "itad" or str(game.get("source", "")).lower() == "itad"
+    if platform == "epic" and not is_itad:
+        game = normalize_epic_teaser(game)
     if is_itad and platform != "itad":
         label = "零元优惠"
     if game.get("offerType") == "subscription":

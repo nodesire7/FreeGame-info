@@ -59,6 +59,33 @@ EPIC_PRODUCT_BASE = "https://store.epicgames.com/zh-CN/p/"
 _EPIC_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*", re.IGNORECASE | re.ASCII)
 
 
+# Epic's holiday mystery placeholders are not published product pages.
+_EPIC_MYSTERY_SLUG = re.compile(r"holidaysale-mysterygame[0-9]+-[0-9]{4}", re.IGNORECASE | re.ASCII)
+_EPIC_MYSTERY_TITLE = re.compile(r"Mystery Game [0-9]+ - Holiday Sale [0-9]{4}", re.IGNORECASE | re.ASCII)
+
+
+def _valid_product_slug(slug: Any) -> bool:
+    return (isinstance(slug, str) and bool(_EPIC_SLUG.fullmatch(slug))
+            and not _EPIC_MYSTERY_SLUG.fullmatch(slug))
+
+
+def normalize_epic_teaser(game: Dict[str, Any]) -> Dict[str, Any]:
+    """Do not present Epic's unrevealed holiday test-account metadata as fact."""
+    link = game.get("link") or game.get("url")
+    slug = link.removeprefix(EPIC_PRODUCT_BASE) if isinstance(link, str) and link.startswith(EPIC_PRODUCT_BASE) else ""
+    if not (_EPIC_MYSTERY_SLUG.fullmatch(slug)
+            or _EPIC_MYSTERY_TITLE.fullmatch(str(game.get("title") or "").strip())):
+        return game
+    result = dict(game)
+    for key in ("publisher", "creator", "publishers", "developers"):
+        if isinstance(result.get(key), str) and result[key].strip().casefold() == "epic dev test account":
+            result[key] = ""
+    if _EPIC_MYSTERY_SLUG.fullmatch(slug):
+        result.pop("url", None)
+        result["link"] = ""
+    return result
+
+
 def _build_link(game: Dict[str, Any]) -> str:
     """Return a China storefront product URL, not a mystery-offer placeholder."""
     catalog = game.get("catalogNs")
@@ -68,7 +95,7 @@ def _build_link(game: Dict[str, Any]) -> str:
         if isinstance(item, dict)
     ), game.get("urlSlug")]
     for slug in candidates:
-        if isinstance(slug, str) and _EPIC_SLUG.fullmatch(slug):
+        if _valid_product_slug(slug):
             return EPIC_PRODUCT_BASE + slug
     return ""
 
@@ -77,7 +104,7 @@ def epic_product_link(value: Any) -> str:
     """Apply the same validation to links in older snapshots."""
     if isinstance(value, str) and value.startswith(EPIC_PRODUCT_BASE):
         slug = value.removeprefix(EPIC_PRODUCT_BASE)
-        if _EPIC_SLUG.fullmatch(slug):
+        if _valid_product_slug(slug):
             return value
     return ""
 
@@ -246,7 +273,7 @@ async def fetch_epic() -> List[Dict[str, Any]]:
             dedup_key = f"{game_info['title']}|{game_info['status']}"
             if dedup_key not in seen:
                 seen.add(dedup_key)
-                result.append(game_info)
+                result.append(normalize_epic_teaser(game_info))
 
     return result
 
