@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T21:21:02.927355+08:00",
+  "fetchedAt": "2026-12-30T00:22:33.786556+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00"
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-      "asOf": "2026-12-29T21:21:02.927355+08:00",
+      "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+      "asOf": "2026-12-30T00:22:33.786556+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-          "asOf": "2026-12-29T21:21:02.927355+08:00"
+          "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+          "asOf": "2026-12-30T00:22:33.786556+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-29T21:21:02.927355+08:00",
-          "asOf": "2026-12-29T21:21:02.927355+08:00"
+          "checkedAt": "2026-12-30T00:22:33.786556+08:00",
+          "asOf": "2026-12-30T00:22:33.786556+08:00"
         }
       }
     }
@@ -193,28 +193,6 @@
         "creator": ""
       },
       {
-        "id": "018d937e-ff11-7011-8841-547a2015c0f1",
-        "title": "Alien: Isolation",
-        "link": "https://itad.link/018d959e-f64e-7368-928e-3b430b4cc4e4/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937e-ff11-7011-8841-547a2015c0f1/banner600.jpg?t=1793053826",
-        "originalPrice": "198 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798560000000,
-        "expiry": 1798560000,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "198 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
-      },
-      {
         "id": "018d937f-6798-70d6-91d8-4b8b86729740",
         "title": "Two Skateboards Driving Simulator",
         "link": "https://itad.link/018d959c-5be8-72c9-8014-e5e6a4d85135/?app=1rl7p4",
@@ -239,18 +217,18 @@
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 14 - Holiday Sale 2026",
+        "title": "Mystery Game 15 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1798560000000,
-        "freeEndAt": 1798646400000,
+        "freeStartAt": 1798646400000,
+        "freeEndAt": 1798732800000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "",
         "creator": "",
-        "description": "Mystery Game 14 - Holiday Sale 2026",
+        "description": "Mystery Game 15 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/30 00:00:00",
+        "date": "2026/12/31 00:00:00",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false,
@@ -1263,19 +1241,44 @@
       "region": "HK",
       "status": "ACTIVE",
       "source": "xbox"
+    },
+    {
+      "id": "01a2b8b2-842f-716f-876d-2d81bc0655e0",
+      "title": "PlanetCraft: Block Craft Games",
+      "link": "https://itad.link/018d9386-af6b-70b5-b694-1cccd53059cd/?app=1rl7p4",
+      "cover": "",
+      "originalPrice": "14 CNY",
+      "price": "免费",
+      "description": "Microsoft Store 限时免费",
+      "platforms": [
+        "Windows"
+      ],
+      "freeEndAt": null,
+      "expiry": null,
+      "status": "ACTIVE",
+      "date": "",
+      "source": "itad",
+      "offerType": "giveaway",
+      "region": "CN",
+      "platform": "Microsoft Store",
+      "publisher": "",
+      "releaseDate": "",
+      "genres": [],
+      "features": [],
+      "languages": ""
     }
   ],
   "gamerpower": [
     {
-      "id": 609,
-      "title": "Alien: Isolation (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+      "id": 3920,
+      "title": "The Survivalists (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-29 23:59:00",
-      "worth": "$39.99",
-      "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
-      "instructions": "1. Open the Alien: Isolation page on the Epic Games Store\n2. Sign in to your Epic account.\n3. Then click \"Get\" and place the free order to add the game to your library.\n4. Make sure to claim it before December 29, 2026!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg"
+      "endDate": "2026-12-30 23:59:00",
+      "worth": "$24.99",
+      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
+      "instructions": "1. Open The Survivalists page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click Get and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 30, 2026!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg"
     },
     {
       "id": 3919,
@@ -1664,6 +1667,17 @@
       "region": "CN"
     },
     {
+      "title": "Build Your Own Winter Superstars Collection (2026)",
+      "store": "Fanatical",
+      "expiry": 1801321200,
+      "gameCount": 27,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-winter-superstars-collection",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "Winter Indie Horrors Bundle",
       "store": "Humble Bundle",
       "expiry": 1800075613,
@@ -1826,18 +1840,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/61d41a1fce206e9055a1a64883fc5d0132c39b28.jpg"
-    },
-    {
-      "title": "Automated Triumph: Auto Battlers Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1799298049,
-      "gameCount": 7,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fautomated-triumph-auto-battlers-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/a392e4d8d37aedd6f0a559145efe07fc40e0296d.jpg"
     }
   ]
 }
