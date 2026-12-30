@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T21:33:58.150437+08:00",
+  "fetchedAt": "2026-12-31T00:35:41.465015+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,54 +12,76 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00"
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-      "asOf": "2026-12-30T21:33:58.150437+08:00",
+      "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+      "asOf": "2026-12-31T00:35:41.465015+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-          "asOf": "2026-12-30T21:33:58.150437+08:00"
+          "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+          "asOf": "2026-12-31T00:35:41.465015+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-30T21:33:58.150437+08:00",
-          "asOf": "2026-12-30T21:33:58.150437+08:00"
+          "checkedAt": "2026-12-31T00:35:41.465015+08:00",
+          "asOf": "2026-12-31T00:35:41.465015+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
+      {
+        "id": "018d937f-6eef-70ab-8e44-34ec0d37bf23",
+        "title": "Another Crab's Treasure",
+        "link": "https://itad.link/01a2c7ae-c6e9-71fa-a86d-e3ab38224955/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-6eef-70ab-8e44-34ec0d37bf23/banner600.jpg?t=1787108116",
+        "originalPrice": "98 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1798732800000,
+        "expiry": 1798732800,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "98 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
+      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "PInlody Midnight Gold",
@@ -149,28 +171,6 @@
         "creator": ""
       },
       {
-        "id": "018d937f-3c6c-7114-874b-628e761a5157",
-        "title": "The Survivalists",
-        "link": "https://itad.link/019ce2a7-f7b5-705e-acb5-1f81d1a1e052/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937f-3c6c-7114-874b-628e761a5157/banner600.jpg?t=1786393281",
-        "originalPrice": "98 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798646400000,
-        "expiry": 1798646400,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "98 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
-      },
-      {
         "id": "018d937f-7af1-705f-8372-8fa63b4d57a8",
         "title": "Together After Dark",
         "link": "https://itad.link/0196faff-71bc-713e-a038-4d8c2e31cd09/?app=1rl7p4",
@@ -217,18 +217,18 @@
     ],
     "upcoming": [
       {
-        "title": "Mystery Game 15 - Holiday Sale 2026",
+        "title": "Mystery Game 16 - Holiday Sale 2026",
         "status": "UPCOMING",
-        "freeStartAt": 1798646400000,
-        "freeEndAt": 1798732800000,
+        "freeStartAt": 1798732800000,
+        "freeEndAt": 1799337600000,
         "offerType": "giveaway",
         "region": "CN",
         "source": "epic",
         "publisher": "",
         "creator": "",
-        "description": "Mystery Game 15 - Holiday Sale 2026",
+        "description": "Mystery Game 16 - Holiday Sale 2026",
         "originalPrice": "0",
-        "date": "2026/12/31 00:00:00",
+        "date": "2027/01/01 00:00:00",
         "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
         "originalPriceDesc": "0",
         "isFreeNow": false,
@@ -477,7 +477,25 @@
       ]
     }
   ],
-  "gog": [],
+  "gog": [
+    {
+      "id": 3921,
+      "title": "Anna's Quest (GOG) Giveaway",
+      "link": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+      "platforms": "PC, GOG",
+      "endDate": "2027-01-02 23:59:00",
+      "worth": "$19.99",
+      "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+      "instructions": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.\r\n5. Make sure to claim it before January 2, 2027!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "claimChannel": "gogBanner",
+      "freeEndAt": 1798898459000,
+      "storeTitle": "Anna's Quest",
+      "poster": "https://images.gog-statics.com/4f15c1927dc261c73a9788842bff0ad83e62932df43b4d7c999b907538757369.jpg",
+      "source": "gamerpower",
+      "offerType": "storeGiveaway"
+    }
+  ],
   "xbox": [
     {
       "id": "9MWQ4NQ5WX37",
@@ -1270,15 +1288,15 @@
   ],
   "gamerpower": [
     {
-      "id": 3920,
-      "title": "The Survivalists (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "id": 3922,
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-30 23:59:00",
-      "worth": "$24.99",
-      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
-      "instructions": "1. Open The Survivalists page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click Get and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 30, 2026!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg"
+      "endDate": "2026-12-31 23:59:00",
+      "worth": "$29.99",
+      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+      "instructions": "1. Open the Another Crab's Treasure page on the Epic Games Store. \r\n2. Sign in to your Epic account. \r\n3. Then click \"Get\" and place the free order to add the game to your library. \r\n4. Make sure to claim it before December 31!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg"
     },
     {
       "id": 3919,
