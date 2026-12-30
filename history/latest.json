@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T18:32:25.190610+08:00",
+  "fetchedAt": "2026-12-30T21:33:58.150437+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00"
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-      "asOf": "2026-12-30T18:32:25.190610+08:00",
+      "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+      "asOf": "2026-12-30T21:33:58.150437+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-          "asOf": "2026-12-30T18:32:25.190610+08:00"
+          "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+          "asOf": "2026-12-30T21:33:58.150437+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-30T18:32:25.190610+08:00",
-          "asOf": "2026-12-30T18:32:25.190610+08:00"
+          "checkedAt": "2026-12-30T21:33:58.150437+08:00",
+          "asOf": "2026-12-30T21:33:58.150437+08:00"
         }
       }
     }
@@ -1700,7 +1700,7 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "indiegala",
-      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/pixel-traditions6-bundle-fb.jpg?v=20261222"
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/pixel-traditions6-bundle-fb.jpg?v=20261230"
     },
     {
       "title": "Party Games for the Holidays",
