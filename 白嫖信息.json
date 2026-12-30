@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T03:37:52.082074+08:00",
+  "fetchedAt": "2026-12-31T06:39:32.410814+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00"
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00"
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00"
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00"
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "xbox": {
-      "state": "cached",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T00:35:41.465015+08:00"
+      "state": "ok",
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00"
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-      "asOf": "2026-12-31T03:37:52.082074+08:00",
+      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+      "asOf": "2026-12-31T06:39:32.410814+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-          "asOf": "2026-12-31T03:37:52.082074+08:00"
+          "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+          "asOf": "2026-12-31T06:39:32.410814+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-31T03:37:52.082074+08:00",
-          "asOf": "2026-12-31T03:37:52.082074+08:00"
+          "checkedAt": "2026-12-31T06:39:32.410814+08:00",
+          "asOf": "2026-12-31T06:39:32.410814+08:00"
         }
       }
     }
@@ -1674,6 +1674,30 @@
       "region": "CN"
     },
     {
+      "title": "Gold Star Loadout Bundle",
+      "store": "Humble Bundle",
+      "expiry": 1800507628,
+      "gameCount": 12,
+      "offerType": "bundle",
+      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fgold-star-loadout",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "humble",
+      "cover": "https://hb-prd.imgix.net/product-media/bb8890cda2f8c6a3e82ea6dcc14570a5a43fe93e.jpg"
+    },
+    {
+      "title": "Winter Cruise Bundle",
+      "store": "IndieGala",
+      "expiry": 1800442840,
+      "gameCount": 6,
+      "offerType": "bundle",
+      "url": "https://www.indiegala.com/bundle/winter-cruise-bundle?ref=itad",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "indiegala",
+      "cover": "https://www.indiegalacdn.com/bundle_cover/og_image/winter-cruise-bundle-fb.jpg?v=20261230"
+    },
+    {
       "title": "Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
       "store": "Humble Bundle",
       "expiry": 1800507606,
@@ -1824,30 +1848,6 @@
       "isPending": false,
       "isMature": false,
       "storeFamily": "fanatical"
-    },
-    {
-      "title": "Beatdown Brigade Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1799384432,
-      "gameCount": 13,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fbeatdown-brigade-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/f4318ec7701f2f584f365372043d91973bd3cc40.jpg"
-    },
-    {
-      "title": "Dig, Drive, and Discover: Indie Adventures Bundle",
-      "store": "Humble Bundle",
-      "expiry": 1799384417,
-      "gameCount": 8,
-      "offerType": "bundle",
-      "url": "https://humblebundleinc.sjv.io/c/2545989/2091208/25796?u=https%3A%2F%2Fwww.humblebundle.com%2Fgames%2Fdigdrivediscover-indieadventures-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "humble",
-      "cover": "https://hb-prd.imgix.net/product-media/68735b50a579df2bf72c0fd16c8a2ad9593c3233.jpg"
     }
   ]
 }
