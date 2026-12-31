@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:49:02.464190+08:00",
+  "fetchedAt": "2027-01-01T03:50:59.279735+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00"
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-      "asOf": "2027-01-01T00:49:02.464190+08:00",
+      "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+      "asOf": "2027-01-01T03:50:59.279735+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-          "asOf": "2027-01-01T00:49:02.464190+08:00"
+          "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+          "asOf": "2027-01-01T03:50:59.279735+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2027-01-01T00:49:02.464190+08:00",
-          "asOf": "2027-01-01T00:49:02.464190+08:00"
+          "checkedAt": "2027-01-01T03:50:59.279735+08:00",
+          "asOf": "2027-01-01T03:50:59.279735+08:00"
         }
       }
     }
@@ -191,72 +191,38 @@
         "freeStartAt": null,
         "publisher": "",
         "creator": ""
+      },
+      {
+        "id": "018d937f-6b7f-71f5-b1f1-e7cc63ff57e4",
+        "title": "PAYDAY 3",
+        "link": "https://itad.link/018d959c-2d03-7130-b4a9-d32ea7492309/?app=1rl7p4",
+        "cover": "https://assets.isthereanydeal.com/018d937f-6b7f-71f5-b1f1-e7cc63ff57e4/banner600.jpg?t=1797550548",
+        "originalPrice": "102 CNY",
+        "price": "免费",
+        "description": "Epic Game Store 限时免费",
+        "platforms": [],
+        "freeEndAt": 1799337600000,
+        "expiry": 1799337600,
+        "status": "ACTIVE",
+        "date": "",
+        "source": "itad",
+        "offerType": "giveaway",
+        "region": "CN",
+        "originalPriceDesc": "102 CNY",
+        "isFreeNow": true,
+        "freeStartAt": null,
+        "publisher": "",
+        "creator": ""
       }
     ],
     "upcoming": []
   },
   "steam": [
     {
-      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2",
-      "appId": 222621,
-      "title": "The Holiday Express",
-      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
-      "releaseDate": "2013 年 12 月 4 日",
-      "platforms": [
-        "Windows"
-      ],
-      "discountText": "-100%",
-      "offerType": "giveaway",
-      "source": "steam",
-      "region": "CN",
-      "originalPrice": "¥28.00",
-      "finalPrice": "¥0.00",
-      "reviewSummary": null,
-      "developers": [
-        "Dovetail Games"
-      ],
-      "publishers": [
-        "Dovetail Games - Trains"
-      ],
-      "genres": [
-        "模拟"
-      ],
-      "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
-      "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
-      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
-      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
-      "isFree": true,
-      "price_steam": "¥ 0.00",
-      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
-      "steamTags": [
-        "模拟",
-        "火车"
-      ],
-      "reviews": {
-        "all": "无",
-        "recent": "无"
-      },
-      "sysReq": {
-        "Minimum": [
-          "操作系统 *: Windows® Vista / 7 / 8",
-          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
-          "内存: 2 GB RAM",
-          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
-          "DIRECTX 版本: 9.0c",
-          "网络: 宽带互联网连接",
-          "存储空间: 需要 6 GB 可用空间",
-          "声卡: Direct X 9.0c compatible",
-          "附注事项: Quicktime Player is required for playing the videos"
-        ]
-      },
-      "languages": "简体中文 不支持"
-    },
-    {
-      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "id": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_2",
       "appId": 4680240,
       "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
-      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3",
+      "link": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_2",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87.jpg?t=1797532564",
       "releaseDate": "2026 年 8 月 25 日",
       "platforms": [
@@ -327,6 +293,62 @@
         ]
       },
       "languages": "简体中文 ✔ ✔"
+    },
+    {
+      "id": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
+      "appId": 222621,
+      "title": "The Holiday Express",
+      "link": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/capsule_231x87.jpg?t=1796406978",
+      "releaseDate": "2013 年 12 月 4 日",
+      "platforms": [
+        "Windows"
+      ],
+      "discountText": "-100%",
+      "offerType": "giveaway",
+      "source": "steam",
+      "region": "CN",
+      "originalPrice": "¥28.00",
+      "finalPrice": "¥0.00",
+      "reviewSummary": null,
+      "developers": [
+        "Dovetail Games"
+      ],
+      "publishers": [
+        "Dovetail Games - Trains"
+      ],
+      "genres": [
+        "模拟"
+      ],
+      "shortDescription": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
+      "detailedDescription": "PLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "headerImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+      "backgroundImage": "https://store.akamai.steamstatic.com/images/storepagebackground/app/222621?t=1796406978",
+      "isFree": true,
+      "price_steam": "¥ 0.00",
+      "detailedDescriptionHTML": "<h2>关于此内容</h2>\n\t\t\t\t\t\t\tPLEASE NOTE: Train Simulator  is not required to play this game.<br><br><strong>All Aboard the Holiday Express!</strong><br>‘Twas the night before Christmas, when all through the house<br>Not a creature was stirring, not even a mouse;<br>The stockings were hung by the chimney with care<br>A train shot by as fast as a hare!<br><br>Get yourself the Richie Rails 'Electric' Holiday Express. The track has been laid in the Living Room, the presents are under the tree, let the adventure begin!<br><br>Everything you need to enjoy a nostalgic Christmas journey is included in the box; complete a series of seasonal missions or just explore and enjoy the ride. A word of advice, watch out for the mouse hole!<br><br>A winter storm has scattered the presents and decorations around the house and they face a race against time to find them before Christmas day arrives. You are their only hope - can you work out how to drive the train around the model railway that runs around the house and find all the missing items?  <br><br><strong>Save Christmas</strong><br>Take on a series of fun and entertaining missions, over the mantelpiece, under the Christmas tree and across the piano, uncovering secret routes and finding hidden treasures.<br><br><strong>Drive a Steam Train</strong><br>All aboard the Christmas Express! You’re a train driver in this epic Christmas adventure, where you’ll need to prove your skills as a driver of a model train to solve the Christmas puzzles.<br><br><strong>Capture the Magic of Christmas</strong><br>Experience Christmas in stunning detail, the twinkling Christmas lights on the tree, the roaring fire in the hearth and the intricate details of the Christmas Express itself bring the story to life beautifully.<br><br><strong>Fun for Everyone</strong><br>The Holiday Express combines the authenticity of highly detailed models with the simplicity of driving a model train to ensure that players of all ages and abilities will have hours of fun.<br><br><i>The Holiday Express includes special lighting effects which require TSX effects to be switched on to work fully.</i><br><br><strong>Train Simulator is not required to play this game</strong>",
+      "steamTags": [
+        "模拟",
+        "火车"
+      ],
+      "reviews": {
+        "all": "无",
+        "recent": "无"
+      },
+      "sysReq": {
+        "Minimum": [
+          "操作系统 *: Windows® Vista / 7 / 8",
+          "处理器: 2.8 GHz Core 2 Duo (3.2 GHz Core 2 Duo recommended), AMD Athlon MP (multiprocessor variant or comparable processors)",
+          "内存: 2 GB RAM",
+          "显卡: 512 MB with Pixel Shader 3.0 (AGP PCIe only)",
+          "DIRECTX 版本: 9.0c",
+          "网络: 宽带互联网连接",
+          "存储空间: 需要 6 GB 可用空间",
+          "声卡: Direct X 9.0c compatible",
+          "附注事项: Quicktime Player is required for playing the videos"
+        ]
+      },
+      "languages": "简体中文 不支持"
     },
     {
       "id": "018d937f-0850-70ce-917e-0f94ee884db4",
@@ -1234,6 +1256,17 @@
   ],
   "gamerpower": [
     {
+      "id": 3924,
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "link": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "platforms": "Epic Games Store, iOS, Android",
+      "endDate": "2027-01-07 23:59:00",
+      "worth": "$19.99",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+      "instructions": "1. Open the Mark of the Deep page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 7!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg"
+    },
+    {
       "id": 3923,
       "title": "PAYDAY 3 (Epic Games) Giveaway",
       "link": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
@@ -1309,17 +1342,6 @@
       "description": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
       "instructions": "1. Login into your free IndieGala account.\r\n2. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n3. Go to \"My Library\" to find your game.",
       "cover": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg"
-    },
-    {
-      "id": 3909,
-      "title": "Calico (Mobile) Giveaway",
-      "link": "https://www.gamerpower.com/calico-mobile-giveaway",
-      "platforms": "Epic Games Store, Android, iOS",
-      "endDate": "2026-12-31 23:59:00",
-      "worth": "$11.99",
-      "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-      "instructions": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg"
     },
     {
       "id": 3697,
@@ -1620,6 +1642,17 @@
       "region": "CN"
     },
     {
+      "title": "Build Your Own New Year Bundle (2027)",
+      "store": "Fanatical",
+      "expiry": 1801666800,
+      "gameCount": 17,
+      "offerType": "bundle",
+      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-new-year-bundle",
+      "isPending": false,
+      "isMature": false,
+      "storeFamily": "fanatical"
+    },
+    {
       "title": "Gold Star Loadout Bundle",
       "store": "Humble Bundle",
       "expiry": 1800507628,
@@ -1783,17 +1816,6 @@
       "isMature": false,
       "storeFamily": "humble",
       "cover": "https://hb-prd.imgix.net/product-media/7003ca16b82b8147b0b8dd0e11d0da2a31c7ffe9.jpg"
-    },
-    {
-      "title": "Build Your Own Zenith Bundle (Winter Edition)",
-      "store": "Fanatical",
-      "expiry": 1800543600,
-      "gameCount": 23,
-      "offerType": "bundle",
-      "url": "https://www.awin1.com/cread.php?awinmid=118821&awinaffid=235265&ued=https%3A%2F%2Fwww.fanatical.com%2Fen%2Fpick-and-mix%2Fbuild-your-own-zenith-bundle",
-      "isPending": false,
-      "isMature": false,
-      "storeFamily": "fanatical"
     }
   ]
 }
