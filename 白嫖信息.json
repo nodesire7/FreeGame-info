@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T21:48:17.761131+08:00",
+  "fetchedAt": "2027-01-01T00:49:02.464190+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,76 +12,54 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00"
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-      "asOf": "2026-12-31T21:48:17.761131+08:00",
+      "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+      "asOf": "2027-01-01T00:49:02.464190+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-          "asOf": "2026-12-31T21:48:17.761131+08:00"
+          "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+          "asOf": "2027-01-01T00:49:02.464190+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-31T21:48:17.761131+08:00",
-          "asOf": "2026-12-31T21:48:17.761131+08:00"
+          "checkedAt": "2027-01-01T00:49:02.464190+08:00",
+          "asOf": "2027-01-01T00:49:02.464190+08:00"
         }
       }
     }
   },
   "epic": {
     "now": [
-      {
-        "id": "018d937f-6eef-70ab-8e44-34ec0d37bf23",
-        "title": "Another Crab's Treasure",
-        "link": "https://itad.link/01a2c7ae-c6e9-71fa-a86d-e3ab38224955/?app=1rl7p4",
-        "cover": "https://assets.isthereanydeal.com/018d937f-6eef-70ab-8e44-34ec0d37bf23/banner600.jpg?t=1787108116",
-        "originalPrice": "98 CNY",
-        "price": "免费",
-        "description": "Epic Game Store 限时免费",
-        "platforms": [],
-        "freeEndAt": 1798732800000,
-        "expiry": 1798732800,
-        "status": "ACTIVE",
-        "date": "",
-        "source": "itad",
-        "offerType": "giveaway",
-        "region": "CN",
-        "originalPriceDesc": "98 CNY",
-        "isFreeNow": true,
-        "freeStartAt": null,
-        "publisher": "",
-        "creator": ""
-      },
       {
         "id": "01a1b895-5cf9-711a-ab39-c1732c383ed3",
         "title": "PInlody Midnight Gold",
@@ -215,26 +193,7 @@
         "creator": ""
       }
     ],
-    "upcoming": [
-      {
-        "title": "Mystery Game 16 - Holiday Sale 2026",
-        "status": "UPCOMING",
-        "freeStartAt": 1798732800000,
-        "freeEndAt": 1799337600000,
-        "offerType": "giveaway",
-        "region": "CN",
-        "source": "epic",
-        "publisher": "",
-        "creator": "",
-        "description": "Mystery Game 16 - Holiday Sale 2026",
-        "originalPrice": "0",
-        "date": "2027/01/01 00:00:00",
-        "cover": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121",
-        "originalPriceDesc": "0",
-        "isFreeNow": false,
-        "link": ""
-      }
-    ]
+    "upcoming": []
   },
   "steam": [
     {
@@ -1275,15 +1234,15 @@
   ],
   "gamerpower": [
     {
-      "id": 3922,
-      "title": "Another Crab's Treasure (Epic Games) Giveaway",
-      "link": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "id": 3923,
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "link": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "endDate": "2026-12-31 23:59:00",
+      "endDate": "2027-01-07 23:59:00",
       "worth": "$29.99",
-      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
-      "instructions": "1. Open the Another Crab's Treasure page on the Epic Games Store. \r\n2. Sign in to your Epic account. \r\n3. Then click \"Get\" and place the free order to add the game to your library. \r\n4. Make sure to claim it before December 31!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg"
+      "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+      "instructions": "1. Open the PAYDAY 3 page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 7!",
+      "cover": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg"
     },
     {
       "id": 3919,
