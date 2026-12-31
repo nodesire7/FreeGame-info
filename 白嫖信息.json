@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:39:32.410814+08:00",
+  "fetchedAt": "2026-12-31T09:41:21.814135+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00"
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-      "asOf": "2026-12-31T06:39:32.410814+08:00",
+      "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+      "asOf": "2026-12-31T09:41:21.814135+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-          "asOf": "2026-12-31T06:39:32.410814+08:00"
+          "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+          "asOf": "2026-12-31T09:41:21.814135+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2026-12-31T06:39:32.410814+08:00",
-          "asOf": "2026-12-31T06:39:32.410814+08:00"
+          "checkedAt": "2026-12-31T09:41:21.814135+08:00",
+          "asOf": "2026-12-31T09:41:21.814135+08:00"
         }
       }
     }
@@ -391,19 +391,6 @@
       "discountText": "-100%",
       "finalPrice": "0",
       "shortDescription": "Steam 限时免费"
-    },
-    {
-      "id": 3716,
-      "title": "Dwarven Realms (Steam) Key Giveaway",
-      "link": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
-      "platforms": "PC, Steam",
-      "endDate": "",
-      "worth": "$9.99",
-      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.",
-      "instructions": "1. Log in to your free Alienware account and click the button to unlock your key (10 ARP required).\r\n2. Launch the Steam client and click the Games menu option.\r\n3. Choose \"activate a Product on Steam\" to redeem your Steam key.",
-      "cover": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "source": "gamerpower",
-      "offerType": "externalGiveaway"
     }
   ],
   "psn": [
