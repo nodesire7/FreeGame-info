@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:57:53.809470+08:00",
+  "fetchedAt": "2027-01-01T18:58:46.720753+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00"
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-      "asOf": "2027-01-01T15:57:53.809470+08:00",
+      "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+      "asOf": "2027-01-01T18:58:46.720753+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-          "asOf": "2027-01-01T15:57:53.809470+08:00"
+          "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+          "asOf": "2027-01-01T18:58:46.720753+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2027-01-01T15:57:53.809470+08:00",
-          "asOf": "2027-01-01T15:57:53.809470+08:00"
+          "checkedAt": "2027-01-01T18:58:46.720753+08:00",
+          "asOf": "2027-01-01T18:58:46.720753+08:00"
         }
       }
     }
@@ -768,28 +768,6 @@
       "releaseDate": "",
       "date": "",
       "description": "〈The Ancient Gods〉第一部分是廣受好評的《DOOM Eternal》首款戰役資料片。\r\n\r\n你的戰爭尚未結束……殺死魅客天使長後，宇宙的力量失去平衡，萬物皆受到威脅。地獄軍團已經毀天滅地，威脅要將其控制勢力擴大到橫跨次元。在老盟友的協助下，一路奮戰返回厄達克，決定宇宙的命運。你必須面對你的使命。",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9NFZHXPSB473",
-      "title": "Arkheron (Game Preview)",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9NFZHXPSB473",
-      "cover": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
-      "publisher": "Bonfire Studios",
-      "releaseDate": "",
-      "date": "",
-      "description": "《Arkheron》是一款快節奏的團隊 PvP 遊戲，物品會賦予你強大的能力。組合這些能力，憑藉技術與創意智取敵對隊伍，一路登上高塔。每一局都在考驗你的應變與生存能力，促使你精通全新的組合。",
       "price": "Game Pass Ultimate 会员可玩",
       "originalPrice": "",
       "platform": "Xbox Game Pass",
