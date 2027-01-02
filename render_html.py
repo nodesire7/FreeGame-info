@@ -380,7 +380,8 @@ def render_offer(game, group, *, archived=False, for_share=False):
         ("原价", price), ("现价", game.get("finalPrice") or game.get("price")),
         ("参考价值", game.get("worth")), ("地区", {"CN": "中国大陆", "HK": "中国香港"}.get(game.get("region"), game.get("region"))),
         ("内容", f"{game['gameCount']} 款游戏" if game.get("gameCount") else ""),
-        ("设备", game.get("platforms")), ("类型", game.get("genres")),
+        ("设备", game.get("platforms")), ("类型", "DLC" if platform == "steam" and game.get("productType") == "dlc" else game.get("genres")),
+        ("所需本体", game.get("requiredBaseGame") if platform == "steam" else None),
         ("发行商", game.get("publisher") or game.get("publishers")),
     ]:
         value = text_value(value)

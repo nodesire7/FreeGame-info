@@ -3,6 +3,7 @@
 主调度：调用各独立 fetcher（epic_fetch / psn_fetch / steam），生成静态页面，并将历史写入 SQLite（date.db）。
 """
 import asyncio
+import aiohttp
 import hashlib
 import json
 import os
@@ -20,7 +21,8 @@ from typing import Any, Dict, List, Optional, Tuple
 from epic_fetch import epic_product_link, fetch_epic, normalize_epic_teaser
 from psn_fetch import fetch_psn
 from steam_fetch import fetch_steam
-from itad_fetch import fetch_itad, redistribute_itad_deals
+from itad_fetch import fetch_itad, redistribute_itad_deals, resolve_steam_offer_ids
+from steam_offer import steam_offer_key, merge_steam_deadline, retain_steam_deadlines, offer_deadline
 from gog_fetch import fetch_gog
 from xbox_fetch import fetch_xbox
 from gamerpower_fetch import fetch_gamerpower, giveaway_stores, gog_store_giveaway
@@ -174,13 +176,34 @@ async def fetch_all(output_dir: str = "site", previous=None) -> Dict[str, Any]:
         data, status = _resolve_source(successful.get(key), primary, prior_status, previous_time, checked_at)
         snapshot[key] = data if data is not None else ({"now": [], "upcoming": []} if key == "epic" else [])
         statuses[key] = status
+        if key == "steam":
+            # Do not lose known active deadlines on a temporary metadata miss.
+            retain_steam_deadlines(snapshot[key], primary)
         if components["deals"]["state"] != "ok":
             any_cached = False
             for group, rows in groups.items():
                 cached = [row for row in rows if row.get("source") == "itad"]
                 target = snapshot[key][group] if key == "epic" else snapshot[key]
-                existing = {str(row.get("title", "")).strip().casefold() for row in target}
-                retained = [r for r in cached if str(r.get("title", "")).strip().casefold() not in existing]
+                if key == "steam":
+                    matches = {identity: row for row in target if (identity := steam_offer_key(row))}
+                    retained = []
+                    cached = [dict(row) for row in cached if not offer_deadline(row)
+                              or offer_deadline(row) > datetime.now(timezone.utc).timestamp()]
+                    # Migration of old snapshots lacking an exact ITAD Steam identity.
+                    if any(not steam_offer_key(row) for row in cached):
+                        async with aiohttp.ClientSession(trust_env=True) as session:
+                            await resolve_steam_offer_ids(cached, session)
+                    for row in cached:
+                        identity = steam_offer_key(row)
+                        if identity and identity in matches:
+                            old_end = offer_deadline(matches[identity])
+                            merge_steam_deadline(matches[identity], row)
+                            any_cached |= offer_deadline(matches[identity]) != old_end
+                        else:
+                            retained.append(row)
+                else:
+                    existing = {str(row.get("title", "")).strip().casefold() for row in target}
+                    retained = [r for r in cached if str(r.get("title", "")).strip().casefold() not in existing]
                 target.extend(retained)
                 any_cached |= bool(retained)
             if any_cached:
@@ -220,7 +243,8 @@ def _canonicalize_for_hash(snapshot: Dict[str, Any]) -> Dict[str, Any]:
               "freeStartAt", "freeEndAt", "expiry", "endDate", "date", "period",
               "originalPrice", "originalPriceDesc", "regularPrice", "regularCurrency", "price", "priceCurrency",
               "finalPrice", "currency", "worth", "cut", "discountText", "voucher",
-              "gameCount", "platforms", "drm", "instructions", "description", "shortDescription", "details")
+              "gameCount", "platforms", "drm", "instructions", "description", "shortDescription", "details",
+              "productType", "requiredBaseGame")
 
     def normalize_url(value):
         url = urlsplit(value)

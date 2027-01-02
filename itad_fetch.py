@@ -10,6 +10,8 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from urllib.parse import urlsplit, urljoin
+from steam_offer import steam_product_app_id, steam_offer_key, merge_steam_deadline, deadline_seconds
 from typing import Any, Dict, List, Optional
 
 import aiohttp
@@ -76,11 +78,19 @@ async def _fetch_itad_deals(
             price, regular = deal["price"], deal["regular"]
             if deal["cut"] != 100 or price["amount"] != 0 or regular["amount"] <= 0:
                 continue
+            shop = deal["shop"]["name"]
             end = deal.get("expiry")
-            expiry = int(datetime.fromisoformat(end.replace("Z", "+00:00")).timestamp()) if end else None
+            try:
+                parsed = datetime.fromisoformat(end.replace("Z", "+00:00")) if end else None
+                expiry = int(parsed.timestamp()) if parsed else None
+                if _classify_store(shop) == "steam":
+                    expiry = deadline_seconds(expiry) if parsed and parsed.tzinfo else None
+            except (AttributeError, TypeError, ValueError, OverflowError):
+                if _classify_store(shop) != "steam":
+                    raise
+                expiry = None
             if expiry is not None and expiry <= datetime.now(timezone.utc).timestamp():
                 continue
-            shop = deal["shop"]["name"]
             assets = game.get("assets") or {}
             result.append({
                 "id": game["id"], "plain": game["slug"], "title": game["title"], "store": shop,
@@ -95,6 +105,48 @@ async def _fetch_itad_deals(
         if data["nextOffset"] <= offset:
             raise ValueError("ITAD 分页游标异常")
         offset = data["nextOffset"]
+
+
+async def resolve_steam_offer_ids(deals, session):
+    """Keep the affiliate URL intact; resolve exact app identity via trusted redirects."""
+    semaphore = asyncio.Semaphore(4)
+
+    async def resolve(deal):
+        if (deal.get("storeFamily") != "steam" and deal.get("source") != "itad"
+                or deal.get("offerType") != "giveaway" or deal.get("voucher")):
+            return
+        if steam_offer_key(deal):  # already resolved with the same region/offer type
+            return
+        url = deal.get("url") or deal.get("link")
+        if not isinstance(url, str):
+            return
+        try:
+            async with semaphore:
+                for _ in range(3):
+                    app_id = steam_product_app_id(url)
+                    if app_id is not None:
+                        candidate = {**deal, "source": "itad", "link": url, "appId": app_id}
+                        if steam_offer_key(candidate):
+                            deal["appId"] = app_id
+                        return
+                    parsed = urlsplit(url)
+                    if (parsed.scheme != "https" or parsed.netloc not in ("itad.link", "isthereanydeal.com")
+                            or (parsed.netloc == "isthereanydeal.com" and not parsed.path.startswith("/link/"))):
+                        return
+                    async with session.get(url, allow_redirects=False,
+                                           headers={"User-Agent": USER_AGENT},
+                                           timeout=aiohttp.ClientTimeout(total=10)) as response:
+                        if response.status not in (301, 302, 303, 307, 308):
+                            return
+                        location = response.headers.get("Location")
+                        if not location:
+                            return
+                        url = urljoin(url, location)
+        except (aiohttp.ClientError, asyncio.TimeoutError, ValueError):
+            # Identity lookup is optional, never turn valid deals into an outage.
+            return
+
+    await asyncio.gather(*(resolve(deal) for deal in deals))
 
 
 # ============== Giveaways 页面 (Bundles) ==============
@@ -176,6 +228,7 @@ async def fetch_itad(
         if itad_key:
             try:
                 deals = await _fetch_itad_deals(session, itad_key, country)
+                await resolve_steam_offer_ids(deals, session)
             except Exception as e:
                 errors["deals"] = type(e).__name__
                 print(f"ITAD Deals API 请求失败: {type(e).__name__}")
@@ -241,11 +294,16 @@ def redistribute_itad_deals(
             leftover_deals.append(deal)
             continue
         title = deal["title"]
-        title_key = _store_title(title)
-        if any(_store_title(row.get("title") or "") == title_key
-               and row.get("offerType") != "subscription" for row in target):
-            continue
+        if family != "steam":
+            title_key = _store_title(title)
+            if any(_store_title(row.get("title") or "") == title_key
+                   and row.get("offerType") != "subscription" for row in target):
+                continue
         expiry = deal.get("expiry")
+        if family == "steam":
+            expiry = deadline_seconds(expiry)
+            if expiry and expiry <= datetime.now(timezone.utc).timestamp():
+                continue
         regular_price = _format_itad_price(deal)
         row = {
             "id": deal.get("id") or deal["url"], "title": title, "link": deal["url"],
@@ -259,7 +317,16 @@ def redistribute_itad_deals(
         if family == "epic":
             row.update(originalPriceDesc=regular_price, isFreeNow=True, freeStartAt=None, publisher="", creator="")
         elif family == "steam":
-            row.update(image=row["cover"], discountText="-100%", finalPrice="0", shortDescription=row["description"])
+            row.update(image=row["cover"], discountText="-100%", finalPrice="0", shortDescription=row["description"],
+                       offerType=deal.get("offerType", "giveaway"), appId=deal.get("appId"), voucher=deal.get("voucher"))
+            if expiry:
+                row["steamDeadlineSource"] = "itad"
+            key = steam_offer_key(row)
+            if key:
+                existing = next((candidate for candidate in target if steam_offer_key(candidate) == key), None)
+                if existing is not None:
+                    merge_steam_deadline(existing, row)
+                    continue
         else:
             row.update(platform={"psn": "PlayStation Store", "gog": "GOG", "xbox": "Microsoft Store"}[family],
                        publisher="", releaseDate="", genres=[], features=[], languages="")

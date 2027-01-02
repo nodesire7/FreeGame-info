@@ -12,6 +12,7 @@ import re
 from typing import Any, Dict, List, Optional
 
 import aiohttp
+from steam_offer import steam_product_app_id, steam_deadline_from_payload, set_steam_deadline
 from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright, TimeoutError as PlaywrightTimeoutError
 
@@ -109,10 +110,7 @@ async def _fetch_with_playwright() -> str:
 
 def _extract_app_id_from_url(url: str) -> Optional[int]:
     """从 Steam store URL 中提取 app ID"""
-    match = re.search(r'/app/(\d+)/', url)
-    if match:
-        return int(match.group(1))
-    return None
+    return steam_product_app_id(url)
 
 
 def parse_steam_freebies(html_content: str) -> List[Dict[str, Any]]:
@@ -221,6 +219,8 @@ async def _fetch_steam_api_batch(
                     "achievementsTotal": (d.get("achievements") or {}).get("total"),
                     "releaseDate": (d.get("release_date") or {}).get("date", ""),
                     "isFree": d.get("is_free", True),
+                    "productType": d.get("type"),
+                    "requiredBaseGame": (d.get("fullgame") or {}).get("name") if d.get("type") == "dlc" else None,
                     "headerImage": d.get("header_image", ""),
                     "backgroundImage": d.get("background", ""),
                 }
@@ -267,12 +267,18 @@ def _merge_api_data(
     if api_data.get("isFree") is not None:
         merged["isFree"] = api_data["isFree"]
 
+    if api_data.get("productType"):
+        merged["productType"] = api_data["productType"]
+    if api_data.get("requiredBaseGame"):
+        merged["requiredBaseGame"] = api_data["requiredBaseGame"]
+
     return merged
 
 
 _STORE_JS_CODE = """
 () => {
     const data = {};
+    data.promotionPayload = document.querySelector('[data-featuretarget="apppage-store-browse-cache"]')?.getAttribute('data-props') || '';
     data.title = document.querySelector('#appHubAppName')?.innerText.trim() || '';
     data.price = (document.querySelector('.game_purchase_price.price') ||
                   document.querySelector('.discount_final_price'))?.innerText.trim() || '免费/暂无定价';
@@ -367,6 +373,7 @@ async def _fetch_steam_store_metadata(app_id: int, context) -> Dict[str, Any]:
         result["headerImage"] = metadata.get("headerImage", "")
         result["screenshots"] = metadata.get("screenshots", [])
         result["recommendations"] = metadata.get("recommendations", "")
+        result["expiry"] = steam_deadline_from_payload(metadata.get("promotionPayload", ""), app_id)
         return result
     except Exception as e:
         print(f"  ⚠️ Steam 商店页抓取失败 app/{app_id}: {e}")
@@ -473,6 +480,8 @@ async def fetch_steam(output_path: Optional[str] = None) -> List[Dict[str, Any]]
                 items[idx]["screenshots"] = store_meta["screenshots"]
             if store_meta.get("recommendations"):
                 items[idx]["recommendations"] = store_meta["recommendations"]
+            if store_meta.get("expiry"):
+                set_steam_deadline(items[idx], store_meta["expiry"], "steam")
 
     try:
         async with async_playwright() as p:
