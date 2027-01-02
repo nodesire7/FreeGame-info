@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:03:13.357888+08:00",
+  "fetchedAt": "2027-01-02T10:04:56.376334+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00"
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-      "asOf": "2027-01-02T07:03:13.357888+08:00",
+      "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+      "asOf": "2027-01-02T10:04:56.376334+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-          "asOf": "2027-01-02T07:03:13.357888+08:00"
+          "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+          "asOf": "2027-01-02T10:04:56.376334+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2027-01-02T07:03:13.357888+08:00",
-          "asOf": "2027-01-02T07:03:13.357888+08:00"
+          "checkedAt": "2027-01-02T10:04:56.376334+08:00",
+          "asOf": "2027-01-02T10:04:56.376334+08:00"
         }
       }
     }
@@ -1230,17 +1230,6 @@
       "cover": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg"
     },
     {
-      "id": 3913,
-      "title": "Hotdog Killer (Itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-      "platforms": "PC, Itch.io",
-      "endDate": "2027-01-01 23:59:00",
-      "worth": "$3.50",
-      "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-      "instructions": "1. Open the Hotdog Killer page on itch.io.\r\n2. Sign in to your itch.io account.\r\n3. Then click Download / Claim to add the game to your library for free.\r\n4. Make sure to claim it before January 1, 2027!",
-      "cover": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg"
-    },
-    {
       "id": 3914,
       "title": "Labyrinthine Dreams (Itch.io) Giveaway",
       "link": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
@@ -1274,17 +1263,6 @@
       "cover": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg"
     },
     {
-      "id": 3628,
-      "title": "Liminal Lane (itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2027-01-01 23:59:00",
-      "worth": "$1.99",
-      "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg"
-    },
-    {
       "id": 3911,
       "title": "Easy as Pi (Itch.io) Giveaway",
       "link": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
@@ -1307,17 +1285,6 @@
       "cover": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg"
     },
     {
-      "id": 3771,
-      "title": "Liminal Space Holiday (Itch.io) Giveaway",
-      "link": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2027-01-01 23:59:00",
-      "worth": "$3.00",
-      "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg"
-    },
-    {
       "id": 3096,
       "title": "Madness Inside (itch.io) Giveaway",
       "link": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
@@ -1327,17 +1294,6 @@
       "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
       "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
       "cover": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg"
-    },
-    {
-      "id": 3595,
-      "title": "The Lost Painter (itchio) Giveaway",
-      "link": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2027-01-01 23:59:00",
-      "worth": "$2.99",
-      "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg"
     },
     {
       "id": 3386,
@@ -1459,17 +1415,6 @@
       "description": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
       "instructions": "1. Click the button to visit the giveaway page.\r\n2. Login into your free IndieGala account.\r\n3. Scroll down and click the \"Add to Your Library\" button to add the game to your library.\r\n4. Go to \"My Library\" to find your game.",
       "cover": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg"
-    },
-    {
-      "id": 3553,
-      "title": "Sleep Demon (Itchio) Giveaway",
-      "link": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "endDate": "2027-01-01 23:59:00",
-      "worth": "$1.99",
-      "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "cover": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg"
     },
     {
       "id": 3446,
