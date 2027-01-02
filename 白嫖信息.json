@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T19:10:31.153877+08:00",
+  "fetchedAt": "2027-01-02T22:12:18.540766+08:00",
   "sources": {
     "epic": "https://store.epicgames.com/zh-CN/free-games",
     "steam": "https://store.steampowered.com/search/?maxprice=free&specials=1&ndl=1&cc=cn&l=schinese",
@@ -12,48 +12,48 @@
   "sourceStatus": {
     "epic": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "steam": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "psn": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "gog": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "xbox": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "gamerpower": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00"
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00"
     },
     "itad": {
       "state": "ok",
-      "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-      "asOf": "2027-01-02T19:10:31.153877+08:00",
+      "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+      "asOf": "2027-01-02T22:12:18.540766+08:00",
       "components": {
         "deals": {
           "state": "ok",
-          "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-          "asOf": "2027-01-02T19:10:31.153877+08:00"
+          "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+          "asOf": "2027-01-02T22:12:18.540766+08:00"
         },
         "bundles": {
           "state": "ok",
-          "checkedAt": "2027-01-02T19:10:31.153877+08:00",
-          "asOf": "2027-01-02T19:10:31.153877+08:00"
+          "checkedAt": "2027-01-02T22:12:18.540766+08:00",
+          "asOf": "2027-01-02T22:12:18.540766+08:00"
         }
       }
     }
@@ -412,10 +412,6 @@
       "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
       "instructions": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.\r\n5. Make sure to claim it before January 2, 2027!",
       "cover": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
-      "claimChannel": "gogBanner",
-      "freeEndAt": 1798898459000,
-      "storeTitle": "Anna's Quest",
-      "poster": "https://images.gog-statics.com/4f15c1927dc261c73a9788842bff0ad83e62932df43b4d7c999b907538757369.jpg",
       "source": "gamerpower",
       "offerType": "storeGiveaway"
     }
@@ -1077,30 +1073,6 @@
       "platform": "Xbox Game Pass",
       "genres": [
         "Simulation"
-      ],
-      "features": [],
-      "platforms": [
-        "Xbox"
-      ],
-      "offerType": "subscription",
-      "region": "HK",
-      "status": "ACTIVE",
-      "source": "xbox"
-    },
-    {
-      "id": "9MW4MFG0192L",
-      "title": "PIT OF GOBLIN",
-      "link": "https://www.xbox.com/zh-HK/games/store/-/9MW4MFG0192L",
-      "cover": "https://store-images.s-microsoft.com/image/apps.9831.13846192334895629.23a9d00d-834c-4fd7-abe1-41b8b885b3ee.6ec243d5-63f7-4a8a-bf58-7a0bd6fcd318",
-      "publisher": "Friendly Foe, Bright Gambit",
-      "releaseDate": "",
-      "date": "",
-      "description": "你有想像過成為最低等的存在，過著連老鼠都瞧不起的骯髒生活嗎？在《哥布林深淵》中，這就是你的日常！穿上臭氣熏天的靴子，潛入破敗陵墓、陰森洞窟和鬧鬼廢墟。一步一驚心，處處皆危機。你的任務，就是填滿至高王的無底洞胃口。不過別擔心，你可以拖著你的哥布林小夥伴陪你一起受苦！\n\n攜手合作或製造混亂\n你最多能與3名哥布林夥伴組隊。團隊合作至關重要……但如果你是喜歡搗亂的哥布林，那就另當別論！你們會團結一致，還是會偷偷惡搞呢？不管怎麼選擇，一定都會迎來滿滿的混亂樂趣！\n每次潛入深淵，都是一段獨特的哥布林傳奇。無論你是敏捷躲過致命陷阱，還是被自己的大腳丫絆個狗吃屎，每一次冒險，保證都有截然不同的驚喜與「臭味」！\n隨著冒險展開，你面臨的挑戰也會越嚴苛。別忘了，你若是想活下去，就得找到出路……\n\n貪婪與精算的抉擇\n在深淵裡搜刮食物的過程中，你需要做出抉擇：要將戰利品上交給地精王，還是自行享用來增強體力，又或者拿到商店出售，換取之後冒險需要的物資。稍有差池，就可能讓你的哥布林生涯就此終結。\n切記，至高王的肚子是填不滿的無底洞。無論是食物或哥布林，至高王來者不拒！\n\n陰森探險，地精胡鬧\n地下城裡陰森的程度，絕對讓你連腳趾頭都發涼！無論是令人毛骨悚然的墓穴、被詛咒的走廊，還是哥布林的荒謬日常，深淵裡的旅程從沒有一刻安寧。在這裡，就連想好好吃頓飯都少不了一場驚險的冒險。\n\n戰利品、貪婪與哥布林榮耀！\n你是會選擇私藏戰利品以確保生存，還是會秉持保守之策，上交給地精王來博取歡心？決定權掌握在你手中。每次潛入深淵，你都有機會升級裝備、提升實力，但務必謹慎行事，因為一旦讓至高王感到失望，你的命運恐將急轉直下。\n\n遊戲特色\n2-6人線上合作\n近距離語音聊天\n城堡、墓穴、礦坑等恐怖場景\n被可怕的怪物追殺！\n永遠吃不飽的至高王！\n搜刮食物和戰利品！\n火把可以照亮路途……也能傷害友軍！\n小心陷阱，謹慎前行！\n發掘謎團真相……？\n\n遊戲玩法和特色\n《哥布林深淵》是一款多人線上合作的生存撤離遊戲。雖然單槍匹馬也能闖關，但與好友同樂或線上隨機組隊，更能體驗完整樂趣。你的目標就是潛入深淵，搜刮食物與各種珍貴物品。\n深淵各處都潛伏著怪物與威脅，牠們會追殺你和夥伴一行人，甚至搶走你辛苦搜刮的食物。逃跑躲藏的同時，千萬別忘了留意腳下，否則一旦誤觸陷阱，這趟受苦之旅可就提前謝幕了。\n哥布林具備衝刺、跳躍的能力，還能在口袋私藏滿滿戰利品。不過遇到大型物品時，可能得騰出雙手才搬得動！吞下特定食物可獲得能力加成，你也可以嘗試把物品扔出去，拿來當作武器或吸引敵人的注意！\n你的使命就是餵飽至高王。只要獻上足夠的食物，至高王就會把你再次扔回深淵裡。不過至高王的胃口一次比一次大，要求也越來越貪婪。越深入深淵，獎勵固然越豐富，但這場豪賭究竟值不值得？\n在哥布林村出售戰利品，用珍貴的金幣換取火把、魔法燈籠、護甲與各式實用道具。哥布林商人應有盡有！你也能光顧古董店，只要預算夠高，就能買到特殊的通訊石！\n勇敢踏上深淵的探索冒險，至高王正餓得發慌！",
-      "price": "Game Pass Ultimate 会员可玩",
-      "originalPrice": "",
-      "platform": "Xbox Game Pass",
-      "genres": [
-        "Action & adventure"
       ],
       "features": [],
       "platforms": [
